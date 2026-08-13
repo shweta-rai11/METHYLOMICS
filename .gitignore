@@ -1,0 +1,10 @@
+# Raw/processed data (24GB+ - too large for GitHub, kept local)
+methylomics/data/
+
+# OS cruft
+.DS_Store
+
+# R
+.Rhistory
+.Rdata
+.Rproj.user/

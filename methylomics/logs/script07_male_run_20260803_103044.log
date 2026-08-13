@@ -1,0 +1,122 @@
+config loaded. ROOT = /Users/swetarai/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY/methylomics
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘ggplot2’ was built under R version 4.4.3 
+3: package ‘lattice’ was built under R version 4.4.3 
+4: package ‘VennDiagram’ was built under R version 4.4.3 
+5: package ‘futile.logger’ was built under R version 4.4.3 
+[10:30:46]  loading beta_raw.rds, pheno_celltype.rds, and the candidate CpG set 
+[10:30:46]  male: n=196 (Control=95, RA=101) 
+[10:30:46]  male: 557 candidate CpGs (module x DMR convergence set) 
+[10:30:58]  male: cell-type reference=Neutro; adjusting for B, NK, CD4T, CD8T, Mono, Eosino 
+[10:30:58]  male: built covariate-adjusted residual feature matrix, 196 samples x 557 CpGs 
+[10:30:58]  male: LASSO, 100 repeats of 10-fold CV 
+[10:31:41]  male: LASSO selected 1/557 CpGs (selection frequency >=50% across 100 repeats) 
+[10:31:41]  male: Boruta, maxRuns=500 
+After 16 iterations, +3.9 secs: 
+ rejected 509 attributes: cg00087195, cg00096845, cg00124160, cg00210098, cg00325919 and 504 more;
+ still have 48 attributes left.
+
+After 21 iterations, +4.3 secs: 
+ rejected 11 attributes: cg00016066, cg00031476, cg02147032, cg03441227, cg09574807 and 6 more;
+ still have 37 attributes left.
+
+After 24 iterations, +4.6 secs: 
+ rejected 2 attributes: cg21987316, cg22961275;
+ still have 35 attributes left.
+
+After 28 iterations, +4.9 secs: 
+ confirmed 1 attribute: cg22560837;
+ still have 34 attributes left.
+
+After 31 iterations, +5.1 secs: 
+ rejected 2 attributes: cg17555499, cg21361702;
+ still have 32 attributes left.
+
+After 41 iterations, +5.9 secs: 
+ confirmed 1 attribute: cg21682474;
+ rejected 2 attributes: cg07482870, cg15418155;
+ still have 29 attributes left.
+
+After 52 iterations, +6.8 secs: 
+ confirmed 2 attributes: cg24702253, cg26760793;
+ still have 27 attributes left.
+
+After 55 iterations, +7 secs: 
+ confirmed 1 attribute: cg15643574;
+ still have 26 attributes left.
+
+After 66 iterations, +7.8 secs: 
+ confirmed 2 attributes: cg07794698, cg27310251;
+ still have 24 attributes left.
+
+After 72 iterations, +8.3 secs: 
+ confirmed 1 attribute: cg06999776;
+ still have 23 attributes left.
+
+After 82 iterations, +9.1 secs: 
+ confirmed 1 attribute: cg19657380;
+ still have 22 attributes left.
+
+After 93 iterations, +9.9 secs: 
+ rejected 1 attribute: cg17100207;
+ still have 21 attributes left.
+
+After 118 iterations, +12 secs: 
+ confirmed 1 attribute: cg10186232;
+ still have 20 attributes left.
+
+After 130 iterations, +13 secs: 
+ rejected 1 attribute: cg07240554;
+ still have 19 attributes left.
+
+After 135 iterations, +13 secs: 
+ confirmed 1 attribute: cg13084049;
+ still have 18 attributes left.
+
+After 145 iterations, +14 secs: 
+ confirmed 1 attribute: cg14199455;
+ still have 17 attributes left.
+
+After 147 iterations, +14 secs: 
+ confirmed 1 attribute: cg27301343;
+ still have 16 attributes left.
+
+After 159 iterations, +15 secs: 
+ confirmed 1 attribute: cg02397686;
+ still have 15 attributes left.
+
+After 164 iterations, +15 secs: 
+ confirmed 1 attribute: cg09942741;
+ still have 14 attributes left.
+
+After 173 iterations, +16 secs: 
+ confirmed 1 attribute: cg04017116;
+ still have 13 attributes left.
+
+After 213 iterations, +19 secs: 
+ confirmed 1 attribute: cg26976390;
+ still have 12 attributes left.
+
+After 409 iterations, +34 secs: 
+ confirmed 1 attribute: cg17484629;
+ still have 11 attributes left.
+
+[10:32:23]  male: Boruta confirmed 27/557 CpGs (530 rejected, after TentativeRoughFix) 
+[10:32:23]  male: SVM-RFE, sizes tested: 5,10,15,20,25,30,40,50,75,100,150,200,300,500,557 
+[10:32:45]  male: SVM-RFE selected 5/557 CpGs (optimal subset size chosen by cross-validated Accuracy) 
+[10:32:45]  male: LASSO=1, Boruta=27, SVM-RFE=5, three-way consensus=0 
+                  method n_selected
+                  <char>      <int>
+1:                 LASSO          1
+2:                Boruta         27
+3:               SVM-RFE          5
+4: Consensus (all three)          0
+null device 
+          1 
+[10:32:45]  saved Venn diagram: /Users/swetarai/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY/methylomics/script07_ml_feature_selection/figures/venn_feature_selection_male.png 
+null device 
+          1 
+null device 
+          1 
+[10:32:46]  DONE. 
