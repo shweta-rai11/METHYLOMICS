@@ -1,0 +1,3 @@
+id.exposure,id.outcome,outcome,exposure,method,Q,Q_df,Q_pval
+CYeu1c,GCST90132223,Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223,cg22148115,Inverse variance weighted,1.88038585281533,3,0.59760019403453
+CYeu1c,GCST90132223,Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223,cg22148115,MR Egger,0.246156020332731,2,0.884194683695955

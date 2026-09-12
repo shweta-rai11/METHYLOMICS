@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 760" font-family="Helvetica,Arial,sans-serif">
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0,0 L8,4 L0,8 z" fill="#333"/>
+    </marker>
+  </defs>
+  <style>
+    .box { fill:#f5f5f5; stroke:#333; stroke-width:1.4; rx:8; }
+    .fbox { fill:#fde8ef; stroke:#c2185b; stroke-width:1.4; rx:8; }
+    .mbox { fill:#e8f0fe; stroke:#1a56b0; stroke-width:1.4; rx:8; }
+    .jbox { fill:#eee8fd; stroke:#5b3fa6; stroke-width:1.4; rx:8; }
+    .lbl { font-size:13px; fill:#111; text-anchor:middle; }
+    .sub { font-size:10.5px; fill:#444; text-anchor:middle; }
+    .arrow { stroke:#333; stroke-width:1.6; fill:none; marker-end:url(#arrow); }
+    .track { font-size:11px; font-weight:bold; text-anchor:middle; }
+  </style>
+
+  <text x="590" y="24" text-anchor="middle" font-size="17" font-weight="bold">Figure 0.1. Overall Sex-Stratified Analysis Workflow</text>
+
+  <!-- Stage 1: Data source / QC -->
+  <rect class="box" x="440" y="45" width="300" height="46"/>
+  <text class="lbl" x="590" y="63">GSE42861 (Liu et al., 2013)</text>
+  <text class="sub" x="590" y="79">689 samples -&gt; QC + probe filtering -&gt; 412,492 probes, 689 samples</text>
+  <line class="arrow" x1="590" y1="91" x2="590" y2="115"/>
+
+  <!-- Stage 2: cell-type -->
+  <rect class="box" x="440" y="116" width="300" height="40"/>
+  <text class="lbl" x="590" y="140">Blood cell-type deconvolution (EpiDISH/RPC)</text>
+  <line class="arrow" x1="590" y1="156" x2="590" y2="180"/>
+
+  <!-- Split into female/male -->
+  <text class="track" x="290" y="200" fill="#c2185b">FEMALE (n=491-492)</text>
+  <text class="track" x="890" y="200" fill="#1a56b0">MALE (n=196-197)</text>
+  <line class="arrow" x1="590" y1="180" x2="290" y2="210"/>
+  <line class="arrow" x1="590" y1="180" x2="890" y2="210"/>
+
+  <!-- DMP no-SVA + interaction -->
+  <rect class="fbox" x="150" y="212" width="280" height="40"/>
+  <text class="lbl" x="290" y="236">DMP (no SVA) + sex x group interaction</text>
+  <rect class="mbox" x="750" y="212" width="280" height="40"/>
+  <text class="lbl" x="890" y="236">DMP (no SVA) + sex x group interaction</text>
+  <text class="sub" x="590" y="236">60 interaction-significant CpGs (42F / 18M)</text>
+
+  <line class="arrow" x1="290" y1="252" x2="290" y2="276"/>
+  <line class="arrow" x1="890" y1="252" x2="890" y2="276"/>
+
+  <!-- DMP with SVA -->
+  <rect class="fbox" x="150" y="278" width="280" height="40"/>
+  <text class="lbl" x="290" y="302">DMP + SVA (18 sig. CpGs)</text>
+  <rect class="mbox" x="750" y="278" width="280" height="40"/>
+  <text class="lbl" x="890" y="302">DMP + SVA (0 sig. CpGs)</text>
+
+  <line class="arrow" x1="290" y1="318" x2="290" y2="342"/>
+  <line class="arrow" x1="890" y1="318" x2="890" y2="342"/>
+
+  <!-- DMR -->
+  <rect class="fbox" x="150" y="344" width="280" height="40"/>
+  <text class="lbl" x="290" y="368">DMR calling (3,792 sig. regions)</text>
+  <rect class="mbox" x="750" y="344" width="280" height="40"/>
+  <text class="lbl" x="890" y="368">DMR calling (2,182 sig. regions)</text>
+
+  <line class="arrow" x1="290" y1="384" x2="290" y2="408"/>
+  <line class="arrow" x1="890" y1="384" x2="890" y2="408"/>
+
+  <!-- WGCNA -->
+  <rect class="fbox" x="150" y="410" width="280" height="40"/>
+  <text class="lbl" x="290" y="434">WGCNA modules (black, r=0.301)</text>
+  <rect class="mbox" x="750" y="410" width="280" height="40"/>
+  <text class="lbl" x="890" y="434">WGCNA modules (cyan, r=0.207)</text>
+
+  <line class="arrow" x1="290" y1="450" x2="290" y2="474"/>
+  <line class="arrow" x1="890" y1="450" x2="890" y2="474"/>
+
+  <!-- Venn -->
+  <rect class="fbox" x="150" y="476" width="280" height="40"/>
+  <text class="lbl" x="290" y="500">Module x DMR overlap (1,490 CpGs)</text>
+  <rect class="mbox" x="750" y="476" width="280" height="40"/>
+  <text class="lbl" x="890" y="500">Module x DMR overlap (557 CpGs)</text>
+
+  <line class="arrow" x1="290" y1="516" x2="290" y2="540"/>
+  <line class="arrow" x1="890" y1="516" x2="890" y2="540"/>
+
+  <!-- Feature selection -->
+  <rect class="fbox" x="150" y="542" width="280" height="40"/>
+  <text class="lbl" x="290" y="566">LASSO + Boruta + SVM-RFE (18-CpG panel)</text>
+  <rect class="mbox" x="750" y="542" width="280" height="40"/>
+  <text class="lbl" x="890" y="566">LASSO + Boruta + SVM-RFE (12-CpG panel)</text>
+
+  <!-- Merge for MR -->
+  <line class="arrow" x1="290" y1="582" x2="530" y2="616"/>
+  <line class="arrow" x1="890" y1="582" x2="650" y2="616"/>
+
+  <rect class="jbox" x="440" y="618" width="300" height="44"/>
+  <text class="lbl" x="590" y="636">Mendelian randomisation + colocalisation</text>
+  <text class="sub" x="590" y="652">30-CpG combined panel; 8/30 with usable instruments, all null</text>
+
+  <line class="arrow" x1="590" y1="662" x2="590" y2="686"/>
+
+  <rect class="jbox" x="440" y="688" width="300" height="40"/>
+  <text class="lbl" x="590" y="712">Diagnostic classification (6 algorithms)</text>
+
+  <line class="arrow" x1="590" y1="728" x2="590" y2="744"/>
+
+  <rect class="jbox" x="380" y="746" width="420" height="0" opacity="0"/>
+  <text class="lbl" x="590" y="756" font-weight="bold">External Validation -- GSE111942 (female, SVM AUC 0.716) | GSE121192 exploratory (male, uninformative)</text>
+</svg>

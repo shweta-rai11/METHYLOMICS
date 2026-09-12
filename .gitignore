@@ -1,0 +1,7 @@
+# Raw and processed data (too large for GitHub; not portable/reproducible artifacts)
+methylomics/data/
+methylomics/logs/
+
+# OS cruft
+.DS_Store
+**/.DS_Store
