@@ -1,0 +1,18 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning message:
+package ‘data.table’ was built under R version 4.4.3 
+[21:26:31]  GSE42861 phenotype (reused from 01_DATA_PREPROCESSING): 689 samples 
+[21:26:31]  reprocessing 11 panel CpGs (union of both sexes' majority-vote panels) 
+[21:26:31]  found 689 IDAT sample pairs 
+[21:26:31]  processing in 9 chunks of up to 80 samples each 
+[21:26:31]  chunk 1/9: 80 samples 
+[21:28:30]  chunk 2/9: 80 samples 
+[21:30:11]  chunk 3/9: 80 samples 
+[21:31:55]  chunk 4/9: 80 samples 
+[21:33:38]  chunk 5/9: 80 samples 
+[21:35:18]  chunk 6/9: 80 samples 
+[21:37:06]  chunk 7/9: 80 samples 
+[21:38:51]  chunk 8/9: 80 samples 
+[21:40:34]  chunk 9/9: 49 samples 
+[21:41:37]  saved frozen-pipeline internal panel data: 11 CpGs x 689 samples 
+[21:41:37]  DONE. 

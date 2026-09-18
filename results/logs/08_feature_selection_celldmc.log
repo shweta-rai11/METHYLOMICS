@@ -1,0 +1,24 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘e1071’ was built under R version 4.4.3 
+3: package ‘ggplot2’ was built under R version 4.4.3 
+4: package ‘lattice’ was built under R version 4.4.3 
+[21:36:20]  loading beta_raw.rds (once, both sexes) 
+[21:36:32]  === female (CellDMC candidate pool) === 
+[21:36:32]  female: training fold n=345 (Control=167, RA=178) 
+[21:36:32]  female: 86 CellDMC candidate CpGs as selector input 
+[21:36:56]  female: LASSO selected 16/86 
+[21:38:23]  female: RF selected 27/86 (mtry=9, OOB=0.293) 
+[21:38:49]  female: SVM-RFE selected 14/86 (cost=0.01, size=14) 
+[21:39:21]  female: Boruta confirmed 15/86 (7 tentative) 
+[21:39:21]  female: majority panel (>=3/4) = 11 CpGs: cg01267908, cg03328615, cg08009355, cg12139190, cg17146877, cg19816080, cg24072474, cg25377475, cg00845593, cg03385530, cg25174591 | consensus (4/4) = 8 
+[21:39:21]  === male (CellDMC candidate pool) === 
+[21:39:21]  male: training fold n=138 (Control=67, RA=71) 
+[21:39:21]  male: 1000 CellDMC candidate CpGs as selector input 
+[21:39:57]  male: LASSO selected 8/1000 
+[21:44:13]  male: RF selected 471/1000 (mtry=2, OOB=0.399) 
+[21:48:30]  male: SVM-RFE selected 64/1000 (cost=0.25, size=64) 
+[21:48:41]  male: Boruta confirmed 6/1000 (9 tentative) 
+[21:48:41]  male: majority panel (>=3/4) = 5 CpGs: cg10535017, cg22009488, cg03445965, cg20598333, cg21634365 | consensus (4/4) = 2 
+[21:48:41]  DONE 

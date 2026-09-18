@@ -1,0 +1,12 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘e1071’ was built under R version 4.4.3 
+3: package ‘ggplot2’ was built under R version 4.4.3 
+4: package ‘lattice’ was built under R version 4.4.3 
+[21:51:08]  loading beta_raw.rds (once, both sexes) 
+[21:51:23]  === female (module x DMR convergence-fed, LASSO/Boruta/RFE) === 
+[21:51:23]  female: training fold n=345 (Control=167, RA=178) 
+[21:51:23]  female: 864 module x DMR convergence CpGs as selector input (blue_module_x_dmr_common_probes_female.csv) 
+[21:53:48]  female: LASSO selected 16/864 (frequency >= 50% over 100 repeats, lambda.min) 
+[21:54:54]  female: Boruta confirmed 29/864 (8 tentative) 

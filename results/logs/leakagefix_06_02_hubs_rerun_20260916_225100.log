@@ -1,0 +1,66 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘WGCNA’ was built under R version 4.4.3 
+3: package ‘ggplot2’ was built under R version 4.4.3 
+Allowing multi-threading with up to 7 threads.
+[22:51:01]  top RA-associated module: female=blue, male=darkgrey 
+[22:51:12]  female: 1368 hub CpGs (|kME|>0.80 & |GS|>0.20) across 10 modules; top module blue: 1259 of 9820 CpGs are hubs 
+[22:51:14]  male: 1325 hub CpGs (|kME|>0.80 & |GS|>0.20) across 7 modules; top module darkgrey: 806 of 9865 CpGs are hubs 
+[22:51:16]  module preservation on 14479 probes common to both networks, 100 permutations, maxModuleSize=1000 
+  ..checking data for excessive amounts of missing data..
+  ..calculating observed preservation values
+  ..calculating permutation Z scores
+ ..Working with set 1 as reference set
+ ..Working with set 2 as reference set
+    reference   test        module moduleSize Zsummary Zdensity Zconnectivity
+       <char> <char>        <char>      <num>    <num>    <num>         <num>
+ 1:    female   male          blue       1000    54.41    65.96         42.86
+ 2:    female   male          grey       1000    37.88    26.18         49.57
+ 3:    female   male          gold       1000    31.09    11.81         50.36
+ 4:    female   male         brown        165    19.12    27.75         10.49
+ 5:    female   male        yellow         94    17.52    25.09          9.94
+ 6:    female   male darkturquoise         23    11.39    15.50          7.27
+ 7:    female   male         black         42     6.98     6.55          7.40
+ 8:    female   male          pink         29     3.21     2.56          3.85
+ 9:    female   male   greenyellow         30     3.09     1.48          4.71
+10:    female   male     royalblue         20     2.93     1.52          4.33
+11:    female   male        grey60         21     2.87     2.93          2.82
+12:    female   male    darkorange         21     2.33     1.69          2.96
+13:      male female      darkgrey       1000    43.70    54.79         32.61
+14:      male female          blue       1000    41.80    59.59         24.01
+15:      male female          gold       1000    30.20     9.75         50.66
+16:      male female          grey       1000    25.12    -2.28         52.52
+17:      male female        yellow         91    18.88    22.80         14.96
+18:      male female       sienna3         23    10.38    15.14          5.62
+19:      male female mediumpurple3         18     7.02     9.05          4.99
+20:      male female        orange         15     2.29     1.12          3.46
+21:      male female     darkgreen         16     0.39    -0.63          1.41
+    reference   test        module moduleSize Zsummary Zdensity Zconnectivity
+       <char> <char>        <char>      <num>    <num>    <num>         <num>
+    medianRank       preservation
+         <num>             <char>
+ 1:          4      strong (Z>10)
+ 2:          9      reference set
+ 3:          5      reference set
+ 4:          3      strong (Z>10)
+ 5:          2      strong (Z>10)
+ 6:          1      strong (Z>10)
+ 7:          6 moderate (2<Z<=10)
+ 8:          8 moderate (2<Z<=10)
+ 9:         10 moderate (2<Z<=10)
+10:          8 moderate (2<Z<=10)
+11:         10 moderate (2<Z<=10)
+12:         10 moderate (2<Z<=10)
+13:          5      strong (Z>10)
+14:          4      strong (Z>10)
+15:          6      reference set
+16:          8      reference set
+17:          2      strong (Z>10)
+18:          1      strong (Z>10)
+19:          3 moderate (2<Z<=10)
+20:          7 moderate (2<Z<=10)
+21:          8        none (Z<=2)
+    medianRank       preservation
+         <num>             <char>
+[23:10:21]  DONE 

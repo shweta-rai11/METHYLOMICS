@@ -1,0 +1,15 @@
+sex,celltype,n_sig_dmc,n_tested
+female,B,282,412492
+female,NK,18,412492
+female,CD4T,32,412492
+female,CD8T,1765,412492
+female,Mono,2,412492
+female,Neutro,31263,412492
+female,ANY,33157,412492
+male,B,3289,412492
+male,NK,0,412492
+male,CD4T,0,412492
+male,CD8T,0,412492
+male,Mono,8016,412492
+male,Neutro,56862,412492
+male,ANY,60890,412492

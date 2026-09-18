@@ -1,0 +1,182 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘WGCNA’ was built under R version 4.4.3 
+3: package ‘ggplot2’ was built under R version 4.4.3 
+Allowing parallel execution with up to 9 working processes.
+
+==========================================================================
+STEP 0  CONFIGURATION
+==========================================================================
+cache key            : 00026e25
+network / TOM type   : signed / signed
+CpG filter           : top 12000 by MAD of known-covariate residual M-values
+disease-module rule  : |cor(ME, RA)| >= 0.20  AND  p < 1e-08
+
+==========================================================================
+STEP 1  LOAD DATA AND BUILD THE POOLED NETWORK INPUT
+==========================================================================
+samples with complete covariates : 483  (RA=249 Control=234 | F=345 M=138)
+residualised for                 : age + smoking + B + NK + CD4T + CD8T + Mono + Eosino  (reference cell type: Neutro)
+NOT residualised for             : sex, RA status (both used as traits)
+[08:39:40] loading beta_raw.rds (chunked residualisation, 20000-probe chunks)
+[08:40:55] built 12000 x 483 residual matrix, MAD cutoff 0.6362 -> wgcna_pooled_input_top12000.rds
+methylation : 12000 CpGs x 483 samples
+
+==========================================================================
+STEP 2  QUALITY CONTROL
+==========================================================================
+goodSamplesGenes: 12000/12000 CpGs OK, 483/483 samples OK
+outlier cut height : 187.13  (mean + 3*sd of merge heights)
+sample outliers    : 2  -> REMOVED
+  GSM1051763, GSM1051827
+
+==========================================================================
+STEP 3  CpG FILTER
+==========================================================================
+CpG filter : top 12000 of 412492 QC-passing CpGs by residual MAD (cutoff log10(MAD) = -0.196)
+final matrix   : 481 samples x 12000 CpGs
+
+==========================================================================
+STEP 4  TRAIT MATRIX
+==========================================================================
+            RA        Control         Female           Male      RA_Female 
+           249            232            345            136            178 
+       RA_Male Control_Female   Control_Male 
+            71            167             65 
+
+==========================================================================
+STEP 5  SOFT-THRESHOLDING POWER
+==========================================================================
+[08:41:01] pickSoftThreshold ...
+   Power SFT.R.sq  slope truncated.R.sq mean.k. median.k. max.k.
+1      1    0.563  4.520         0.5020  6650.0   6970.00   7720
+2      2    0.163  0.846        -0.0741  3940.0   4200.00   5450
+3      3    0.058 -0.376        -0.1980  2460.0   2620.00   4050
+4      4    0.201 -0.711        -0.0258  1600.0   1660.00   3110
+5      5    0.362 -0.891         0.2050  1080.0   1070.00   2440
+6      6    0.467 -1.020         0.4200   752.0    704.00   1950
+7      7    0.534 -1.060         0.5720   536.0    469.00   1570
+8      8    0.549 -1.090         0.6610   390.0    317.00   1280
+9      9    0.544 -1.130         0.7120   288.0    217.00   1060
+10    10    0.560 -1.160         0.7650   216.0    153.00    873
+11    12    0.562 -1.320         0.8080   125.0     83.70    607
+12    14    0.622 -1.470         0.8650    75.2     47.00    429
+13    16    0.676 -1.580         0.9050    46.3     26.40    307
+14    18    0.690 -1.740         0.9180    29.1     15.00    222
+15    20    0.729 -1.810         0.9380    18.7      8.71    163
+scale-free fit reaches R^2 >= 0.85 : NO
+pickSoftThreshold estimate        : NA
+best observed signed R^2          : 0.729 at power 20
+POWER USED                        : 20   (mode = auto)
+  scale-free R^2 at chosen power   : 0.729
+  mean connectivity at that power  : 18.7
+   power signed_R2 slope mean_k
+1      1    -0.563  4.52 6648.8
+2      2    -0.163  0.85 3942.3
+3      3     0.058 -0.38 2462.1
+4      4     0.201 -0.71 1604.0
+5      5     0.362 -0.89 1082.4
+6      6     0.467 -1.02  752.3
+7      7     0.534 -1.06  535.9
+8      8     0.549 -1.09  389.5
+9      9     0.544 -1.13  287.9
+10    10     0.560 -1.16  215.8
+11    12     0.562 -1.32  125.2
+12    14     0.622 -1.47   75.2
+13    16     0.676 -1.58   46.3
+14    18     0.690 -1.74   29.1
+15    20     0.729 -1.81   18.7
+
+==========================================================================
+STEP 6  NETWORK CONSTRUCTION
+==========================================================================
+[08:42:11] building network (12000 CpGs, power 20, one block) ...
+[08:55:58] network built
+modules detected: 2 (plus grey = 4873 unassigned CpGs)
+moduleColors
+turquoise      grey      blue 
+     6996      4873       131 
+
+==========================================================================
+STEP 7  MODULE EIGENGENES
+==========================================================================
+eigengenes: 3 modules x 481 samples
+
+==========================================================================
+STEP 8  MODULE-TRAIT CORRELATION
+==========================================================================
+      module  size cor_RA     p_RA cor_Male   p_Male   direction   fdr_RA
+      <char> <int>  <num>    <num>    <num>    <num>      <char>    <num>
+1: turquoise  6996  0.284 2.26e-10   -0.033 4.72e-01 hyper in RA 4.52e-10
+2:      blue   131 -0.158 4.87e-04   -0.243 6.58e-08  hypo in RA 4.87e-04
+3:      grey  4873 -0.244 5.74e-08    0.030 5.13e-01  hypo in RA       NA
+
+==========================================================================
+STEP 9  DISEASE MODULE SELECTION (data-driven)
+==========================================================================
+rule            : |cor(ME,RA)| >= 0.20 AND p < 1e-08
+DISEASE MODULES : turquoise (r=+0.28, n=6996)
+disease CpGs    : 6996
+
+==========================================================================
+STEP 10  kME AND CpG SIGNIFICANCE
+==========================================================================
+CpG table: 12000 CpGs | in a disease module: 6996
+
+==========================================================================
+STEP 11  HUB CpGs PER DISEASE MODULE
+==========================================================================
+  turquoise    6996 CpGs | hubs (|kME|>0.80 & |GS|>0.20): 779
+
+==========================================================================
+STEP 12  SEX NETWORKS
+==========================================================================
+female n=345 | male n=136
+[08:56:29] building female network ...
+[09:07:12] building male network ...
+[09:17:26] sex networks built
+female modules: 2 | male modules: 3
+
+==========================================================================
+STEP 13  DISEASE-MODULE  n  SEX-STRATIFIED DMR CpGs   (the candidate step)
+==========================================================================
+Female: 2654 DMRs at FDR<0.05 -> 16501 array CpGs (11324 hyper, 5177 hypo); in network: 902; candidates: 647
+Male: 2375 DMRs at FDR<0.05 -> 15410 array CpGs (10733 hyper, 4677 hypo); in network: 786; candidates: 589
+      sex n_sig_DMR n_DMR_cpgs n_DMR_cpgs_in_network n_disease_cpgs
+   <char>     <int>      <int>                 <int>          <int>
+1: Female      2654      16501                   902           6996
+2:   Male      2375      15410                   786           6996
+   n_candidates
+          <int>
+1:          647
+2:          589
+Female n=647 | Male n=589 | shared=83
+
+==========================================================================
+STEP 14  EXPORT
+==========================================================================
+wrote data/processed/wgcna_pooled_results.rds
+
+==========================================================================
+FIGURES
+==========================================================================
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+[09:17:40] DONE

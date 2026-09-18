@@ -1,0 +1,3 @@
+sex,module,module_size,cor_ME_RA,module_direction,n_overlap_hyper,n_overlap_hypo,n_consistent,n_inconsistent
+Female,turquoise,6842,0.269,HYPER in RA,1090,75,1090,75
+Male,turquoise,6842,0.269,HYPER in RA,386,43,386,43

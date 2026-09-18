@@ -1,0 +1,47 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘ggVennDiagram’ was built under R version 4.4.3 
+3: package ‘ggplot2’ was built under R version 4.4.3 
+disease modules: turquoise
+disease-module CpGs: 6842
+  turquoise   n=6842  cor(ME,RA)=+0.269  ->  consistent overlap: HYPER DMR CpGs
+
+===== CANDIDATE VENN (disease modules n sex DMR CpGs) =====
+Coordinate system already present.
+ℹ Adding new coordinate system, which will replace the existing one.
+  wrote fig_venn_male_disease_candidates.png
+Coordinate system already present.
+ℹ Adding new coordinate system, which will replace the existing one.
+  wrote fig_venn_female_disease_candidates.png
+
+===== Female : 17873 hyper-in-RA / 7412 hypo-in-RA DMR CpGs =====
+Coordinate system already present.
+ℹ Adding new coordinate system, which will replace the existing one.
+  wrote fig_diseasemod_venn_turquoise_female_hyper.png
+Coordinate system already present.
+ℹ Adding new coordinate system, which will replace the existing one.
+  wrote fig_diseasemod_venn_turquoise_female_hypo.png
+  turquoise   cor=+0.27 | n DMR_hyper=1090  n DMR_hypo=75     (consistent = hyper)
+
+===== Male : 8966 hyper-in-RA / 4515 hypo-in-RA DMR CpGs =====
+Coordinate system already present.
+ℹ Adding new coordinate system, which will replace the existing one.
+  wrote fig_diseasemod_venn_turquoise_male_hyper.png
+Coordinate system already present.
+ℹ Adding new coordinate system, which will replace the existing one.
+  wrote fig_diseasemod_venn_turquoise_male_hypo.png
+  turquoise   cor=+0.27 | n DMR_hyper=386   n DMR_hypo=43     (consistent = hyper)
+
+===== DIRECTION SUMMARY =====
+      sex    module module_size cor_ME_RA module_direction n_overlap_hyper
+   <char>    <char>       <int>     <num>           <char>           <int>
+1: Female turquoise        6842     0.269      HYPER in RA            1090
+2:   Male turquoise        6842     0.269      HYPER in RA             386
+   n_overlap_hypo n_consistent n_inconsistent
+            <int>        <int>          <int>
+1:             75         1090             75
+2:             43          386             43
+
+A well-behaved disease module has n_consistent >> n_inconsistent.
+DONE

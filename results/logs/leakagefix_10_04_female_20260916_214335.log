@@ -1,0 +1,2299 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘ggplot2’ was built under R version 4.4.3 
+3: package ‘lattice’ was built under R version 4.4.3 
+4: package ‘xgboost’ was built under R version 4.4.3 
+[21:43:37]  female: 7-CpG majority-vote panel: cg00569673, cg02538825, cg06685968, cg09191810, cg19968421, cg25584081, cg13671249 
+[21:43:37]  female: internal cohort n=491 (Control=238, RA=253) 
+[21:43:37]  female: train n=345 (Control=167, RA=178), internal test n=146 (Control=71, RA=75) 
+[21:43:37]  female: external test (GSE111942) n=43 (Control=18, RA=25) 
+[21:43:37]  female: tuning rf (grid size 7) 
+[21:43:46]  female: rf best params: mtry=1 (CV ROC=0.730) 
+[21:43:46]  female: tuning logreg (grid size 60) 
+[21:43:47]  female: logreg best params: alpha=0.2, lambda=0.129154966501488 (CV ROC=0.710) 
+[21:43:47]  female: tuning svm (grid size 12) 
+[21:43:50]  female: svm best params: sigma=0.25, C=1 (CV ROC=0.732) 
+[21:43:50]  female: tuning knn (grid size 15) 
+[21:43:52]  female: knn best params: k=31 (CV ROC=0.741) 
+[21:43:52]  female: tuning ann (grid size 20) 
+# weights:  10
+initial  value 213.378951 
+iter  10 value 190.825077
+iter  20 value 183.923856
+iter  30 value 182.808940
+iter  40 value 182.679240
+iter  50 value 182.345873
+iter  60 value 182.328851
+final  value 182.315129 
+converged
+# weights:  28
+initial  value 217.468707 
+iter  10 value 189.267933
+iter  20 value 175.640838
+iter  30 value 155.750217
+iter  40 value 150.538607
+iter  50 value 150.006092
+iter  60 value 149.956831
+iter  70 value 149.900198
+iter  80 value 149.671061
+iter  90 value 149.351486
+iter 100 value 149.212781
+final  value 149.212781 
+stopped after 100 iterations
+# weights:  46
+initial  value 220.391155 
+iter  10 value 183.358704
+iter  20 value 162.305936
+iter  30 value 154.774430
+iter  40 value 149.759121
+iter  50 value 149.333325
+iter  60 value 149.133039
+iter  70 value 148.942473
+iter  80 value 148.780336
+iter  90 value 148.620933
+iter 100 value 148.585991
+final  value 148.585991 
+stopped after 100 iterations
+# weights:  64
+initial  value 220.983086 
+iter  10 value 184.580430
+iter  20 value 159.095152
+iter  30 value 127.253824
+iter  40 value 115.208146
+iter  50 value 107.226163
+iter  60 value 106.561247
+iter  70 value 106.320074
+iter  80 value 106.053195
+iter  90 value 105.320830
+iter 100 value 105.039350
+final  value 105.039350 
+stopped after 100 iterations
+# weights:  10
+initial  value 225.492171 
+iter  10 value 190.799282
+iter  20 value 189.477596
+iter  30 value 189.341488
+iter  40 value 189.319754
+final  value 189.313975 
+converged
+# weights:  28
+initial  value 224.344262 
+iter  10 value 185.119722
+iter  20 value 175.098422
+iter  30 value 167.253866
+iter  40 value 165.009599
+iter  50 value 164.888179
+iter  60 value 164.696038
+iter  70 value 164.685179
+iter  80 value 164.676936
+final  value 164.675913 
+converged
+# weights:  46
+initial  value 222.180011 
+iter  10 value 185.593577
+iter  20 value 163.758647
+iter  30 value 157.460592
+iter  40 value 154.380866
+iter  50 value 151.849660
+iter  60 value 150.023386
+iter  70 value 148.700065
+iter  80 value 148.285637
+iter  90 value 148.175585
+iter 100 value 148.123378
+final  value 148.123378 
+stopped after 100 iterations
+# weights:  64
+initial  value 216.746629 
+iter  10 value 176.828301
+iter  20 value 151.107091
+iter  30 value 131.460802
+iter  40 value 124.005438
+iter  50 value 122.512560
+iter  60 value 121.872864
+iter  70 value 121.749443
+iter  80 value 121.565308
+iter  90 value 121.516778
+iter 100 value 121.324769
+final  value 121.324769 
+stopped after 100 iterations
+# weights:  10
+initial  value 217.261096 
+iter  10 value 189.204024
+iter  20 value 186.023021
+iter  30 value 185.985412
+final  value 185.985283 
+converged
+# weights:  28
+initial  value 254.598613 
+iter  10 value 189.823426
+iter  20 value 181.203468
+iter  30 value 174.602615
+iter  40 value 170.288422
+iter  50 value 169.196697
+iter  60 value 168.397237
+iter  70 value 168.340412
+iter  80 value 168.334643
+final  value 168.333977 
+converged
+# weights:  46
+initial  value 216.129558 
+iter  10 value 185.079017
+iter  20 value 165.301334
+iter  30 value 158.878443
+iter  40 value 151.160241
+iter  50 value 150.097688
+iter  60 value 148.048309
+iter  70 value 146.374761
+iter  80 value 146.095050
+iter  90 value 146.036133
+iter 100 value 146.033202
+final  value 146.033202 
+stopped after 100 iterations
+# weights:  64
+initial  value 247.831421 
+iter  10 value 183.403609
+iter  20 value 158.630970
+iter  30 value 150.719473
+iter  40 value 148.208220
+iter  50 value 144.090948
+iter  60 value 141.060013
+iter  70 value 138.290905
+iter  80 value 134.533634
+iter  90 value 133.424714
+iter 100 value 131.620467
+final  value 131.620467 
+stopped after 100 iterations
+# weights:  10
+initial  value 214.236572 
+iter  10 value 192.036984
+iter  20 value 191.422494
+final  value 191.422282 
+converged
+# weights:  28
+initial  value 243.122495 
+iter  10 value 190.643327
+iter  20 value 185.954982
+iter  30 value 184.247215
+iter  40 value 184.085245
+iter  50 value 183.849892
+iter  60 value 183.449763
+iter  70 value 183.137059
+iter  80 value 182.967436
+iter  90 value 181.915460
+iter 100 value 181.054458
+final  value 181.054458 
+stopped after 100 iterations
+# weights:  46
+initial  value 241.474317 
+iter  10 value 190.131510
+iter  20 value 181.481604
+iter  30 value 175.872092
+iter  40 value 172.865277
+iter  50 value 171.549422
+iter  60 value 171.153573
+iter  70 value 171.133992
+final  value 171.133593 
+converged
+# weights:  64
+initial  value 214.333250 
+iter  10 value 189.990640
+iter  20 value 183.252069
+iter  30 value 175.585445
+iter  40 value 170.682346
+iter  50 value 169.328847
+iter  60 value 168.359194
+iter  70 value 164.542391
+iter  80 value 162.815026
+iter  90 value 162.569529
+iter 100 value 162.506289
+final  value 162.506289 
+stopped after 100 iterations
+# weights:  10
+initial  value 218.143043 
+iter  10 value 201.530130
+iter  20 value 200.891213
+final  value 200.891151 
+converged
+# weights:  28
+initial  value 221.968853 
+iter  10 value 200.441250
+iter  20 value 199.886333
+iter  30 value 199.877261
+final  value 199.875597 
+converged
+# weights:  46
+initial  value 250.279618 
+iter  10 value 200.675860
+iter  20 value 199.907443
+iter  30 value 199.871251
+iter  40 value 199.869989
+final  value 199.869926 
+converged
+# weights:  64
+initial  value 275.758444 
+iter  10 value 202.787970
+iter  20 value 199.962864
+iter  30 value 199.882092
+iter  40 value 199.871311
+iter  50 value 199.867897
+iter  60 value 199.867560
+final  value 199.867515 
+converged
+# weights:  10
+initial  value 234.038363 
+iter  10 value 188.055404
+iter  20 value 181.194102
+iter  30 value 177.854134
+iter  40 value 176.797798
+iter  50 value 176.481171
+iter  60 value 176.437980
+iter  70 value 176.414442
+iter  80 value 176.412226
+iter  90 value 176.398037
+iter 100 value 176.397367
+final  value 176.397367 
+stopped after 100 iterations
+# weights:  28
+initial  value 227.841094 
+iter  10 value 184.628779
+iter  20 value 162.823424
+iter  30 value 150.409515
+iter  40 value 147.226324
+iter  50 value 146.990390
+iter  60 value 146.796958
+iter  70 value 146.716068
+iter  80 value 145.789573
+iter  90 value 145.244298
+iter 100 value 145.119909
+final  value 145.119909 
+stopped after 100 iterations
+# weights:  46
+initial  value 229.644893 
+iter  10 value 172.866319
+iter  20 value 159.870557
+iter  30 value 143.714129
+iter  40 value 130.608393
+iter  50 value 124.337672
+iter  60 value 122.499281
+iter  70 value 122.311455
+iter  80 value 122.287212
+iter  90 value 122.266845
+iter 100 value 122.242252
+final  value 122.242252 
+stopped after 100 iterations
+# weights:  64
+initial  value 246.041950 
+iter  10 value 173.041013
+iter  20 value 136.392728
+iter  30 value 117.497131
+iter  40 value 106.458147
+iter  50 value 102.669651
+iter  60 value 101.880957
+iter  70 value 101.702958
+iter  80 value 101.652017
+iter  90 value 101.633029
+iter 100 value 101.592309
+final  value 101.592309 
+stopped after 100 iterations
+# weights:  10
+initial  value 216.896401 
+iter  10 value 185.260752
+iter  20 value 178.624405
+iter  30 value 178.045513
+iter  40 value 177.986917
+iter  50 value 177.978634
+iter  60 value 177.977933
+iter  60 value 177.977933
+iter  60 value 177.977933
+final  value 177.977933 
+converged
+# weights:  28
+initial  value 213.144003 
+iter  10 value 182.333043
+iter  20 value 167.187002
+iter  30 value 153.632821
+iter  40 value 151.041786
+iter  50 value 150.423118
+iter  60 value 150.086259
+iter  70 value 149.964653
+iter  80 value 149.801874
+iter  90 value 149.793644
+final  value 149.788070 
+converged
+# weights:  46
+initial  value 215.096648 
+iter  10 value 177.217096
+iter  20 value 160.264546
+iter  30 value 152.101979
+iter  40 value 150.941723
+iter  50 value 150.752311
+iter  60 value 150.590689
+iter  70 value 150.529674
+iter  80 value 150.525313
+iter  90 value 150.522602
+iter 100 value 150.520900
+final  value 150.520900 
+stopped after 100 iterations
+# weights:  64
+initial  value 242.876449 
+iter  10 value 177.360781
+iter  20 value 154.231436
+iter  30 value 138.863373
+iter  40 value 128.189263
+iter  50 value 124.882347
+iter  60 value 122.612895
+iter  70 value 121.947452
+iter  80 value 121.336887
+iter  90 value 120.860861
+iter 100 value 120.700784
+final  value 120.700784 
+stopped after 100 iterations
+# weights:  10
+initial  value 227.870122 
+iter  10 value 189.378936
+iter  20 value 183.472472
+iter  30 value 181.728893
+iter  40 value 181.251153
+final  value 181.251110 
+converged
+# weights:  28
+initial  value 227.688646 
+iter  10 value 179.819200
+iter  20 value 169.990827
+iter  30 value 168.592186
+iter  40 value 168.534453
+iter  50 value 168.528023
+iter  60 value 168.522461
+iter  70 value 167.819829
+iter  80 value 165.933589
+iter  90 value 165.214723
+iter 100 value 165.163226
+final  value 165.163226 
+stopped after 100 iterations
+# weights:  46
+initial  value 229.945434 
+iter  10 value 180.027197
+iter  20 value 163.608509
+iter  30 value 151.302815
+iter  40 value 145.450494
+iter  50 value 142.836028
+iter  60 value 141.749482
+iter  70 value 141.133894
+iter  80 value 140.986487
+iter  90 value 140.953875
+iter 100 value 140.952032
+final  value 140.952032 
+stopped after 100 iterations
+# weights:  64
+initial  value 264.259409 
+iter  10 value 171.644489
+iter  20 value 141.022314
+iter  30 value 128.670333
+iter  40 value 121.386405
+iter  50 value 117.601286
+iter  60 value 116.398251
+iter  70 value 115.693003
+iter  80 value 114.932968
+iter  90 value 114.576831
+iter 100 value 113.210275
+final  value 113.210275 
+stopped after 100 iterations
+# weights:  10
+initial  value 228.628444 
+iter  10 value 187.322285
+iter  20 value 186.524460
+iter  20 value 186.524459
+iter  20 value 186.524459
+final  value 186.524459 
+converged
+# weights:  28
+initial  value 219.932845 
+iter  10 value 183.384339
+iter  20 value 178.363277
+iter  30 value 177.875399
+iter  40 value 177.074564
+iter  50 value 176.497534
+final  value 176.484132 
+converged
+# weights:  46
+initial  value 277.157846 
+iter  10 value 185.545839
+iter  20 value 178.083392
+iter  30 value 173.301743
+iter  40 value 167.443339
+iter  50 value 166.458064
+iter  60 value 165.697587
+iter  70 value 165.520682
+iter  80 value 165.477117
+iter  90 value 165.473532
+final  value 165.473521 
+converged
+# weights:  64
+initial  value 271.140719 
+iter  10 value 183.542623
+iter  20 value 168.930088
+iter  30 value 159.398078
+iter  40 value 154.420729
+iter  50 value 153.071286
+iter  60 value 152.535966
+iter  70 value 152.200975
+iter  80 value 152.190386
+final  value 152.189303 
+converged
+# weights:  10
+initial  value 218.426264 
+iter  10 value 197.729608
+iter  20 value 197.636544
+iter  20 value 197.636544
+iter  20 value 197.636544
+final  value 197.636544 
+converged
+# weights:  28
+initial  value 247.363145 
+iter  10 value 198.545639
+iter  20 value 196.325062
+iter  30 value 196.317982
+final  value 196.317789 
+converged
+# weights:  46
+initial  value 239.442065 
+iter  10 value 196.591849
+iter  20 value 196.326584
+iter  30 value 196.319220
+iter  40 value 196.317638
+final  value 196.317563 
+converged
+# weights:  64
+initial  value 254.210080 
+iter  10 value 198.251905
+iter  20 value 196.357531
+iter  30 value 196.327195
+iter  40 value 196.324992
+iter  50 value 196.323361
+iter  60 value 196.319068
+iter  70 value 196.318090
+iter  80 value 196.317527
+final  value 196.317498 
+converged
+# weights:  10
+initial  value 213.029112 
+iter  10 value 185.429206
+iter  20 value 178.595481
+iter  30 value 178.117799
+iter  40 value 178.098210
+iter  50 value 178.030243
+iter  60 value 178.022230
+iter  70 value 178.000335
+iter  80 value 177.997568
+iter  90 value 177.992952
+iter 100 value 177.991016
+final  value 177.991016 
+stopped after 100 iterations
+# weights:  28
+initial  value 245.725375 
+iter  10 value 185.548061
+iter  20 value 170.254562
+iter  30 value 162.892495
+iter  40 value 160.961405
+iter  50 value 160.013151
+iter  60 value 159.797226
+iter  70 value 159.744235
+iter  80 value 159.560087
+iter  90 value 158.675364
+iter 100 value 158.486961
+final  value 158.486961 
+stopped after 100 iterations
+# weights:  46
+initial  value 222.727584 
+iter  10 value 178.500826
+iter  20 value 161.216740
+iter  30 value 152.600790
+iter  40 value 147.435748
+iter  50 value 143.921730
+iter  60 value 136.087204
+iter  70 value 134.066323
+iter  80 value 133.076777
+iter  90 value 132.224655
+iter 100 value 130.864701
+final  value 130.864701 
+stopped after 100 iterations
+# weights:  64
+initial  value 205.168311 
+iter  10 value 175.317991
+iter  20 value 159.997675
+iter  30 value 144.639029
+iter  40 value 133.505050
+iter  50 value 128.103725
+iter  60 value 127.460454
+iter  70 value 127.138779
+iter  80 value 126.924638
+iter  90 value 126.752456
+iter 100 value 126.438586
+final  value 126.438586 
+stopped after 100 iterations
+# weights:  10
+initial  value 233.198005 
+iter  10 value 187.077133
+iter  20 value 182.099807
+iter  30 value 181.123111
+iter  40 value 181.060875
+final  value 181.047064 
+converged
+# weights:  28
+initial  value 244.168277 
+iter  10 value 185.011205
+iter  20 value 165.934922
+iter  30 value 158.451177
+iter  40 value 157.380186
+iter  50 value 157.108222
+iter  60 value 156.515982
+iter  70 value 156.369569
+iter  80 value 156.121395
+iter  90 value 156.106377
+iter 100 value 156.104332
+final  value 156.104332 
+stopped after 100 iterations
+# weights:  46
+initial  value 216.823317 
+iter  10 value 183.440855
+iter  20 value 156.290324
+iter  30 value 145.904451
+iter  40 value 142.322175
+iter  50 value 138.954721
+iter  60 value 137.677775
+iter  70 value 137.329421
+iter  80 value 137.053110
+iter  90 value 136.853133
+iter 100 value 136.840117
+final  value 136.840117 
+stopped after 100 iterations
+# weights:  64
+initial  value 241.231151 
+iter  10 value 176.656208
+iter  20 value 147.379181
+iter  30 value 134.676086
+iter  40 value 128.677547
+iter  50 value 123.476426
+iter  60 value 121.484405
+iter  70 value 121.101979
+iter  80 value 120.540835
+iter  90 value 120.469776
+iter 100 value 120.432073
+final  value 120.432073 
+stopped after 100 iterations
+# weights:  10
+initial  value 226.209838 
+iter  10 value 185.990822
+iter  20 value 182.792500
+iter  30 value 182.743227
+final  value 182.740539 
+converged
+# weights:  28
+initial  value 220.961366 
+iter  10 value 182.320869
+iter  20 value 177.173317
+iter  30 value 174.518774
+iter  40 value 174.324063
+iter  50 value 174.320911
+final  value 174.320893 
+converged
+# weights:  46
+initial  value 221.354993 
+iter  10 value 185.413856
+iter  20 value 173.615210
+iter  30 value 155.210612
+iter  40 value 146.592392
+iter  50 value 144.317146
+iter  60 value 144.019784
+iter  70 value 143.975908
+iter  80 value 143.117274
+iter  90 value 139.495582
+iter 100 value 137.504116
+final  value 137.504116 
+stopped after 100 iterations
+# weights:  64
+initial  value 297.410433 
+iter  10 value 176.875566
+iter  20 value 150.088967
+iter  30 value 127.430647
+iter  40 value 122.545540
+iter  50 value 120.890139
+iter  60 value 119.099041
+iter  70 value 118.397925
+iter  80 value 117.632307
+iter  90 value 116.728981
+iter 100 value 116.596109
+final  value 116.596109 
+stopped after 100 iterations
+# weights:  10
+initial  value 223.526378 
+iter  10 value 188.369099
+iter  20 value 186.923008
+iter  30 value 186.915511
+final  value 186.915497 
+converged
+# weights:  28
+initial  value 233.787574 
+iter  10 value 186.645899
+iter  20 value 178.497404
+iter  30 value 176.304456
+iter  40 value 176.185200
+final  value 176.183328 
+converged
+# weights:  46
+initial  value 227.482733 
+iter  10 value 184.788198
+iter  20 value 172.026933
+iter  30 value 164.723582
+iter  40 value 163.564911
+iter  50 value 162.495401
+iter  60 value 161.908262
+iter  70 value 161.212646
+iter  80 value 161.195236
+final  value 161.194400 
+converged
+# weights:  64
+initial  value 228.328100 
+iter  10 value 186.750905
+iter  20 value 164.474295
+iter  30 value 160.179939
+iter  40 value 159.439109
+iter  50 value 159.029483
+iter  60 value 158.846474
+iter  70 value 158.825213
+iter  80 value 158.822481
+iter  90 value 158.822427
+iter  90 value 158.822426
+iter  90 value 158.822426
+final  value 158.822426 
+converged
+# weights:  10
+initial  value 210.047583 
+iter  10 value 197.368445
+final  value 197.289280 
+converged
+# weights:  28
+initial  value 252.433316 
+iter  10 value 199.169308
+iter  20 value 196.134676
+iter  30 value 195.963139
+iter  40 value 195.951231
+iter  50 value 195.950665
+iter  60 value 195.908031
+iter  70 value 195.895256
+final  value 195.894932 
+converged
+# weights:  46
+initial  value 237.797925 
+iter  10 value 196.072672
+iter  20 value 195.892521
+iter  30 value 195.889267
+iter  40 value 195.888810
+final  value 195.888645 
+converged
+# weights:  64
+initial  value 224.005678 
+iter  10 value 196.122882
+iter  20 value 195.957104
+iter  30 value 195.890558
+iter  40 value 195.887183
+final  value 195.887122 
+converged
+# weights:  10
+initial  value 212.419105 
+iter  10 value 186.537709
+iter  20 value 179.822424
+iter  30 value 178.181672
+iter  40 value 177.399183
+final  value 177.398733 
+converged
+# weights:  28
+initial  value 215.657881 
+iter  10 value 181.512265
+iter  20 value 167.170974
+iter  30 value 159.977884
+iter  40 value 152.330111
+iter  50 value 151.485563
+iter  60 value 151.133117
+iter  70 value 151.109791
+iter  80 value 151.088606
+iter  90 value 150.952225
+iter 100 value 150.936935
+final  value 150.936935 
+stopped after 100 iterations
+# weights:  46
+initial  value 221.961434 
+iter  10 value 179.972681
+iter  20 value 161.394480
+iter  30 value 150.852607
+iter  40 value 141.201798
+iter  50 value 137.482472
+iter  60 value 137.091125
+iter  70 value 136.875796
+iter  80 value 136.862731
+iter  90 value 136.860709
+iter 100 value 136.859832
+final  value 136.859832 
+stopped after 100 iterations
+# weights:  64
+initial  value 230.060261 
+iter  10 value 170.676136
+iter  20 value 147.426606
+iter  30 value 133.333123
+iter  40 value 115.521674
+iter  50 value 104.576811
+iter  60 value 100.177383
+iter  70 value 98.025069
+iter  80 value 97.859563
+iter  90 value 97.781309
+iter 100 value 97.660784
+final  value 97.660784 
+stopped after 100 iterations
+# weights:  10
+initial  value 219.550579 
+iter  10 value 186.599578
+iter  20 value 182.392905
+iter  30 value 180.144873
+iter  40 value 179.832383
+iter  50 value 179.585320
+final  value 179.585089 
+converged
+# weights:  28
+initial  value 228.455300 
+iter  10 value 184.646898
+iter  20 value 175.596489
+iter  30 value 162.477831
+iter  40 value 159.268495
+iter  50 value 157.329077
+iter  60 value 157.259908
+iter  70 value 157.111211
+iter  80 value 156.699909
+iter  90 value 156.599084
+iter 100 value 156.582801
+final  value 156.582801 
+stopped after 100 iterations
+# weights:  46
+initial  value 218.965072 
+iter  10 value 167.875974
+iter  20 value 145.631315
+iter  30 value 136.965162
+iter  40 value 135.616602
+iter  50 value 134.781454
+iter  60 value 134.697795
+iter  70 value 134.692069
+iter  80 value 134.688001
+iter  90 value 134.686924
+final  value 134.686149 
+converged
+# weights:  64
+initial  value 213.648370 
+iter  10 value 176.861450
+iter  20 value 146.965513
+iter  30 value 132.927461
+iter  40 value 124.297334
+iter  50 value 121.939320
+iter  60 value 120.699224
+iter  70 value 119.627404
+iter  80 value 118.825756
+iter  90 value 118.754372
+iter 100 value 118.734732
+final  value 118.734732 
+stopped after 100 iterations
+# weights:  10
+initial  value 213.097123 
+iter  10 value 187.435319
+iter  20 value 182.709388
+iter  30 value 182.280558
+final  value 182.227947 
+converged
+# weights:  28
+initial  value 214.739320 
+iter  10 value 185.958926
+iter  20 value 180.113639
+iter  30 value 177.498944
+iter  40 value 176.943481
+iter  50 value 176.491649
+iter  60 value 176.486748
+final  value 176.486729 
+converged
+# weights:  46
+initial  value 212.754917 
+iter  10 value 183.518123
+iter  20 value 167.480523
+iter  30 value 158.958903
+iter  40 value 156.103649
+iter  50 value 153.709970
+iter  60 value 152.109625
+iter  70 value 151.763996
+iter  80 value 151.720899
+iter  90 value 151.705315
+iter 100 value 151.701755
+final  value 151.701755 
+stopped after 100 iterations
+# weights:  64
+initial  value 215.431595 
+iter  10 value 184.259155
+iter  20 value 160.578791
+iter  30 value 141.216934
+iter  40 value 137.136947
+iter  50 value 132.776091
+iter  60 value 129.975722
+iter  70 value 128.617685
+iter  80 value 128.228365
+iter  90 value 127.402470
+iter 100 value 124.504202
+final  value 124.504202 
+stopped after 100 iterations
+# weights:  10
+initial  value 222.019842 
+iter  10 value 188.419001
+final  value 187.298744 
+converged
+# weights:  28
+initial  value 240.647040 
+iter  10 value 187.044520
+iter  20 value 179.104111
+iter  30 value 173.324305
+iter  40 value 172.270063
+iter  50 value 172.230656
+final  value 172.230642 
+converged
+# weights:  46
+initial  value 213.373757 
+iter  10 value 187.860770
+iter  20 value 175.244429
+iter  30 value 168.317278
+iter  40 value 167.139162
+iter  50 value 166.729079
+iter  60 value 166.550941
+iter  70 value 166.492022
+iter  80 value 166.469703
+final  value 166.469696 
+converged
+# weights:  64
+initial  value 224.877027 
+iter  10 value 185.248017
+iter  20 value 176.438854
+iter  30 value 169.907729
+iter  40 value 162.282641
+iter  50 value 159.573594
+iter  60 value 158.576681
+iter  70 value 158.212182
+iter  80 value 158.065319
+iter  90 value 158.021331
+iter 100 value 158.019957
+final  value 158.019957 
+stopped after 100 iterations
+# weights:  10
+initial  value 219.281872 
+iter  10 value 200.949460
+iter  20 value 198.990560
+iter  20 value 198.990559
+iter  20 value 198.990559
+final  value 198.990559 
+converged
+# weights:  28
+initial  value 233.890559 
+iter  10 value 200.722752
+iter  20 value 197.622182
+iter  30 value 197.560362
+final  value 197.558648 
+converged
+# weights:  46
+initial  value 230.885241 
+iter  10 value 198.804142
+iter  20 value 197.575520
+iter  30 value 197.542536
+iter  40 value 197.537069
+final  value 197.536968 
+converged
+# weights:  64
+initial  value 244.563320 
+iter  10 value 199.587400
+iter  20 value 197.530785
+iter  30 value 197.515089
+iter  40 value 197.502141
+iter  50 value 197.496974
+iter  60 value 197.495830
+iter  60 value 197.495829
+iter  60 value 197.495829
+final  value 197.495829 
+converged
+# weights:  10
+initial  value 217.059534 
+iter  10 value 187.467647
+iter  20 value 186.896321
+final  value 186.896000 
+converged
+# weights:  28
+initial  value 240.007823 
+iter  10 value 184.989698
+iter  20 value 174.970233
+iter  30 value 162.048167
+iter  40 value 157.304571
+iter  50 value 156.230556
+iter  60 value 156.144812
+iter  70 value 156.133828
+iter  80 value 156.112197
+iter  90 value 156.068722
+iter 100 value 156.035874
+final  value 156.035874 
+stopped after 100 iterations
+# weights:  46
+initial  value 254.975562 
+iter  10 value 179.731779
+iter  20 value 162.384453
+iter  30 value 147.722448
+iter  40 value 130.705911
+iter  50 value 127.827438
+iter  60 value 125.621273
+iter  70 value 125.178069
+iter  80 value 125.115178
+iter  90 value 125.103967
+iter 100 value 125.097720
+final  value 125.097720 
+stopped after 100 iterations
+# weights:  64
+initial  value 250.804136 
+iter  10 value 185.042327
+iter  20 value 163.731654
+iter  30 value 142.194782
+iter  40 value 131.265265
+iter  50 value 121.445584
+iter  60 value 119.727566
+iter  70 value 119.385733
+iter  80 value 119.040105
+iter  90 value 118.804903
+iter 100 value 118.730621
+final  value 118.730621 
+stopped after 100 iterations
+# weights:  10
+initial  value 220.674965 
+iter  10 value 187.543241
+iter  20 value 186.774369
+iter  30 value 186.557070
+iter  40 value 186.470827
+iter  50 value 186.334901
+iter  60 value 186.332270
+iter  70 value 186.183480
+iter  80 value 186.168039
+final  value 186.167385 
+converged
+# weights:  28
+initial  value 212.766323 
+iter  10 value 182.434716
+iter  20 value 172.881352
+iter  30 value 165.999341
+iter  40 value 164.871694
+iter  50 value 164.592369
+iter  60 value 164.443716
+iter  70 value 164.355680
+iter  80 value 164.219862
+iter  90 value 164.173773
+iter 100 value 164.170437
+final  value 164.170437 
+stopped after 100 iterations
+# weights:  46
+initial  value 216.236570 
+iter  10 value 184.377466
+iter  20 value 163.042596
+iter  30 value 151.951323
+iter  40 value 141.690147
+iter  50 value 133.517877
+iter  60 value 129.944408
+iter  70 value 129.354689
+iter  80 value 128.988563
+iter  90 value 128.953166
+iter 100 value 128.938882
+final  value 128.938882 
+stopped after 100 iterations
+# weights:  64
+initial  value 226.997506 
+iter  10 value 184.850891
+iter  20 value 165.722361
+iter  30 value 138.160683
+iter  40 value 120.004653
+iter  50 value 115.676055
+iter  60 value 113.196428
+iter  70 value 111.303682
+iter  80 value 110.568930
+iter  90 value 110.393200
+iter 100 value 110.329364
+final  value 110.329364 
+stopped after 100 iterations
+# weights:  10
+initial  value 234.327603 
+iter  10 value 188.110615
+iter  20 value 187.133413
+final  value 187.133400 
+converged
+# weights:  28
+initial  value 223.330727 
+iter  10 value 184.055685
+iter  20 value 181.015816
+iter  30 value 177.708799
+iter  40 value 174.811330
+iter  50 value 170.634591
+iter  60 value 168.929384
+iter  70 value 168.556769
+iter  80 value 166.811222
+iter  90 value 166.601690
+iter 100 value 166.600926
+final  value 166.600926 
+stopped after 100 iterations
+# weights:  46
+initial  value 228.827302 
+iter  10 value 176.467279
+iter  20 value 163.302837
+iter  30 value 154.543133
+iter  40 value 152.825157
+iter  50 value 152.370556
+iter  60 value 152.197254
+iter  70 value 152.164769
+iter  80 value 152.163700
+final  value 152.163697 
+converged
+# weights:  64
+initial  value 208.391660 
+iter  10 value 184.274996
+iter  20 value 158.622870
+iter  30 value 148.129483
+iter  40 value 140.631596
+iter  50 value 135.860998
+iter  60 value 131.251198
+iter  70 value 125.517894
+iter  80 value 122.439168
+iter  90 value 121.994724
+iter 100 value 121.865452
+final  value 121.865452 
+stopped after 100 iterations
+# weights:  10
+initial  value 230.507045 
+iter  10 value 191.518869
+iter  20 value 188.705623
+final  value 188.703148 
+converged
+# weights:  28
+initial  value 228.379785 
+iter  10 value 188.032608
+iter  20 value 182.876922
+iter  30 value 181.197513
+iter  40 value 180.754873
+iter  50 value 180.644961
+final  value 180.644767 
+converged
+# weights:  46
+initial  value 212.643920 
+iter  10 value 186.599027
+iter  20 value 177.636339
+iter  30 value 170.299152
+iter  40 value 168.396241
+iter  50 value 167.308711
+iter  60 value 166.870264
+iter  70 value 166.857224
+final  value 166.857205 
+converged
+# weights:  64
+initial  value 217.812506 
+iter  10 value 186.802928
+iter  20 value 176.677434
+iter  30 value 171.033587
+iter  40 value 164.309312
+iter  50 value 162.425869
+iter  60 value 161.508426
+iter  70 value 161.127073
+iter  80 value 161.068183
+iter  90 value 161.045264
+iter 100 value 160.996396
+final  value 160.996396 
+stopped after 100 iterations
+# weights:  10
+initial  value 221.568319 
+iter  10 value 198.355174
+final  value 198.306830 
+converged
+# weights:  28
+initial  value 220.257880 
+iter  10 value 197.306481
+iter  20 value 196.985571
+iter  30 value 196.951730
+final  value 196.951211 
+converged
+# weights:  46
+initial  value 244.931971 
+iter  10 value 197.571236
+iter  20 value 196.992139
+iter  30 value 196.955633
+iter  40 value 196.950184
+iter  50 value 196.949809
+final  value 196.949753 
+converged
+# weights:  64
+initial  value 241.693280 
+iter  10 value 197.191244
+iter  20 value 196.979128
+iter  30 value 196.950865
+iter  40 value 196.949607
+final  value 196.949404 
+converged
+# weights:  10
+initial  value 223.268167 
+iter  10 value 190.343091
+iter  20 value 187.563024
+iter  30 value 185.613096
+iter  40 value 184.546263
+iter  50 value 184.129867
+iter  60 value 184.098022
+final  value 184.097946 
+converged
+# weights:  28
+initial  value 230.914079 
+iter  10 value 187.914404
+iter  20 value 183.867232
+iter  30 value 180.583296
+iter  40 value 180.240155
+iter  50 value 180.095566
+iter  60 value 179.878341
+iter  70 value 179.716424
+iter  80 value 179.540801
+iter  90 value 179.345671
+iter 100 value 179.191998
+final  value 179.191998 
+stopped after 100 iterations
+# weights:  46
+initial  value 233.237497 
+iter  10 value 184.575136
+iter  20 value 171.031888
+iter  30 value 154.077869
+iter  40 value 147.224664
+iter  50 value 143.356452
+iter  60 value 143.112621
+iter  70 value 143.020427
+iter  80 value 142.938075
+iter  90 value 142.753755
+iter 100 value 142.647260
+final  value 142.647260 
+stopped after 100 iterations
+# weights:  64
+initial  value 258.002618 
+iter  10 value 184.042445
+iter  20 value 152.286501
+iter  30 value 133.719973
+iter  40 value 121.638945
+iter  50 value 112.246830
+iter  60 value 110.659304
+iter  70 value 109.495870
+iter  80 value 109.210164
+iter  90 value 109.124154
+iter 100 value 108.996671
+final  value 108.996671 
+stopped after 100 iterations
+# weights:  10
+initial  value 258.829377 
+iter  10 value 193.111214
+iter  20 value 188.483661
+iter  30 value 186.835036
+iter  40 value 186.165788
+final  value 186.165500 
+converged
+# weights:  28
+initial  value 220.121853 
+iter  10 value 188.084100
+iter  20 value 167.443880
+iter  30 value 165.724550
+iter  40 value 165.442913
+iter  50 value 165.433380
+iter  60 value 165.424235
+iter  70 value 165.422913
+iter  80 value 165.422424
+final  value 165.422412 
+converged
+# weights:  46
+initial  value 214.979701 
+iter  10 value 179.197114
+iter  20 value 159.698470
+iter  30 value 149.975653
+iter  40 value 137.345384
+iter  50 value 134.039136
+iter  60 value 133.676701
+iter  70 value 133.541316
+iter  80 value 133.482320
+iter  90 value 133.478873
+iter 100 value 133.475836
+final  value 133.475836 
+stopped after 100 iterations
+# weights:  64
+initial  value 240.614422 
+iter  10 value 187.150857
+iter  20 value 155.055544
+iter  30 value 138.845285
+iter  40 value 131.151264
+iter  50 value 127.850935
+iter  60 value 126.330337
+iter  70 value 125.207557
+iter  80 value 124.738924
+iter  90 value 122.001625
+iter 100 value 120.763013
+final  value 120.763013 
+stopped after 100 iterations
+# weights:  10
+initial  value 218.516806 
+iter  10 value 191.326879
+iter  20 value 191.044369
+iter  30 value 191.009124
+final  value 191.009104 
+converged
+# weights:  28
+initial  value 228.709427 
+iter  10 value 184.484279
+iter  20 value 170.177262
+iter  30 value 164.387552
+iter  40 value 163.365083
+iter  50 value 162.918968
+iter  60 value 162.815299
+iter  70 value 162.812143
+iter  80 value 162.810404
+final  value 162.810393 
+converged
+# weights:  46
+initial  value 219.556803 
+iter  10 value 188.027137
+iter  20 value 170.550780
+iter  30 value 160.984260
+iter  40 value 155.883231
+iter  50 value 153.458826
+iter  60 value 152.027224
+iter  70 value 150.953287
+iter  80 value 149.722237
+iter  90 value 148.074295
+iter 100 value 147.974042
+final  value 147.974042 
+stopped after 100 iterations
+# weights:  64
+initial  value 233.379540 
+iter  10 value 187.417372
+iter  20 value 165.487449
+iter  30 value 149.929550
+iter  40 value 138.670553
+iter  50 value 136.249985
+iter  60 value 134.870951
+iter  70 value 131.902193
+iter  80 value 126.001953
+iter  90 value 124.444301
+iter 100 value 123.503584
+final  value 123.503584 
+stopped after 100 iterations
+# weights:  10
+initial  value 221.391702 
+iter  10 value 191.581636
+iter  20 value 191.243734
+iter  20 value 191.243734
+iter  20 value 191.243734
+final  value 191.243734 
+converged
+# weights:  28
+initial  value 247.886718 
+iter  10 value 191.628568
+iter  20 value 186.026248
+iter  30 value 180.716912
+iter  40 value 179.399231
+iter  50 value 179.133773
+iter  60 value 179.129894
+final  value 179.129886 
+converged
+# weights:  46
+initial  value 226.496939 
+iter  10 value 184.258645
+iter  20 value 174.849337
+iter  30 value 172.363375
+iter  40 value 169.932313
+iter  50 value 166.600440
+iter  60 value 165.108955
+iter  70 value 164.802536
+iter  80 value 164.778300
+final  value 164.778237 
+converged
+# weights:  64
+initial  value 215.203676 
+iter  10 value 188.477129
+iter  20 value 170.010441
+iter  30 value 160.087641
+iter  40 value 157.183511
+iter  50 value 156.394460
+iter  60 value 156.090002
+iter  70 value 156.069349
+iter  80 value 156.068240
+final  value 156.068228 
+converged
+# weights:  10
+initial  value 227.681904 
+iter  10 value 201.028795
+iter  20 value 200.557645
+iter  20 value 200.557645
+iter  20 value 200.557645
+final  value 200.557645 
+converged
+# weights:  28
+initial  value 228.068040 
+iter  10 value 199.754519
+iter  20 value 199.508497
+iter  30 value 199.491152
+iter  40 value 199.477067
+final  value 199.477062 
+converged
+# weights:  46
+initial  value 225.346802 
+iter  10 value 200.212583
+iter  20 value 199.492280
+iter  30 value 199.475836
+iter  40 value 199.467201
+iter  50 value 199.466282
+iter  50 value 199.466282
+iter  50 value 199.466282
+final  value 199.466282 
+converged
+# weights:  64
+initial  value 255.707241 
+iter  10 value 199.934844
+iter  20 value 199.623000
+iter  30 value 199.477009
+iter  40 value 199.464968
+iter  50 value 199.461831
+final  value 199.461701 
+converged
+# weights:  10
+initial  value 215.120258 
+iter  10 value 179.700362
+iter  20 value 178.670198
+iter  30 value 177.186414
+iter  40 value 176.870683
+iter  50 value 176.795594
+iter  60 value 176.780593
+final  value 176.780285 
+converged
+# weights:  28
+initial  value 220.251567 
+iter  10 value 177.502089
+iter  20 value 166.495577
+iter  30 value 162.719013
+iter  40 value 156.897175
+iter  50 value 151.767913
+iter  60 value 149.319491
+iter  70 value 148.880832
+iter  80 value 148.038069
+iter  90 value 147.073822
+iter 100 value 147.020527
+final  value 147.020527 
+stopped after 100 iterations
+# weights:  46
+initial  value 223.563835 
+iter  10 value 179.379191
+iter  20 value 167.719053
+iter  30 value 153.204051
+iter  40 value 141.786819
+iter  50 value 136.187461
+iter  60 value 133.877785
+iter  70 value 131.102103
+iter  80 value 130.794706
+iter  90 value 130.755241
+iter 100 value 130.747014
+final  value 130.747014 
+stopped after 100 iterations
+# weights:  64
+initial  value 212.819618 
+iter  10 value 178.661737
+iter  20 value 156.123197
+iter  30 value 139.482270
+iter  40 value 129.528229
+iter  50 value 124.487904
+iter  60 value 119.881632
+iter  70 value 118.314237
+iter  80 value 117.753979
+iter  90 value 117.345714
+iter 100 value 117.188739
+final  value 117.188739 
+stopped after 100 iterations
+# weights:  10
+initial  value 222.686367 
+iter  10 value 179.905310
+iter  20 value 179.524700
+iter  30 value 179.063080
+iter  40 value 178.500545
+final  value 178.498357 
+converged
+# weights:  28
+initial  value 236.570347 
+iter  10 value 179.015805
+iter  20 value 174.080156
+iter  30 value 167.002980
+iter  40 value 166.370305
+iter  50 value 166.005613
+iter  60 value 165.728337
+iter  70 value 165.679879
+iter  80 value 165.649700
+iter  90 value 165.644642
+final  value 165.644514 
+converged
+# weights:  46
+initial  value 224.597104 
+iter  10 value 181.412915
+iter  20 value 166.478359
+iter  30 value 139.483549
+iter  40 value 129.778597
+iter  50 value 128.669882
+iter  60 value 127.541133
+iter  70 value 127.293910
+iter  80 value 126.878285
+iter  90 value 126.763063
+iter 100 value 126.693682
+final  value 126.693682 
+stopped after 100 iterations
+# weights:  64
+initial  value 244.414263 
+iter  10 value 174.741378
+iter  20 value 148.914969
+iter  30 value 120.266054
+iter  40 value 104.423320
+iter  50 value 99.935323
+iter  60 value 98.440702
+iter  70 value 97.003210
+iter  80 value 95.590272
+iter  90 value 93.903096
+iter 100 value 93.517583
+final  value 93.517583 
+stopped after 100 iterations
+# weights:  10
+initial  value 234.457630 
+iter  10 value 184.158526
+iter  20 value 179.558042
+iter  30 value 179.499356
+final  value 179.459756 
+converged
+# weights:  28
+initial  value 219.475527 
+iter  10 value 176.724958
+iter  20 value 169.649417
+iter  30 value 164.615981
+iter  40 value 163.475548
+iter  50 value 163.156359
+iter  60 value 163.102648
+iter  70 value 163.077900
+iter  80 value 162.747002
+iter  90 value 162.638949
+iter 100 value 162.638508
+final  value 162.638508 
+stopped after 100 iterations
+# weights:  46
+initial  value 216.400839 
+iter  10 value 172.896310
+iter  20 value 155.985879
+iter  30 value 144.591758
+iter  40 value 138.977443
+iter  50 value 136.148260
+iter  60 value 135.641975
+iter  70 value 135.592318
+iter  80 value 135.589377
+final  value 135.589269 
+converged
+# weights:  64
+initial  value 232.285488 
+iter  10 value 175.354696
+iter  20 value 153.124573
+iter  30 value 138.493930
+iter  40 value 133.842969
+iter  50 value 128.415873
+iter  60 value 126.621964
+iter  70 value 123.511196
+iter  80 value 118.964757
+iter  90 value 116.533052
+iter 100 value 115.455497
+final  value 115.455497 
+stopped after 100 iterations
+# weights:  10
+initial  value 217.949755 
+iter  10 value 187.304877
+iter  20 value 185.134152
+iter  30 value 183.138101
+iter  40 value 181.920713
+final  value 181.920532 
+converged
+# weights:  28
+initial  value 256.217604 
+iter  10 value 190.118945
+iter  20 value 179.781820
+iter  30 value 176.717702
+iter  40 value 176.508668
+iter  50 value 176.506377
+final  value 176.506347 
+converged
+# weights:  46
+initial  value 226.054394 
+iter  10 value 181.591271
+iter  20 value 174.372622
+iter  30 value 172.125624
+iter  40 value 170.418216
+iter  50 value 167.595808
+iter  60 value 166.833804
+iter  70 value 166.456620
+iter  80 value 165.517507
+iter  90 value 165.406382
+iter 100 value 164.887215
+final  value 164.887215 
+stopped after 100 iterations
+# weights:  64
+initial  value 222.511235 
+iter  10 value 178.094743
+iter  20 value 163.069477
+iter  30 value 158.536576
+iter  40 value 157.330842
+iter  50 value 154.631069
+iter  60 value 153.098910
+iter  70 value 152.827147
+iter  80 value 151.629221
+iter  90 value 151.015153
+iter 100 value 150.990348
+final  value 150.990348 
+stopped after 100 iterations
+# weights:  10
+initial  value 226.322062 
+iter  10 value 194.113233
+final  value 193.256591 
+converged
+# weights:  28
+initial  value 216.186176 
+iter  10 value 191.817987
+iter  20 value 191.400490
+iter  30 value 191.391693
+iter  30 value 191.391691
+iter  30 value 191.391691
+final  value 191.391691 
+converged
+# weights:  46
+initial  value 246.447378 
+iter  10 value 192.103869
+iter  20 value 191.423869
+iter  30 value 191.376525
+iter  40 value 191.364441
+iter  50 value 191.363340
+iter  50 value 191.363338
+iter  50 value 191.363338
+final  value 191.363338 
+converged
+# weights:  64
+initial  value 242.271147 
+iter  10 value 195.236532
+iter  20 value 191.451739
+iter  30 value 191.368186
+iter  40 value 191.363390
+iter  50 value 191.357762
+iter  60 value 191.354075
+final  value 191.354027 
+converged
+# weights:  10
+initial  value 219.958858 
+iter  10 value 187.945306
+iter  20 value 186.135909
+iter  30 value 182.090284
+iter  40 value 179.161515
+iter  50 value 178.919837
+iter  60 value 178.915876
+iter  70 value 178.909259
+iter  80 value 178.906280
+iter  90 value 178.893571
+final  value 178.893407 
+converged
+# weights:  28
+initial  value 254.599564 
+iter  10 value 182.134414
+iter  20 value 174.463681
+iter  30 value 168.835784
+iter  40 value 166.255721
+iter  50 value 166.153045
+iter  60 value 166.040538
+iter  70 value 165.975031
+iter  80 value 165.638526
+iter  90 value 165.105720
+iter 100 value 164.418160
+final  value 164.418160 
+stopped after 100 iterations
+# weights:  46
+initial  value 255.935507 
+iter  10 value 179.105534
+iter  20 value 164.916728
+iter  30 value 151.427630
+iter  40 value 138.085484
+iter  50 value 132.561233
+iter  60 value 131.157709
+iter  70 value 130.058309
+iter  80 value 128.402930
+iter  90 value 127.690046
+iter 100 value 127.563446
+final  value 127.563446 
+stopped after 100 iterations
+# weights:  64
+initial  value 233.562234 
+iter  10 value 176.079966
+iter  20 value 150.636528
+iter  30 value 139.164010
+iter  40 value 125.445481
+iter  50 value 116.476854
+iter  60 value 113.114106
+iter  70 value 112.785584
+iter  80 value 112.638284
+iter  90 value 112.522865
+iter 100 value 112.371453
+final  value 112.371453 
+stopped after 100 iterations
+# weights:  10
+initial  value 212.841246 
+iter  10 value 187.743890
+iter  20 value 187.349076
+iter  30 value 186.513414
+iter  40 value 185.722111
+final  value 185.458239 
+converged
+# weights:  28
+initial  value 233.370954 
+iter  10 value 184.346359
+iter  20 value 170.930973
+iter  30 value 165.773950
+iter  40 value 165.646854
+iter  50 value 165.554718
+iter  60 value 165.467250
+iter  70 value 165.429809
+iter  80 value 165.387192
+iter  90 value 165.376796
+iter 100 value 165.344368
+final  value 165.344368 
+stopped after 100 iterations
+# weights:  46
+initial  value 212.396704 
+iter  10 value 181.469314
+iter  20 value 152.562044
+iter  30 value 140.385588
+iter  40 value 137.218773
+iter  50 value 136.219093
+iter  60 value 135.716914
+iter  70 value 135.364539
+iter  80 value 135.325676
+iter  90 value 135.186224
+iter 100 value 134.857713
+final  value 134.857713 
+stopped after 100 iterations
+# weights:  64
+initial  value 331.081232 
+iter  10 value 178.022070
+iter  20 value 163.786336
+iter  30 value 148.485881
+iter  40 value 140.220700
+iter  50 value 138.925815
+iter  60 value 136.936175
+iter  70 value 136.213487
+iter  80 value 135.349570
+iter  90 value 134.584179
+iter 100 value 134.220794
+final  value 134.220794 
+stopped after 100 iterations
+# weights:  10
+initial  value 225.815024 
+iter  10 value 187.641203
+iter  20 value 186.455491
+iter  30 value 184.984045
+iter  40 value 184.237621
+final  value 184.237613 
+converged
+# weights:  28
+initial  value 223.045006 
+iter  10 value 187.659690
+iter  20 value 177.040288
+iter  30 value 171.875986
+iter  40 value 168.083450
+iter  50 value 166.698928
+iter  60 value 165.953731
+iter  70 value 164.436479
+iter  80 value 163.369331
+iter  90 value 163.335439
+iter 100 value 163.334873
+final  value 163.334873 
+stopped after 100 iterations
+# weights:  46
+initial  value 260.569444 
+iter  10 value 179.565658
+iter  20 value 162.864955
+iter  30 value 155.748764
+iter  40 value 153.582314
+iter  50 value 152.369420
+iter  60 value 151.504952
+iter  70 value 149.780035
+iter  80 value 147.476790
+iter  90 value 145.275371
+iter 100 value 142.347451
+final  value 142.347451 
+stopped after 100 iterations
+# weights:  64
+initial  value 212.112180 
+iter  10 value 181.881759
+iter  20 value 156.165492
+iter  30 value 139.674993
+iter  40 value 132.077695
+iter  50 value 129.854109
+iter  60 value 127.657350
+iter  70 value 124.826683
+iter  80 value 123.314611
+iter  90 value 122.810709
+iter 100 value 122.770500
+final  value 122.770500 
+stopped after 100 iterations
+# weights:  10
+initial  value 214.383038 
+iter  10 value 191.523412
+iter  20 value 189.161246
+iter  30 value 189.141474
+final  value 189.141454 
+converged
+# weights:  28
+initial  value 219.088342 
+iter  10 value 183.762680
+iter  20 value 181.341310
+iter  30 value 180.830094
+iter  40 value 180.813272
+final  value 180.813253 
+converged
+# weights:  46
+initial  value 211.588155 
+iter  10 value 184.639059
+iter  20 value 173.377052
+iter  30 value 168.864673
+iter  40 value 167.831825
+iter  50 value 167.779782
+iter  60 value 167.777493
+final  value 167.777433 
+converged
+# weights:  64
+initial  value 228.294853 
+iter  10 value 184.203270
+iter  20 value 173.609948
+iter  30 value 166.655180
+iter  40 value 163.241064
+iter  50 value 163.009260
+iter  60 value 162.949356
+iter  70 value 162.464831
+iter  80 value 160.870464
+iter  90 value 160.657648
+iter 100 value 160.626127
+final  value 160.626127 
+stopped after 100 iterations
+# weights:  10
+initial  value 214.162667 
+iter  10 value 198.886093
+final  value 198.828723 
+converged
+# weights:  28
+initial  value 220.662802 
+iter  10 value 199.387790
+iter  20 value 198.090397
+iter  30 value 197.659812
+iter  40 value 197.615157
+iter  50 value 197.579233
+final  value 197.578903 
+converged
+# weights:  46
+initial  value 229.638293 
+iter  10 value 199.129983
+iter  20 value 197.601992
+iter  30 value 197.577447
+iter  40 value 197.576018
+final  value 197.576011 
+converged
+# weights:  64
+initial  value 240.476011 
+iter  10 value 198.417691
+iter  20 value 197.585204
+iter  30 value 197.575491
+iter  40 value 197.575003
+final  value 197.574950 
+converged
+# weights:  10
+initial  value 239.746257 
+iter  10 value 185.287765
+iter  20 value 183.078399
+iter  30 value 182.928613
+final  value 182.926579 
+converged
+# weights:  28
+initial  value 247.866164 
+iter  10 value 179.352710
+iter  20 value 164.258030
+iter  30 value 160.357197
+iter  40 value 158.830550
+iter  50 value 156.020795
+iter  60 value 148.931476
+iter  70 value 147.411378
+iter  80 value 147.246731
+iter  90 value 147.183698
+iter 100 value 147.165684
+final  value 147.165684 
+stopped after 100 iterations
+# weights:  46
+initial  value 211.133616 
+iter  10 value 179.697664
+iter  20 value 158.253993
+iter  30 value 141.000970
+iter  40 value 133.837360
+iter  50 value 131.786270
+iter  60 value 131.570309
+iter  70 value 131.424725
+iter  80 value 131.299470
+iter  90 value 130.929115
+iter 100 value 130.870548
+final  value 130.870548 
+stopped after 100 iterations
+# weights:  64
+initial  value 213.523494 
+iter  10 value 174.494395
+iter  20 value 151.586403
+iter  30 value 128.993728
+iter  40 value 118.205909
+iter  50 value 112.834515
+iter  60 value 111.230587
+iter  70 value 110.676907
+iter  80 value 109.619327
+iter  90 value 108.490828
+iter 100 value 108.349642
+final  value 108.349642 
+stopped after 100 iterations
+# weights:  10
+initial  value 216.008987 
+iter  10 value 183.833298
+iter  20 value 182.955071
+iter  30 value 182.946659
+final  value 182.946598 
+converged
+# weights:  28
+initial  value 218.211583 
+iter  10 value 182.915056
+iter  20 value 176.069595
+iter  30 value 171.160474
+iter  40 value 168.319515
+iter  50 value 167.171299
+iter  60 value 167.054438
+iter  70 value 167.028462
+iter  80 value 166.973615
+iter  90 value 166.936075
+final  value 166.936046 
+converged
+# weights:  46
+initial  value 212.100812 
+iter  10 value 178.695688
+iter  20 value 163.169266
+iter  30 value 153.196137
+iter  40 value 150.466688
+iter  50 value 149.848681
+iter  60 value 149.530957
+iter  70 value 149.448589
+iter  80 value 149.418465
+iter  90 value 149.414837
+final  value 149.414769 
+converged
+# weights:  64
+initial  value 235.555111 
+iter  10 value 172.773772
+iter  20 value 139.488750
+iter  30 value 125.339880
+iter  40 value 119.920699
+iter  50 value 117.862160
+iter  60 value 116.969626
+iter  70 value 116.818546
+iter  80 value 116.756202
+iter  90 value 116.741390
+iter 100 value 116.741046
+final  value 116.741046 
+stopped after 100 iterations
+# weights:  10
+initial  value 216.823904 
+iter  10 value 187.336423
+iter  20 value 183.843234
+iter  30 value 183.348646
+final  value 183.337754 
+converged
+# weights:  28
+initial  value 265.145871 
+iter  10 value 181.688738
+iter  20 value 170.886816
+iter  30 value 162.739126
+iter  40 value 157.680294
+iter  50 value 156.568051
+iter  60 value 156.512806
+final  value 156.512492 
+converged
+# weights:  46
+initial  value 276.605788 
+iter  10 value 177.033104
+iter  20 value 157.235182
+iter  30 value 153.632143
+iter  40 value 151.574325
+iter  50 value 149.229769
+iter  60 value 148.176117
+iter  70 value 147.528774
+iter  80 value 146.331306
+iter  90 value 146.256169
+iter 100 value 146.245086
+final  value 146.245086 
+stopped after 100 iterations
+# weights:  64
+initial  value 244.133077 
+iter  10 value 178.969489
+iter  20 value 153.191056
+iter  30 value 139.701318
+iter  40 value 134.547915
+iter  50 value 131.024794
+iter  60 value 126.397723
+iter  70 value 123.478512
+iter  80 value 122.786920
+iter  90 value 122.460601
+iter 100 value 122.376549
+final  value 122.376549 
+stopped after 100 iterations
+# weights:  10
+initial  value 212.071105 
+iter  10 value 184.906260
+final  value 184.821996 
+converged
+# weights:  28
+initial  value 222.466933 
+iter  10 value 185.471158
+iter  20 value 179.649131
+iter  30 value 175.582241
+iter  40 value 173.941414
+iter  50 value 171.849278
+iter  60 value 171.609223
+iter  70 value 171.608564
+final  value 171.608561 
+converged
+# weights:  46
+initial  value 214.172765 
+iter  10 value 184.761367
+iter  20 value 178.974832
+iter  30 value 174.317372
+iter  40 value 170.827281
+iter  50 value 167.976634
+iter  60 value 167.120481
+iter  70 value 167.048393
+iter  80 value 167.044716
+iter  90 value 167.044555
+final  value 167.044552 
+converged
+# weights:  64
+initial  value 259.515541 
+iter  10 value 185.479855
+iter  20 value 171.616635
+iter  30 value 163.316908
+iter  40 value 159.768155
+iter  50 value 154.384677
+iter  60 value 153.725425
+iter  70 value 153.607044
+iter  80 value 153.518213
+iter  90 value 153.507860
+iter 100 value 153.506374
+final  value 153.506374 
+stopped after 100 iterations
+# weights:  10
+initial  value 214.537157 
+iter  10 value 195.356466
+final  value 195.336462 
+converged
+# weights:  28
+initial  value 233.659134 
+iter  10 value 194.626954
+iter  20 value 193.388124
+iter  30 value 193.376776
+final  value 193.376419 
+converged
+# weights:  46
+initial  value 220.727810 
+iter  10 value 193.862972
+iter  20 value 193.272864
+iter  30 value 193.255195
+iter  40 value 193.252860
+iter  50 value 193.252182
+iter  60 value 193.252094
+final  value 193.251832 
+converged
+# weights:  64
+initial  value 229.589701 
+iter  10 value 193.655233
+iter  20 value 193.261212
+iter  30 value 193.248709
+iter  40 value 193.247660
+iter  50 value 193.246471
+iter  60 value 193.242337
+iter  70 value 193.241718
+final  value 193.241590 
+converged
+# weights:  10
+initial  value 212.056650 
+iter  10 value 185.533449
+iter  20 value 182.769186
+iter  30 value 180.612600
+iter  40 value 178.578021
+iter  50 value 177.911832
+iter  60 value 177.887199
+iter  70 value 177.760189
+iter  80 value 177.759273
+iter  90 value 177.757587
+iter 100 value 177.757524
+final  value 177.757524 
+stopped after 100 iterations
+# weights:  28
+initial  value 229.392443 
+iter  10 value 182.087089
+iter  20 value 166.361507
+iter  30 value 159.648472
+iter  40 value 158.884736
+iter  50 value 157.289382
+iter  60 value 157.062647
+iter  70 value 156.705698
+iter  80 value 156.654892
+iter  90 value 156.651224
+iter 100 value 156.645350
+final  value 156.645350 
+stopped after 100 iterations
+# weights:  46
+initial  value 213.924851 
+iter  10 value 172.383863
+iter  20 value 146.674572
+iter  30 value 132.360996
+iter  40 value 122.891773
+iter  50 value 119.051159
+iter  60 value 118.400515
+iter  70 value 118.084399
+iter  80 value 118.031829
+iter  90 value 117.901894
+iter 100 value 117.830235
+final  value 117.830235 
+stopped after 100 iterations
+# weights:  64
+initial  value 245.520152 
+iter  10 value 179.529444
+iter  20 value 152.312081
+iter  30 value 129.225898
+iter  40 value 110.269694
+iter  50 value 97.622655
+iter  60 value 96.411139
+iter  70 value 95.872196
+iter  80 value 95.035745
+iter  90 value 93.389772
+iter 100 value 92.775843
+final  value 92.775843 
+stopped after 100 iterations
+# weights:  10
+initial  value 223.882459 
+iter  10 value 185.693897
+iter  20 value 181.992460
+iter  30 value 179.628707
+iter  40 value 178.789895
+iter  50 value 178.653052
+iter  60 value 178.652981
+final  value 178.652941 
+converged
+# weights:  28
+initial  value 218.665565 
+iter  10 value 185.605098
+iter  20 value 172.349108
+iter  30 value 164.683111
+iter  40 value 163.485866
+iter  50 value 163.374798
+iter  60 value 163.200818
+iter  70 value 163.192871
+iter  80 value 163.182884
+iter  90 value 163.182697
+final  value 163.182676 
+converged
+# weights:  46
+initial  value 296.380537 
+iter  10 value 171.542839
+iter  20 value 153.238901
+iter  30 value 140.797432
+iter  40 value 138.684226
+iter  50 value 138.506213
+iter  60 value 138.333237
+iter  70 value 138.272187
+iter  80 value 138.256339
+iter  90 value 137.780716
+iter 100 value 137.094597
+final  value 137.094597 
+stopped after 100 iterations
+# weights:  64
+initial  value 230.506701 
+iter  10 value 179.579163
+iter  20 value 155.874271
+iter  30 value 137.132927
+iter  40 value 128.091283
+iter  50 value 123.721233
+iter  60 value 122.856448
+iter  70 value 122.156873
+iter  80 value 121.851952
+iter  90 value 121.747742
+iter 100 value 121.562806
+final  value 121.562806 
+stopped after 100 iterations
+# weights:  10
+initial  value 224.172243 
+iter  10 value 182.768361
+iter  20 value 181.392987
+iter  30 value 181.203904
+final  value 181.202887 
+converged
+# weights:  28
+initial  value 225.543019 
+iter  10 value 181.531555
+iter  20 value 171.066506
+iter  30 value 170.831796
+iter  40 value 170.807236
+final  value 170.805132 
+converged
+# weights:  46
+initial  value 218.907626 
+iter  10 value 176.261023
+iter  20 value 153.324347
+iter  30 value 145.046187
+iter  40 value 139.116815
+iter  50 value 132.166047
+iter  60 value 130.537582
+iter  70 value 130.092721
+iter  80 value 130.044937
+iter  90 value 130.043965
+iter  90 value 130.043963
+iter  90 value 130.043963
+final  value 130.043963 
+converged
+# weights:  64
+initial  value 210.360689 
+iter  10 value 177.130246
+iter  20 value 161.225051
+iter  30 value 147.639158
+iter  40 value 143.075546
+iter  50 value 141.007249
+iter  60 value 138.899966
+iter  70 value 138.262450
+iter  80 value 138.121202
+iter  90 value 138.109338
+iter 100 value 138.108064
+final  value 138.108064 
+stopped after 100 iterations
+# weights:  10
+initial  value 215.466918 
+iter  10 value 188.691031
+iter  20 value 184.846752
+iter  30 value 184.809782
+final  value 184.809628 
+converged
+# weights:  28
+initial  value 249.923683 
+iter  10 value 186.397996
+iter  20 value 177.305667
+iter  30 value 172.010186
+iter  40 value 171.751006
+final  value 171.747389 
+converged
+# weights:  46
+initial  value 222.143558 
+iter  10 value 183.759328
+iter  20 value 174.219690
+iter  30 value 169.508833
+iter  40 value 167.414948
+iter  50 value 165.914986
+iter  60 value 165.212990
+iter  70 value 164.873678
+iter  80 value 164.373643
+iter  90 value 164.231497
+iter 100 value 164.231005
+final  value 164.231005 
+stopped after 100 iterations
+# weights:  64
+initial  value 223.407343 
+iter  10 value 179.946561
+iter  20 value 167.224326
+iter  30 value 162.440499
+iter  40 value 160.666326
+iter  50 value 160.212680
+iter  60 value 160.092749
+iter  70 value 159.982209
+iter  80 value 159.651391
+iter  90 value 159.597987
+iter 100 value 159.583474
+final  value 159.583474 
+stopped after 100 iterations
+# weights:  10
+initial  value 216.329771 
+iter  10 value 200.605604
+iter  20 value 195.567731
+final  value 195.562281 
+converged
+# weights:  28
+initial  value 230.310231 
+iter  10 value 195.249712
+iter  20 value 194.366347
+iter  30 value 194.352958
+final  value 194.352712 
+converged
+# weights:  46
+initial  value 226.029840 
+iter  10 value 196.010757
+iter  20 value 194.369695
+iter  30 value 194.352434
+iter  40 value 194.349407
+iter  50 value 194.348413
+final  value 194.348395 
+converged
+# weights:  64
+initial  value 224.183540 
+iter  10 value 195.198777
+iter  20 value 194.378248
+iter  30 value 194.352404
+iter  40 value 194.347989
+iter  50 value 194.346479
+iter  60 value 194.346334
+final  value 194.346293 
+converged
+# weights:  10
+initial  value 246.258693 
+iter  10 value 220.359912
+iter  20 value 219.132879
+final  value 219.132628 
+converged
+[21:43:55]  female: ann best params: size=1, decay=1 (CV ROC=0.708) 
+[21:43:55]  female: tuning xgboost (native xgboost API, grid size 24, 10-fold CV) 
+[21:43:56]  female: xgboost best params: max_depth=2, eta=0.10, colsample_bytree=0.7, nrounds=17 (CV ROC=0.731) 
+Warning message:
+In ci.auc.roc(r, method = "delong") :
+  ci.auc() of a ROC curve with AUC == 1 is always 1-1 and can be misleading.
+   algorithm train_auc  train_lo  train_hi internal_test_auc internal_test_lo
+      <char>     <num>     <num>     <num>             <num>            <num>
+1:        rf 1.0000000 1.0000000 1.0000000         0.7195305        0.6358407
+2:       svm 0.8737469 0.8371885 0.9103053         0.7181221        0.6331116
+3:       knn 0.7758360 0.7274304 0.8242416         0.7100469        0.6253911
+4:       ann 0.7236090 0.6687573 0.7784606         0.6950235        0.6094006
+5:    logreg 0.7124739 0.6573012 0.7676467         0.6948357        0.6091201
+6:   xgboost 0.8219067 0.7783843 0.8654292         0.6787793        0.5909455
+   internal_test_hi external_test_auc external_test_lo external_test_hi
+              <num>             <num>            <num>            <num>
+1:        0.8032204         0.3077778        0.1428946        0.4726609
+2:        0.8031325         0.4688889        0.2925446        0.6452332
+3:        0.7947028         0.5888889        0.4160054        0.7617723
+4:        0.7806463         0.2800000        0.1277552        0.4322448
+5:        0.7805512         0.2733333        0.1214674        0.4251993
+6:        0.7666132         0.3155556        0.1560321        0.4750790
+[21:43:56]  female: best algorithm by internal-test AUC: rf (0.720) 
+[21:43:57]  female: saved ROC figure and AUC table 
+          cpg importance
+       <char>      <num>
+1: cg00569673 100.000000
+2: cg13671249  64.880412
+3: cg06685968  43.466806
+4: cg02538825  20.826916
+5: cg09191810  13.159316
+6: cg19968421   6.911844
+7: cg25584081   0.000000
+[21:43:57]  DONE. 

@@ -1,0 +1,46 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning message:
+package ‘data.table’ was built under R version 4.4.3 
+[12:02:42]  === female === 
+               fold              model     n   AUC AUC_lo AUC_hi
+             <char>             <char> <int> <num>  <num>  <num>
+1: train (apparent)              panel   369 0.758  0.709  0.807
+2: train (apparent)        composition   369 0.850  0.812  0.888
+3: train (apparent)               both   369 0.892  0.860  0.924
+4: train (apparent) residualised_panel   369 0.685  0.631  0.740
+5:    internal test              panel   122 0.723  0.633  0.813
+6:    internal test        composition   122 0.807  0.730  0.884
+7:    internal test               both   122 0.871  0.811  0.931
+8:    internal test residualised_panel   122 0.665  0.568  0.762
+   delong_p_panel_vs_composition LRT_p_panel_beyond_composition
+                           <num>                          <num>
+1:                            NA                       3.75e-07
+2:                            NA                       3.75e-07
+3:                            NA                       3.75e-07
+4:                        0.0022                       3.75e-07
+5:                            NA                       3.75e-07
+6:                            NA                       3.75e-07
+7:                            NA                       3.75e-07
+8:                        0.1510                       3.75e-07
+[12:02:42]  === male === 
+               fold              model     n   AUC AUC_lo AUC_hi
+             <char>             <char> <int> <num>  <num>  <num>
+1: train (apparent)              panel   148 0.690  0.604  0.775
+2: train (apparent)        composition   148 0.855  0.795  0.915
+3: train (apparent)               both   148 0.897  0.845  0.948
+4: train (apparent) residualised_panel   148 0.661  0.573  0.750
+5:    internal test              panel    48 0.736  0.593  0.879
+6:    internal test        composition    48 0.657  0.493  0.822
+7:    internal test               both    48 0.746  0.603  0.889
+8:    internal test residualised_panel    48 0.635  0.474  0.796
+   delong_p_panel_vs_composition LRT_p_panel_beyond_composition
+                           <num>                          <num>
+1:                            NA                          0.021
+2:                            NA                          0.021
+3:                            NA                          0.021
+4:                       0.00153                          0.021
+5:                            NA                          0.021
+6:                            NA                          0.021
+7:                            NA                          0.021
+8:                       0.51500                          0.021
+[12:02:42]  DONE 

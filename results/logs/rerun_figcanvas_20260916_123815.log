@@ -1,0 +1,15 @@
+##### START 06_WGCNA/SCRIPT/02_module_preservation_hubs.R 12:38:16
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘WGCNA’ was built under R version 4.4.3 
+3: package ‘ggplot2’ was built under R version 4.4.3 
+Allowing multi-threading with up to 7 threads.
+[12:38:39]  female: 1113 hub CpGs (|kME|>0.80 & |GS|>0.20) across 7 modules; top module black: 1043 of 8447 CpGs are hubs 
+[12:38:43]  male: 349 hub CpGs (|kME|>0.80 & |GS|>0.20) across 8 modules; top module cyan: 184 of 9776 CpGs are hubs 
+[12:38:45]  module preservation on 15005 probes common to both networks, 100 permutations, maxModuleSize=1000 
+  ..checking data for excessive amounts of missing data..
+  ..calculating observed preservation values
+  ..calculating permutation Z scores
+ ..Working with set 1 as reference set
+ ..Working with set 2 as reference set

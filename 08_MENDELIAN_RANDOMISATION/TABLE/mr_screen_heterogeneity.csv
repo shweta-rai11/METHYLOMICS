@@ -1,0 +1,17 @@
+id.exposure,id.outcome,outcome,exposure,method,Q,Q_df,Q_pval
+9fCnAY,GCST90132223,Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223,cg09970392,Inverse variance weighted,172.684529695344,2,3.17709953955631e-38
+9fCnAY,GCST90132223,Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223,cg09970392,MR Egger,55.6966533509153,1,8.45621149400717e-14
+dqB34A,GCST90132223,Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223,cg11789530,Inverse variance weighted,2.02072213449059,2,0.364087495766562
+dqB34A,GCST90132223,Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223,cg11789530,MR Egger,0.367153556313774,1,0.544559926730062
+Vfw87G,GCST90132223,Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223,cg10047753,Inverse variance weighted,0.306439838011287,2,0.85794102352619
+Vfw87G,GCST90132223,Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223,cg10047753,MR Egger,0.103117980932315,1,0.748119541165623
+lWXaex,GCST90132223,Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223,cg17617527,Inverse variance weighted,4.35822903877484,2,0.113141671053902
+lWXaex,GCST90132223,Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223,cg17617527,MR Egger,0.719504715534281,1,0.396306419491167
+KmWBWe,GCST90132223,Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223,cg24877963,Inverse variance weighted,109.243956144035,2,1.89660256111786e-24
+KmWBWe,GCST90132223,Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223,cg24877963,MR Egger,4.97091879896712,1,0.0257769509351199
+xtHVO5,GCST90132223,Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223,cg18020334,Inverse variance weighted,75.6172488716843,2,3.80122029352666e-17
+xtHVO5,GCST90132223,Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223,cg18020334,MR Egger,68.589009253645,1,1.21278148920802e-16
+FYvLlm,GCST90132223,Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223,cg09796376,Inverse variance weighted,2.45207259141254,2,0.29345343816002
+FYvLlm,GCST90132223,Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223,cg09796376,MR Egger,1.68910231841754,1,0.193719345630714
+tRRxFw,GCST90132223,Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223,cg18204091,Inverse variance weighted,222.223675786958,2,5.55574019827626e-49
+tRRxFw,GCST90132223,Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223,cg18204091,MR Egger,164.925144851007,1,9.49865131407337e-38

@@ -1,0 +1,7 @@
+step,probes_retained,probes_removed,probes_retained_if_multihit_fixed,probes_removed_if_multihit_fixed,note
+Parsed matrix,485577,,485577,,""
+CpG-targeting probes only (non-CpG and SNP control probes removed),482421,3156,482421,3156,""
+General-purpose exclusion list of Zhou et al. (2017),422520,59901,422520,59901,""
+"Multi-mapping probes (Nordlund et al., 2013)",422520,0,422509,11,"In the run that produced data/processed/beta_raw.rds (2026-08-01) this step removed 0 probes: 9,330 of the 9,341 multi-mapping probes had already been excluded by the preceding steps, and the remaining 11 were not removed because the script matched on the ChAMPdata multi.hit row names rather than its TargetID column; the corrected code removes those 11 (see the _if_multihit_fixed columns)."
+X- and Y-chromosome probes,412492,10028,412481,10028,""
+Probes missing in more than 5% of samples,412492,0,412481,0,"No missing values in the parsed matrix, so no probe exceeds the 5% threshold."

@@ -1,7 +1,16 @@
-# Raw and processed data (too large for GitHub; not portable/reproducible artifacts)
-methylomics/data/
-methylomics/logs/
+# Raw and processed data (~25 GB). Regenerable from the scripts plus the GEO,
+# GoDMC and GWAS Catalog downloads named in UTILITIES/SCRIPT/config.R and the
+# Makefile header. Everything else -- every SCRIPT/, FIGURE/, TABLE/,
+# METHODS note, run log and the chapter draft -- is tracked.
+data/
 
-# OS cruft
+# R session / editor / OS artefacts
+.Rhistory
+.RData
+.Rproj.user/
 .DS_Store
 **/.DS_Store
+Rplots.pdf
+
+# MS Office lock files
+**/~$*

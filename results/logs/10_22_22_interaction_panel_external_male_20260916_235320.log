@@ -1,0 +1,11 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘ggplot2’ was built under R version 4.4.3 
+2: package ‘lattice’ was built under R version 4.4.3 
+3: package ‘xgboost’ was built under R version 4.4.3 
+Warning message:
+package ‘data.table’ was built under R version 4.4.3 
+[23:53:22]  sex-interaction panel: 16 CpGs (fdr_bacon<0.05 for RA x sex interaction): cg16739194/FOXK1, cg04946709/LOC644649, cg12943255/?, cg06024930/KDM2B, cg12900929/PRDM4, cg06374610/?, cg06710937/?, cg24361823/SBNO2, cg02203881/PLA2G4D, cg18767964/?, cg23050227/?, cg14289461/LAMA4, cg03433728/APBA2, cg20297979/LLGL2, cg20398123/C21orf29, cg23144376/CELSR1 
+[23:53:33]  train n=138, internal test n=58, 16/16 panel CpGs present 
+Error: object 'eps' not found
+Execution halted

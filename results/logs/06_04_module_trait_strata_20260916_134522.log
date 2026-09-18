@@ -1,0 +1,27 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘WGCNA’ was built under R version 4.4.3 
+2: package ‘data.table’ was built under R version 4.4.3 
+3: package ‘ggplot2’ was built under R version 4.4.3 
+loaded wgcna_pooled_results.rds : 3 modules x 684 samples
+disease modules (from 03): turquoise
+selection rule           : |cor(ME,RA)| >= 0.20 & p < 1e-08
+
+--- PART A: module-trait per stratum ---
+  All samples n=684   wrote table + heatmap
+  Female      n=490   wrote table + heatmap
+  Male        n=194   wrote table + heatmap
+
+--- PART B: combined disease-module selection figure ---
+Warning message:
+Vectorized input to `element_text()` is not officially supported.
+ℹ Results may be unexpected or may change in future versions of ggplot2. 
+wrote fig_module_trait_disease_selection.png
+
+=== SUMMARY: cor(ME, RA) for the disease modules, per stratum ===
+Key: <module>
+      module All samples\n(n=684) Female\n(n=490) Male\n(n=194)
+      <fctr>               <char>          <char>        <char>
+1: turquoise              0.27***         0.30***        0.20**
+
+DONE

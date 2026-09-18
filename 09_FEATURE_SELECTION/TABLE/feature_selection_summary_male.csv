@@ -1,0 +1,6 @@
+method,n_selected,tuned,n_input,n_train
+LASSO,5,"lambda.min, freq>=0.5/100 repeats",15,138
+RandomForest,8,"mtry=1, ntree=1000, Gini>mean",15,138
+SVM-RFE,5,"cost=0.01, size=5",15,138
+Majority (>=2 of 3),5,"",15,138
+Consensus (all three),4,"",15,138

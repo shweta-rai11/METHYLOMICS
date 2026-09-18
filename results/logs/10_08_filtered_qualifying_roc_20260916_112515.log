@@ -1,0 +1,14 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘ggplot2’ was built under R version 4.4.3 
+3: package ‘lattice’ was built under R version 4.4.3 
+4: package ‘xgboost’ was built under R version 4.4.3 
+[11:57:26]  female combined panel, qualifying algorithms (train>0.70 & internal test>0.70): knn, svm, ann, rf, logreg, xgboost 
+[11:57:26]  male combined panel, qualifying algorithms: ann, xgboost, knn, svm 
+[11:57:28]  saved female combined-panel filtered ROC figure 
+[11:57:28]  saved male combined-panel filtered ROC figure 
+[11:57:28]  male per-probe, qualifying CpGs (train>0.70 & internal test>0.70):  
+[11:57:31]  male per-probe: ZERO CpGs clear both thresholds -- no male per-probe filtered figure produced (nothing to plot). 
+[11:57:31]  NOTE: female per-probe has ZERO CpGs clearing both thresholds -- no female per-probe filtered figure produced (nothing to plot), confirmed against diagnostic_perprobe_all_algorithms_female.csv, not assumed. 
+[11:57:31]  DONE. 

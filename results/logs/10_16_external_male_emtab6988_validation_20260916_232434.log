@@ -1,0 +1,24 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘ggplot2’ was built under R version 4.4.3 
+[23:24:36]  E-MTAB-6988 male external test: n=24 (Control=12, RA=12), 12 families, 5/5 panel CpGs present 
+   algorithm     n  n_ra n_control n_families       auc delong_lo delong_hi
+      <char> <int> <int>     <int>      <int>     <num>     <num>     <num>
+1:        rf    24    12        12         12 0.5416667 0.2795351 0.8037982
+2:   xgboost    24    12        12         12 0.5208333 0.2842306 0.7574361
+3:       svm    24    12        12         12 0.4652778 0.2126339 0.7179217
+4:       knn    24    12        12         12 0.4618056 0.2133459 0.7102652
+5:       ann    24    12        12         12 0.4097222 0.1652084 0.6542361
+6:    logreg    24    12        12         12 0.3611111 0.1209757 0.6012465
+     boot_lo   boot_hi boot_n_valid
+       <num>     <num>        <num>
+1: 0.3055556 0.7847222         2000
+2: 0.3333333 0.7048611         2000
+3: 0.2638889 0.6875000         2000
+4: 0.2359375 0.6770833         2000
+5: 0.1803819 0.6666667         2000
+6: 0.1388889 0.5833333         2000
+[23:24:39]  SUMMARY: E-MTAB-6988 male external AUC range=[0.361, 0.542], median=0.464 across 6 algorithms (n=24, 12 families; family-clustered bootstrap CIs account for the twin-pair design, DeLong CIs assume independence and are reported for comparability with the rest of this chapter only) 
+[23:24:40]  saved diagnostic_panel_roc_male_EMTAB6988_EXTERNAL.png and external_male_emtab6988_auc.csv 
+[23:24:40]  DONE. 

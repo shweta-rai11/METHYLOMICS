@@ -1,0 +1,9 @@
+sex,fold,n,N,pct,xlab
+Female,Training,345,491,70.2647657841141,"Female
+(N=491)"
+Female,Testing (hold-out),146,491,29.735234215886,"Female
+(N=491)"
+Male,Testing (hold-out),58,196,29.5918367346939,"Male
+(N=196)"
+Male,Training,138,196,70.4081632653061,"Male
+(N=196)"

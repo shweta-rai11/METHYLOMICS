@@ -1,0 +1,13 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘ggplot2’ was built under R version 4.4.3 
+2: package ‘lattice’ was built under R version 4.4.3 
+3: package ‘xgboost’ was built under R version 4.4.3 
+Warning message:
+package ‘data.table’ was built under R version 4.4.3 
+[23:50:27]  male WGCNA module chosen: skyblue3 (cor_RA=0.233, p_RA=0.0059, FDR=0.118) -- see header for why not turquoise (larger, nominally more significant) 
+[23:50:27]  module skyblue3: 22 member CpGs 
+[23:50:28]  0/22 module CpGs present in the frozen internal beta matrix 
+Error in svd(x, nu = 0, nv = k) : a dimension is zero
+Calls: prcomp -> prcomp.default -> svd
+Execution halted

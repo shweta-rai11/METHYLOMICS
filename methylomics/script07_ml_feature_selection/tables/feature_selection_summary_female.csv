@@ -1,5 +1,0 @@
-method,n_selected
-LASSO,11
-Boruta,30
-SVM-RFE,30
-Consensus (all three),3

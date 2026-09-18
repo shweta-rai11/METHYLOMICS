@@ -1,0 +1,10 @@
+module,size,n_samples,cor_Control,p_Control,cor_RA,p_RA,is_disease_module,stratum
+turquoise,6842,684,-0.269,8.83e-13,0.269,8.83e-13,TRUE,All samples
+blue,149,684,0.134,0.00044,-0.134,0.00044,FALSE,All samples
+grey,5009,684,0.237,3.21e-10,-0.237,3.21e-10,FALSE,All samples
+turquoise,6842,490,-0.298,1.74e-11,0.298,1.74e-11,TRUE,Female
+blue,149,490,0.21,2.89e-06,-0.21,2.89e-06,FALSE,Female
+grey,5009,490,0.275,6.07e-10,-0.275,6.07e-10,FALSE,Female
+turquoise,6842,194,-0.197,0.00585,0.197,0.00585,TRUE,Male
+blue,149,194,-0.056,0.438,0.056,0.438,FALSE,Male
+grey,5009,194,0.152,0.0347,-0.152,0.0347,FALSE,Male

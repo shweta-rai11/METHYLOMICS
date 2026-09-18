@@ -1,0 +1,93 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘WGCNA’ was built under R version 4.4.3 
+Allowing parallel execution with up to 9 working processes.
+[20:28:38]  loading beta_raw.rds and pheno_celltype.rds 
+[20:28:53]  restricted to training fold: 687 -> 483 samples 
+[20:28:53]  cell-type covariates: Neutro used as implicit reference; adjusting for: B, NK, CD4T, CD8T, Mono, Eosino 
+            used   (Mb) gc trigger   (Mb) limit (Mb)  max used   (Mb)
+Ncells   4729823  252.6    8576121  458.1         NA   5370902  286.9
+Vcells 407271354 3107.3 1199481405 9151.4      16384 805739651 6147.4
+[20:29:34]  F: built known-covariate-only residuals for 412492 probes x 345 samples; selected top 20000 by residual MAD 
+[20:29:47]  M: built known-covariate-only residuals for 412492 probes x 138 samples; selected top 20000 by residual MAD 
+[20:29:47]  F: QC check (goodSamplesGenes) 
+[20:29:47]  F: selecting soft-thresholding power 
+   Power SFT.R.sq  slope truncated.R.sq mean.k. median.k. max.k.
+1      1   0.6190  4.880        0.52700 11000.0   11600.0  12800
+2      2   0.1300  0.584       -0.08690  6580.0    7030.0   9070
+3      3   0.0629 -0.388       -0.19700  4150.0    4380.0   6790
+4      4   0.2150 -0.712       -0.00539  2740.0    2800.0   5240
+5      5   0.3800 -0.895        0.25200  1870.0    1820.0   4120
+6      6   0.4770 -0.985        0.45700  1310.0    1200.0   3290
+7      7   0.4980 -1.060        0.57700   941.0     805.0   2670
+8      8   0.5190 -1.090        0.66600   688.0     547.0   2180
+9      9   0.5290 -1.130        0.72800   511.0     388.0   1800
+10    10   0.5420 -1.180        0.78100   384.0     287.0   1490
+11    12   0.5940 -1.310        0.85700   224.0     162.0   1040
+12    14   0.6210 -1.490        0.89100   135.0      92.9    740
+13    16   0.6690 -1.620        0.92300    83.2      53.3    533
+14    18   0.6980 -1.770        0.93600    52.4      30.8    388
+15    20   0.7210 -1.910        0.94800    33.6      17.8    286
+[20:30:33]  F: RsquaredCut=0.85 NOT reached by any tested power (best 0.721 at power 20); using best-observed power=20 
+[20:30:33]  F: running blockwiseModules (network construction + module detection) 
+[20:39:18]  F: 27 real modules detected, 9558/20000 probes unassigned (grey) 
+[20:39:18]  F: module-trait correlation done. Real (non-grey) modules at FDR<0.05: 26 
+[20:39:18]  M: QC check (goodSamplesGenes) 
+[20:39:18]  M: selecting soft-thresholding power 
+   Power SFT.R.sq  slope truncated.R.sq mean.k. median.k. max.k.
+1      1   0.3970  5.600        0.22800 10500.0   10800.0  11900
+2      2   0.1120  1.850        0.13100  6210.0    6120.0   8280
+3      3   0.0463 -0.493       -0.00161  3980.0    3570.0   6240
+4      4   0.2620 -0.804        0.29200  2690.0    2500.0   4880
+5      5   0.3230 -0.850        0.44600  1900.0    1860.0   3920
+6      6   0.3440 -0.929        0.46000  1380.0    1420.0   3210
+7      7   0.3770 -0.984        0.52200  1030.0    1090.0   2650
+8      8   0.4000 -1.040        0.58800   780.0     840.0   2220
+9      9   0.4340 -1.060        0.66200   600.0     646.0   1870
+10    10   0.4540 -1.120        0.71600   468.0     496.0   1580
+11    12   0.5010 -1.230        0.81200   292.0     294.0   1150
+12    14   0.5190 -1.410        0.86600   187.0     176.0    848
+13    16   0.5460 -1.590        0.90400   122.0     106.0    634
+14    18   0.5890 -1.760        0.93600    81.5      64.1    479
+15    20   0.6060 -1.990        0.95300    55.0      39.0    366
+[20:39:57]  M: RsquaredCut=0.85 NOT reached by any tested power (best 0.606 at power 20); using best-observed power=20 
+[20:39:57]  M: running blockwiseModules (network construction + module detection) 
+[20:43:46]  M: 40 real modules detected, 5416/20000 probes unassigned (grey) 
+[20:43:46]  M: module-trait correlation done. Real (non-grey) modules at FDR<0.05: 0 
+[20:43:46]  M: suggestive module tier (nominal p<0.05, not genome-wide significant): 12 module(s) 
+[20:43:58]  F: mergeCloseModules cutHeight=0.25 -> 27 real modules 
+[20:44:10]  F: mergeCloseModules cutHeight=0.30 -> 27 real modules 
+[20:44:25]  F: mergeCloseModules cutHeight=0.35 -> 26 real modules 
+[20:45:08]  F: mergeCloseModules cutHeight=0.40 -> 19 real modules 
+[20:46:12]  F: mergeCloseModules cutHeight=0.45 -> 14 real modules 
+[20:47:24]  F: mergeCloseModules cutHeight=0.50 -> 10 real modules 
+[20:47:24]  F: consolidated to 10 real modules at cutHeight=0.50 (target was <=10) 
+[20:47:27]  M: mergeCloseModules cutHeight=0.25 -> 40 real modules 
+[20:47:29]  M: mergeCloseModules cutHeight=0.30 -> 40 real modules 
+[20:47:32]  M: mergeCloseModules cutHeight=0.35 -> 40 real modules 
+[20:47:35]  M: mergeCloseModules cutHeight=0.40 -> 40 real modules 
+[20:47:39]  M: mergeCloseModules cutHeight=0.45 -> 39 real modules 
+[20:47:46]  M: mergeCloseModules cutHeight=0.50 -> 36 real modules 
+[20:47:58]  M: mergeCloseModules cutHeight=0.55 -> 32 real modules 
+[20:48:22]  M: mergeCloseModules cutHeight=0.60 -> 21 real modules 
+[20:48:48]  M: mergeCloseModules cutHeight=0.65 -> 15 real modules 
+[20:49:12]  M: mergeCloseModules cutHeight=0.70 -> 12 real modules 
+[20:49:34]  M: mergeCloseModules cutHeight=0.75 -> 7 real modules 
+[20:49:34]  M: consolidated to 7 real modules at cutHeight=0.75 (target was <=10) 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+[20:49:36]  F: tested 26 real RA-associated module(s) for biomarker-panel enrichment 
+[20:49:36]  M: no real RA-associated modules at FDR<0.05 -- enrichment test not applicable 
+[20:49:36]  saving 
+[20:49:37]  DONE. 

@@ -1,0 +1,13 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘VennDiagram’ was built under R version 4.4.3 
+3: package ‘futile.logger’ was built under R version 4.4.3 
+[21:12:32]  most significant female module: blue (9820 CpGs, r=0.298, FDR=1.75e-07) 
+[21:12:33]  female significant DMRs (dmr_fdr<0.05): 2654 / 3851 tested 
+[21:12:33]  array-wide CpGs falling inside a significant female DMR: 16501 (of 485512 array CpGs with resolved position) 
+[21:12:33]  intersection (blue module AND inside a significant DMR): 864 
+null device 
+          1 
+[21:12:34]  saved Venn diagram: /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY/07_MODULE_DMR_CONVERGENCE/FIGURE/venn_female_blue_module_vs_dmr.png 
+[21:12:34]  DONE. 

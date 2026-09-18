@@ -1,0 +1,24 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning message:
+package ‘data.table’ was built under R version 4.4.3 
+[11:54:03]  aligned cell-type proportions for 689 samples (mean Neutro=0.699, mean Eosino=0.0008) 
+[11:54:03]  granulocyte-fraction regression per panel CpG: 
+           cpg coef_neutro coef_eosino   r_squared
+        <char>       <num>       <num>       <num>
+ 1: cg02538825 -0.14221779 -1.20120424 0.007241335
+ 2: cg06685968 -0.50720196  0.46473626 0.028096704
+ 3: cg06811478 -0.43408188 -0.21452246 0.038052202
+ 4: cg13671249  0.26026518  0.35236831 0.002963792
+ 5: cg00569673  0.44032612  2.60993138 0.011592575
+ 6: cg04478727  0.23844907  0.28422473 0.011651548
+ 7: cg08885659  0.02981567  2.40296352 0.003446139
+ 8: cg09191810  0.05151761  1.25066476 0.002210729
+ 9: cg11731114 -0.22134251 -0.50386945 0.002859439
+10: cg19968421 -0.17208837  0.05319685 0.001436374
+11: cg03434432 -0.17896029 -0.11497268 0.004035771
+12: cg02397686 -0.45104105  0.62497536 0.010912063
+13: cg09391128  0.21057908  0.70524828 0.011559054
+14: cg15649774 -0.89044889 -2.02380929 0.057901462
+15: cg21395723 -0.35220728  0.32189914 0.007821866
+[11:54:03]  saved cell-type-adjusted internal panel data: 15 CpGs x 689 samples 
+[11:54:03]  DONE. 

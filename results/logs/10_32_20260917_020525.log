@@ -1,0 +1,12 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning message:
+package ‘data.table’ was built under R version 4.4.3 
+[02:05:32]  reading GSE111942 IDATs into RGChannelSet 
+[02:06:09]  RGChannelSet: 622399 probes/controls x 43 samples 
+[02:06:09]  preprocessNoob 
+[02:06:44]  full beta matrix: 485512 probes x 43 samples 
+            used  (Mb) gc trigger   (Mb) limit (Mb)  max used   (Mb)
+Ncells  13577493 725.2   23782332 1270.2         NA  14205585  758.7
+Vcells 128282174 978.8  419967669 3204.1      16384 404220338 3084.0
+[02:06:52]  saved gse111942_external_fullbeta.rds 
+[02:06:52]  DONE. 

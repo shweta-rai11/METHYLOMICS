@@ -1,0 +1,6 @@
+method,n_selected,n_input,n_train
+LASSO,16,864,345
+RandomForest,256,864,345
+SVM-RFE,182,864,345
+Majority (>=2 of 3),84,864,345
+Consensus (all three),11,864,345

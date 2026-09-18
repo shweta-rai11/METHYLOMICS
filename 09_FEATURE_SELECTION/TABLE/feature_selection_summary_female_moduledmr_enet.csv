@@ -1,0 +1,9 @@
+method,n_selected
+"LASSO (alpha=1, original)",16
+Elastic net (alpha=0.5),21
+RandomForest (unchanged),256
+SVM-RFE (unchanged),182
+"Majority (>=2 of 3), original LASSO leg",84
+"Majority (>=2 of 3), elastic-net LASSO leg",86
+"Consensus (all three), original",11
+"Consensus (all three), elastic-net",13

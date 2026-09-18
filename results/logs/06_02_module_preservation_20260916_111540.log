@@ -1,0 +1,10 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘WGCNA’ was built under R version 4.4.3 
+3: package ‘ggplot2’ was built under R version 4.4.3 
+Allowing multi-threading with up to 7 threads.
+Error in load_sex("female") : 
+  identical(cols$cpg, rownames(resid)) is not TRUE
+Calls: load_sex -> stopifnot
+Execution halted

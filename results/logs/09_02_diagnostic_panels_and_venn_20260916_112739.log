@@ -1,0 +1,15 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘e1071’ was built under R version 4.4.3 
+3: package ‘ggplot2’ was built under R version 4.4.3 
+4: package ‘lattice’ was built under R version 4.4.3 
+[11:27:58]  === female === 
+[11:28:00]  female: supplementary RF on 10-CpG majority panel, OOB=0.369 
+[11:28:00]  === male === 
+[11:28:01]  male: supplementary RF on 6-CpG majority panel, OOB=0.304 
+[11:28:01]  === female_noMHC === 
+[11:28:02]  female_noMHC: supplementary RF on 5-CpG majority panel, OOB=0.369 
+[11:28:02]  === male_noMHC === 
+[11:28:02]  male_noMHC: supplementary RF on 3-CpG majority panel, OOB=0.399 
+[11:28:03]  DONE 

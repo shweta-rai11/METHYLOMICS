@@ -1,0 +1,22 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘e1071’ was built under R version 4.4.3 
+3: package ‘ggplot2’ was built under R version 4.4.3 
+4: package ‘lattice’ was built under R version 4.4.3 
+[11:21:08]  loading beta_raw.rds (once, both sexes) 
+[11:21:22]  === female === 
+[11:21:22]  female: training fold n=369 (Control=179, RA=190) 
+[11:21:22]  female: 36 MR-prioritised CpGs as selector input (tiers: FDR<0.05=36) 
+[11:21:36]  female: LASSO selected 11/36 (frequency >= 50% over 100 repeats, lambda.min) 
+[11:22:27]  female: RF selected 17/36 (Gini > mean 5.107; tuned mtry=1 of 1/2/6/12/18/36; OOB=0.344) 
+[11:22:33]  female: SVM-RFE selected 7/36 (tuned cost=0.01; CV-optimal size 7, error 0.336) 
+[11:22:33]  female: majority panel = 10 CpGs: cg02538825, cg06685968, cg06811478, cg13671249, cg00569673, cg04478727, cg08885659, cg09191810, cg11731114, cg19968421 | consensus = 4 
+[11:22:34]  === male === 
+[11:22:34]  male: training fold n=148 (Control=72, RA=76) 
+[11:22:34]  male: 13 MR-prioritised CpGs as selector input (tiers: FDR<0.05=6, nominal_p<0.05=7) 
+[11:22:37]  male: LASSO selected 2/13 (frequency >= 50% over 100 repeats, lambda.min) 
+[11:22:44]  male: RF selected 6/13 (Gini > mean 5.648; tuned mtry=13 of 1/2/3/4/6/13; OOB=0.399) 
+[11:22:45]  male: SVM-RFE selected 10/13 (tuned cost=0.01; CV-optimal size 10, error 0.351) 
+[11:22:45]  male: majority panel = 6 CpGs: cg03434432, cg13671249, cg02397686, cg09391128, cg15649774, cg21395723 | consensus = 2 
+[11:22:45]  DONE 

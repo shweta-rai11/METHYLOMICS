@@ -1,0 +1,97 @@
+methylomics_set,n_meth_genes_measured,tx_sex,transcriptomics_set,n_tx_genes,n_overlap,hypergeom_p,overlap_genes
+GW interaction female-dominant (42 CpGs),22,female,"DEG (FDR<0.05, |logFC|>0.1)",5131,10,0.14,SLC38A10; LLGL2; FOXK2; MAFK; LRRC41; GABPA; NCOR2; VPS53; STARD3NL; SNX29
+GW interaction female-dominant (42 CpGs),22,female,sex-interaction genes (female-restricted/opposite),5,0,1,""
+GW interaction female-dominant (42 CpGs),22,female,WGCNA disease-module x DEG candidates,2045,4,0.32,MAFK; LRRC41; STARD3NL; SNX29
+GW interaction female-dominant (42 CpGs),22,female,"MR-causal genes (FDR<0.05, = FS input)",32,0,1,""
+GW interaction female-dominant (42 CpGs),22,female,any selector (LASSO/RF/SVM-RFE),11,0,1,""
+GW interaction female-dominant (42 CpGs),22,female,final consensus panel,6,0,1,""
+GW interaction female-dominant (42 CpGs),22,male,"DEG (FDR<0.05, |logFC|>0.1)",5820,11,0.15,SLC38A10; FOXK2; MAFK; ARAP1; PLEKHG3; LRRC41; GABPA; NCOR2; VPS53; STARD3NL; SNX29
+GW interaction female-dominant (42 CpGs),22,male,sex-interaction genes (male-restricted/opposite),39,0,1,""
+GW interaction female-dominant (42 CpGs),22,male,WGCNA disease-module x DEG candidates,2079,4,0.33,MAFK; LRRC41; STARD3NL; SNX29
+GW interaction female-dominant (42 CpGs),22,male,"MR-causal genes (FDR<0.05, = FS input)",25,0,1,""
+GW interaction female-dominant (42 CpGs),22,male,any selector (LASSO/RF/SVM-RFE),17,0,1,""
+GW interaction female-dominant (42 CpGs),22,male,final consensus panel,6,0,1,""
+GW interaction male-dominant (18 CpGs),13,female,"DEG (FDR<0.05, |logFC|>0.1)",5131,5,0.42,FOXK1; KDM2B; SNAP47; SCARB1; CARM1
+GW interaction male-dominant (18 CpGs),13,female,sex-interaction genes (female-restricted/opposite),5,0,1,""
+GW interaction male-dominant (18 CpGs),13,female,WGCNA disease-module x DEG candidates,2045,3,0.23,FOXK1; SNAP47; SCARB1
+GW interaction male-dominant (18 CpGs),13,female,"MR-causal genes (FDR<0.05, = FS input)",32,0,1,""
+GW interaction male-dominant (18 CpGs),13,female,any selector (LASSO/RF/SVM-RFE),11,0,1,""
+GW interaction male-dominant (18 CpGs),13,female,final consensus panel,6,0,1,""
+GW interaction male-dominant (18 CpGs),13,male,"DEG (FDR<0.05, |logFC|>0.1)",5820,9,0.018,FOXK1; KDM2B; DLG4; ANKS1A; CUX1; SNAP47; E2F2; SCARB1; CARM1
+GW interaction male-dominant (18 CpGs),13,male,sex-interaction genes (male-restricted/opposite),39,0,1,""
+GW interaction male-dominant (18 CpGs),13,male,WGCNA disease-module x DEG candidates,2079,3,0.24,FOXK1; SNAP47; SCARB1
+GW interaction male-dominant (18 CpGs),13,male,"MR-causal genes (FDR<0.05, = FS input)",25,0,1,""
+GW interaction male-dominant (18 CpGs),13,male,any selector (LASSO/RF/SVM-RFE),17,0,1,""
+GW interaction male-dominant (18 CpGs),13,male,final consensus panel,6,0,1,""
+GW DMP-SVA female FDR<0.05 (18 CpGs),12,female,"DEG (FDR<0.05, |logFC|>0.1)",5131,4,0.58,NLRC5; DIP2C; COPS8; R3HDM1
+GW DMP-SVA female FDR<0.05 (18 CpGs),12,female,sex-interaction genes (female-restricted/opposite),5,0,1,""
+GW DMP-SVA female FDR<0.05 (18 CpGs),12,female,WGCNA disease-module x DEG candidates,2045,3,0.2,NLRC5; DIP2C; R3HDM1
+GW DMP-SVA female FDR<0.05 (18 CpGs),12,female,"MR-causal genes (FDR<0.05, = FS input)",32,0,1,""
+GW DMP-SVA female FDR<0.05 (18 CpGs),12,female,any selector (LASSO/RF/SVM-RFE),11,0,1,""
+GW DMP-SVA female FDR<0.05 (18 CpGs),12,female,final consensus panel,6,0,1,""
+GW DMP-SVA female FDR<0.05 (18 CpGs),12,male,"DEG (FDR<0.05, |logFC|>0.1)",5820,3,0.88,CYP27A1; IL6R; COPS8
+GW DMP-SVA female FDR<0.05 (18 CpGs),12,male,sex-interaction genes (male-restricted/opposite),39,0,1,""
+GW DMP-SVA female FDR<0.05 (18 CpGs),12,male,WGCNA disease-module x DEG candidates,2079,0,1,""
+GW DMP-SVA female FDR<0.05 (18 CpGs),12,male,"MR-causal genes (FDR<0.05, = FS input)",25,0,1,""
+GW DMP-SVA female FDR<0.05 (18 CpGs),12,male,any selector (LASSO/RF/SVM-RFE),17,0,1,""
+GW DMP-SVA female FDR<0.05 (18 CpGs),12,male,final consensus panel,6,0,1,""
+GW DMP-SVA male suggestive (70 CpGs),50,female,"DEG (FDR<0.05, |logFC|>0.1)",5131,19,0.25,ACSF3; C19orf54; FAM126A; NLRC5; ATP5G1; ZFP91; SRBD1; ANKRD36B; CLCN7; AGFG2; ERI3; CCDC117; PCGF1; SNTB1; PHTF1; TBCD; LASP1; SEC16A; PRDM2
+GW DMP-SVA male suggestive (70 CpGs),50,female,sex-interaction genes (female-restricted/opposite),5,0,1,""
+GW DMP-SVA male suggestive (70 CpGs),50,female,WGCNA disease-module x DEG candidates,2045,9,0.19,ACSF3; NLRC5; ATP5G1; ZFP91; SRBD1; AGFG2; ERI3; PHTF1; TBCD
+GW DMP-SVA male suggestive (70 CpGs),50,female,"MR-causal genes (FDR<0.05, = FS input)",32,0,1,""
+GW DMP-SVA male suggestive (70 CpGs),50,female,any selector (LASSO/RF/SVM-RFE),11,0,1,""
+GW DMP-SVA male suggestive (70 CpGs),50,female,final consensus panel,6,0,1,""
+GW DMP-SVA male suggestive (70 CpGs),50,male,"DEG (FDR<0.05, |logFC|>0.1)",5820,22,0.19,TCTEX1D1; RORA; C19orf54; FAM126A; ATP5G1; TTYH3; CUX1; SLC15A3; ZFP91; SRBD1; CLCN7; AGFG2; ERI3; VPS37B; CCDC117; PHOSPHO1; SNTB1; PHTF1; TBCD; LASP1; SEC16A; GCH1
+GW DMP-SVA male suggestive (70 CpGs),50,male,sex-interaction genes (male-restricted/opposite),39,0,1,""
+GW DMP-SVA male suggestive (70 CpGs),50,male,WGCNA disease-module x DEG candidates,2079,7,0.49,ATP5G1; ZFP91; SRBD1; AGFG2; ERI3; PHTF1; TBCD
+GW DMP-SVA male suggestive (70 CpGs),50,male,"MR-causal genes (FDR<0.05, = FS input)",25,0,1,""
+GW DMP-SVA male suggestive (70 CpGs),50,male,any selector (LASSO/RF/SVM-RFE),17,0,1,""
+GW DMP-SVA male suggestive (70 CpGs),50,male,final consensus panel,6,0,1,""
+GW MR-causal female FDR<0.05 (36 CpGs),17,female,"DEG (FDR<0.05, |logFC|>0.1)",5131,10,0.023,TRIM26; BRD2; WDR46; SYNGAP1; GPSM3; VPS52; RPS18; METTL1; HIST1H4D; EIF3B
+GW MR-causal female FDR<0.05 (36 CpGs),17,female,sex-interaction genes (female-restricted/opposite),5,0,1,""
+GW MR-causal female FDR<0.05 (36 CpGs),17,female,WGCNA disease-module x DEG candidates,2045,6,0.016,TRIM26; BRD2; WDR46; SYNGAP1; VPS52; EIF3B
+GW MR-causal female FDR<0.05 (36 CpGs),17,female,"MR-causal genes (FDR<0.05, = FS input)",32,3,5.1e-06,BRD2; WDR46; VPS52
+GW MR-causal female FDR<0.05 (36 CpGs),17,female,any selector (LASSO/RF/SVM-RFE),11,2,6e-05,BRD2; WDR46
+GW MR-causal female FDR<0.05 (36 CpGs),17,female,final consensus panel,6,0,1,""
+GW MR-causal female FDR<0.05 (36 CpGs),17,male,"DEG (FDR<0.05, |logFC|>0.1)",5820,10,0.055,TRIM26; BRD2; WDR46; SYNGAP1; GPSM3; VPS52; RPS18; HMGN4; HIST1H4D; EIF3B
+GW MR-causal female FDR<0.05 (36 CpGs),17,male,sex-interaction genes (male-restricted/opposite),39,0,1,""
+GW MR-causal female FDR<0.05 (36 CpGs),17,male,WGCNA disease-module x DEG candidates,2079,6,0.018,TRIM26; BRD2; WDR46; SYNGAP1; VPS52; EIF3B
+GW MR-causal female FDR<0.05 (36 CpGs),17,male,"MR-causal genes (FDR<0.05, = FS input)",25,3,2.4e-06,BRD2; WDR46; VPS52
+GW MR-causal female FDR<0.05 (36 CpGs),17,male,any selector (LASSO/RF/SVM-RFE),17,1,0.018,VPS52
+GW MR-causal female FDR<0.05 (36 CpGs),17,male,final consensus panel,6,1,0.0065,VPS52
+GW MR-causal male FDR<0.05 (6 CpGs),4,female,"DEG (FDR<0.05, |logFC|>0.1)",5131,0,1,""
+GW MR-causal male FDR<0.05 (6 CpGs),4,female,sex-interaction genes (female-restricted/opposite),5,0,1,""
+GW MR-causal male FDR<0.05 (6 CpGs),4,female,WGCNA disease-module x DEG candidates,2045,0,1,""
+GW MR-causal male FDR<0.05 (6 CpGs),4,female,"MR-causal genes (FDR<0.05, = FS input)",32,0,1,""
+GW MR-causal male FDR<0.05 (6 CpGs),4,female,any selector (LASSO/RF/SVM-RFE),11,0,1,""
+GW MR-causal male FDR<0.05 (6 CpGs),4,female,final consensus panel,6,0,1,""
+GW MR-causal male FDR<0.05 (6 CpGs),4,male,"DEG (FDR<0.05, |logFC|>0.1)",5820,1,0.84,WBP2
+GW MR-causal male FDR<0.05 (6 CpGs),4,male,sex-interaction genes (male-restricted/opposite),39,0,1,""
+GW MR-causal male FDR<0.05 (6 CpGs),4,male,WGCNA disease-module x DEG candidates,2079,0,1,""
+GW MR-causal male FDR<0.05 (6 CpGs),4,male,"MR-causal genes (FDR<0.05, = FS input)",25,0,1,""
+GW MR-causal male FDR<0.05 (6 CpGs),4,male,any selector (LASSO/RF/SVM-RFE),17,0,1,""
+GW MR-causal male FDR<0.05 (6 CpGs),4,male,final consensus panel,6,0,1,""
+DX panel female (10 CpGs),6,female,"DEG (FDR<0.05, |logFC|>0.1)",5131,4,0.093,EIF3B; GPSM3; METTL1; SYNGAP1
+DX panel female (10 CpGs),6,female,sex-interaction genes (female-restricted/opposite),5,0,1,""
+DX panel female (10 CpGs),6,female,WGCNA disease-module x DEG candidates,2045,2,0.18,EIF3B; SYNGAP1
+DX panel female (10 CpGs),6,female,"MR-causal genes (FDR<0.05, = FS input)",32,0,1,""
+DX panel female (10 CpGs),6,female,any selector (LASSO/RF/SVM-RFE),11,0,1,""
+DX panel female (10 CpGs),6,female,final consensus panel,6,0,1,""
+DX panel female (10 CpGs),6,male,"DEG (FDR<0.05, |logFC|>0.1)",5820,3,0.39,EIF3B; GPSM3; SYNGAP1
+DX panel female (10 CpGs),6,male,sex-interaction genes (male-restricted/opposite),39,0,1,""
+DX panel female (10 CpGs),6,male,WGCNA disease-module x DEG candidates,2079,2,0.18,EIF3B; SYNGAP1
+DX panel female (10 CpGs),6,male,"MR-causal genes (FDR<0.05, = FS input)",25,0,1,""
+DX panel female (10 CpGs),6,male,any selector (LASSO/RF/SVM-RFE),17,0,1,""
+DX panel female (10 CpGs),6,male,final consensus panel,6,0,1,""
+DX panel male (6 CpGs),5,female,"DEG (FDR<0.05, |logFC|>0.1)",5131,1,0.86,GTPBP1
+DX panel male (6 CpGs),5,female,sex-interaction genes (female-restricted/opposite),5,0,1,""
+DX panel male (6 CpGs),5,female,WGCNA disease-module x DEG candidates,2045,0,1,""
+DX panel male (6 CpGs),5,female,"MR-causal genes (FDR<0.05, = FS input)",32,0,1,""
+DX panel male (6 CpGs),5,female,any selector (LASSO/RF/SVM-RFE),11,0,1,""
+DX panel male (6 CpGs),5,female,final consensus panel,6,0,1,""
+DX panel male (6 CpGs),5,male,"DEG (FDR<0.05, |logFC|>0.1)",5820,2,0.61,WBP2; GTPBP1
+DX panel male (6 CpGs),5,male,sex-interaction genes (male-restricted/opposite),39,0,1,""
+DX panel male (6 CpGs),5,male,WGCNA disease-module x DEG candidates,2079,0,1,""
+DX panel male (6 CpGs),5,male,"MR-causal genes (FDR<0.05, = FS input)",25,0,1,""
+DX panel male (6 CpGs),5,male,any selector (LASSO/RF/SVM-RFE),17,0,1,""
+DX panel male (6 CpGs),5,male,final consensus panel,6,0,1,""

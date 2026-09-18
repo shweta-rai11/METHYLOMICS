@@ -1,0 +1,35 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘ggplot2’ was built under R version 4.4.3 
+2: package ‘lattice’ was built under R version 4.4.3 
+3: package ‘xgboost’ was built under R version 4.4.3 
+Warning message:
+package ‘data.table’ was built under R version 4.4.3 
+[00:02:03]  GSE111942 external: n=43 (Control=18, RA=25), 7/7 panel CpGs present 
+   algorithm     n external_auc external_delong_lo external_delong_hi
+      <char> <int>        <num>              <num>              <num>
+1:       knn    43    0.5888889          0.4160054          0.7617723
+2:       svm    43    0.4688889          0.2925446          0.6452332
+3:   xgboost    43    0.3155556          0.1560321          0.4750790
+4:        rf    43    0.3077778          0.1428946          0.4726609
+5:       ann    43    0.2800000          0.1277552          0.4322448
+6:    logreg    43    0.2733333          0.1214674          0.4251993
+   external_boot_lo external_boot_hi
+              <num>            <num>
+1:        0.4144167        0.7658470
+2:        0.2955572        0.6403361
+3:        0.1622156        0.4859173
+4:        0.1525920        0.4826400
+5:        0.1406872        0.4359991
+6:        0.1320324        0.4342248
+[00:02:06]  Cross-check passed: DeLong point estimates reproduced exactly from the already-fitted models (no drift). Bootstrap CI added: 
+Key: <algorithm>
+   algorithm external_auc delong_lo delong_hi   boot_lo   boot_hi
+      <char>        <num>     <num>     <num>     <num>     <num>
+1:       ann    0.2800000 0.1277552 0.4322448 0.1406872 0.4359991
+2:       knn    0.5888889 0.4160054 0.7617723 0.4144167 0.7658470
+3:    logreg    0.2733333 0.1214674 0.4251993 0.1320324 0.4342248
+4:        rf    0.3077778 0.1428946 0.4726609 0.1525920 0.4826400
+5:       svm    0.4688889 0.2925446 0.6452332 0.2955572 0.6403361
+6:   xgboost    0.3155556 0.1560321 0.4750790 0.1622156 0.4859173
+[00:02:06]  DONE. 

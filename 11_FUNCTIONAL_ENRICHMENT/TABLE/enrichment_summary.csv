@@ -1,0 +1,30 @@
+set,collection,n_cpgs,n_background,n_terms_FDR05,top_term,top_FDR,status
+dmp_sva_female_FDR05,GO,7,412492,1,Spemann organizer formation,0.0294,ok
+dmp_sva_male_suggestive,GO,103,412492,0,maternal placenta development,1,ok
+dmp_sva_male_suggestive,KEGG,103,412492,0,Caffeine metabolism,1,ok
+interaction_all_60,GO,16,412492,0,orthogonal dichotomous subdivision of terminal units involved in lung branching morphogenesis,1,ok
+interaction_all_60,KEGG,16,412492,0,Polycomb repressive complex,0.763,ok
+interaction_female_dominant,GO,9,412492,0,regulation of Notch signaling pathway,1,ok
+interaction_female_dominant,KEGG,9,412492,0,Linoleic acid metabolism,0.71,ok
+interaction_male_dominant,GO,7,412492,0,neural tube closure,1,ok
+interaction_male_dominant,KEGG,7,412492,0,Polycomb repressive complex,0.343,ok
+dmr_panel_female,GO,874,412492,0,Spemann organizer formation,1,ok
+dmr_panel_female,KEGG,874,412492,0,mTOR signaling pathway,1,ok
+dmr_panel_male,GO,775,412492,3,homophilic cell adhesion via plasma membrane adhesion molecules,1.87e-10,ok
+dmr_panel_male,KEGG,775,412492,1,Cadherin signaling,1.15e-07,ok
+wgcna_top_module_female,GO,9820,20000,0,proteasomal protein catabolic process,1,ok
+wgcna_top_module_female,KEGG,9820,20000,0,Cell cycle,0.464,ok
+wgcna_top_module_male,GO,9865,20000,0,protein-DNA complex organization,0.668,ok
+wgcna_top_module_male,KEGG,9865,20000,0,Alcoholism,0.214,ok
+module_x_dmr_female,GO,864,412492,11,chromatin remodeling,0.00083,ok
+module_x_dmr_female,KEGG,864,412492,6,Systemic lupus erythematosus,0.00437,ok
+module_x_dmr_male,GO,733,412492,0,cell cycle DNA replication maintenance of fidelity,1,ok
+module_x_dmr_male,KEGG,733,412492,0,Oocyte meiosis,0.229,ok
+mr_prioritised_female,GO,14,412492,0,viral translational termination-reinitiation,1,ok
+mr_prioritised_female,KEGG,14,412492,0,Cellular senescence,1,ok
+mr_prioritised_male,GO,15,412492,0,natural killer cell activation,1,ok
+mr_prioritised_male,KEGG,15,412492,0,Glycosphingolipid biosynthesis - ganglio series,1,ok
+panel_female,GO,7,412492,0,viral translational termination-reinitiation,1,ok
+panel_female,KEGG,7,412492,0,Systemic lupus erythematosus,1,ok
+panel_male,GO,5,412492,0,oligosaccharide biosynthetic process,1,ok
+panel_male,KEGG,5,412492,0,Glycosphingolipid biosynthesis - ganglio series,1,ok

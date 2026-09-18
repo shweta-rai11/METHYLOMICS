@@ -1,0 +1,6 @@
+method,n_selected,tuned,n_input,n_train
+LASSO,6,"lambda.min, freq>=0.5/100 repeats",14,345
+Boruta,9,"maxRuns=200, ntree=500, Confirmed only",14,345
+RFE,14,"caret::rfe RF wrapper, ROC-optimal size=14",14,345
+Majority (>=2 of 3),9,"",14,345
+Consensus (all three),6,"",14,345

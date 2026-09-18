@@ -1,0 +1,13 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning message:
+package ‘data.table’ was built under R version 4.4.3 
+[00:15:26]  female subset: 130 samples, 65 families (concordant, chrY-inferred by 15_process_external_emtab6988_male.R) 
+[00:15:26]  reading female IDATs into RGChannelSet 
+[00:16:49]  RGChannelSet: 622399 probes/controls x 130 samples 
+[00:16:49]  preprocessNoob 
+[00:18:02]  beta matrix: 485512 probes x 130 samples 
+            used   (Mb) gc trigger   (Mb) limit (Mb)   max used   (Mb)
+Ncells  13591665  725.9   23808118 1271.5         NA   14205585  758.7
+Vcells 255054745 1946.0  872102663 6653.7      16384 1010717374 7711.2
+[00:18:04]  saved external female panel data: 7/7 panel CpGs present, 130 samples (65 families) 
+[00:18:04]  DONE. 

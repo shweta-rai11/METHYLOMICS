@@ -1,0 +1,27 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘WGCNA’ was built under R version 4.4.3 
+Allowing parallel execution with up to 9 working processes.
+[09:51:49]  female: loading cached residual input 
+[09:51:50]  female: 20000 CpGs x 345 samples, running blockwiseModules (power=20) 
+[10:01:57]  female: network rebuilt, 5 blocks, cached to wgcna_sexstrat_net_female.rds 
+[10:01:57]  female block 1: 5000 CpGs | grey=4685, yellow=168, pink=43, greenyellow=33, royalblue=26, darkturquoise=25, blue=20 
+[10:01:57]  female block 2: 5000 CpGs | blue=4373, grey=573, brown=50, black=4 
+[10:01:57]  female block 3: 4996 CpGs | blue=4172, grey=602, brown=163, grey60=27, darkorange=24, black=4, greenyellow=4 
+[10:01:57]  female block 4: 4877 CpGs | grey=3571, blue=1255, black=50, yellow=1 
+[10:01:57]  female block 5: 127 CpGs | grey=127 
+[10:01:58]  female: wrote 5 block dendrogram panels 
+[10:01:58]  male: loading cached residual input 
+[10:01:58]  male: 20000 CpGs x 138 samples, running blockwiseModules (power=20) 
+[10:06:11]  male: network rebuilt, 5 blocks, cached to wgcna_sexstrat_net_male.rds 
+[10:06:11]  male block 1: 4998 CpGs | darkgrey=3940, blue=646, grey=408, yellow=4 
+[10:06:11]  male block 2: 4994 CpGs | darkgrey=4432, grey=396, blue=165, darkgreen=1 
+[10:06:11]  male block 3: 4993 CpGs | blue=3675, darkgrey=1136, grey=182 
+[10:06:11]  male block 4: 4970 CpGs | grey=4416, darkgrey=357, yellow=122, darkgreen=32, sienna3=23, mediumpurple3=20 
+[10:06:11]  male block 5: 45 CpGs | orange=31, grey=14 
+[10:06:12]  male: wrote 5 block dendrogram panels 
+Warning message:
+In pmin(objHeights[dendro$order][floor(positions)], objHeights[dendro$order][ceiling(positions)]) :
+  an argument will be fractionally recycled
+[10:06:12]  DONE 

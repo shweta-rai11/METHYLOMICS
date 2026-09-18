@@ -1,0 +1,39 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘VennDiagram’ was built under R version 4.4.3 
+3: package ‘futile.logger’ was built under R version 4.4.3 
+[21:12:36]  most significant male module: darkgrey (9865 CpGs, r=0.260, FDR=0.0145) 
+[21:12:36]  male significant DMRs (dmr_fdr<0.05): 2375 / 3652 tested 
+[21:12:37]  darkgrey module CpGs overlapping >=1 significant DMR: 733 / 9865 
+[21:12:37]  distinct significant DMRs containing >=1 darkgrey-module CpG: 487 / 2375 
+[21:12:37]  saved module-side overlap table: 733 rows 
+           cpg    gene module_pos dmr_chr dmr_start  dmr_end dmr_gene
+        <char>  <fctr>      <int>  <char>     <int>    <int>   <char>
+ 1: cg00922376   PRDM2   14026584    chr1  14026054 14027581    PRDM2
+ 2: cg09826587   PRDM2   14026817    chr1  14026054 14027581    PRDM2
+ 3: cg27051433  ZBTB17   16302665    chr1  16302232 16303299   ZBTB17
+ 4: cg25876608    SYF2   25558953    chr1  25558575 25559743     SYF2
+ 5: cg17462478    SYF2   25559024    chr1  25558575 25559743     SYF2
+ 6: cg17897694   TRNP1   27320132    chr1  27319532 27320214    TRNP1
+ 7: cg11152454   TRNP1   27320214    chr1  27319532 27320214    TRNP1
+ 8: cg20165381 CD164L2   27709912    chr1  27709575 27710270  CD164L2
+ 9: cg19370166 CD164L2   27709928    chr1  27709575 27710270  CD164L2
+10: cg16406658   WASF2   27816764    chr1  27816300 27817404    WASF2
+       dmr_fdr     meandiff no.cpgs
+         <num>        <num>   <int>
+ 1: 0.04387705 -0.002770479      16
+ 2: 0.04387705 -0.002770479      16
+ 3: 0.04387705  0.006890663      10
+ 4: 0.04387705  0.007474768      13
+ 5: 0.04387705  0.007474768      13
+ 6: 0.04387705  0.003932331      10
+ 7: 0.04387705  0.003932331      10
+ 8: 0.04387705 -0.002633225      17
+ 9: 0.04387705 -0.002633225      17
+10: 0.04387705  0.004519176      16
+[21:12:37]  array-wide CpGs falling inside a significant male DMR: 15410 (of 485512 array CpGs with resolved position) 
+null device 
+          1 
+[21:12:38]  saved Venn diagram: /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY/07_MODULE_DMR_CONVERGENCE/FIGURE/venn_male_darkgrey_module_vs_dmr.png 
+[21:12:38]  DONE. 

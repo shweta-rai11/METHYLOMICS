@@ -1,0 +1,55 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning message:
+package ‘data.table’ was built under R version 4.4.3 
+[11:57:42]  GSE121192: 46 total samples (46 unique donors: 3 RA + 3 Control, verified), 17 male samples across cell types (memory_CD4T: n=6, monocyte: n=6, naive_CD4T: n=5) 
+           gsm  title   group    celltype
+        <char> <char>  <fctr>      <char>
+ 1: GSM3427601   C06N Control  naive_CD4T
+ 2: GSM3427603   C08N Control  naive_CD4T
+ 3: GSM3427604   R02N      RA  naive_CD4T
+ 4: GSM3427605   R03N      RA  naive_CD4T
+ 5: GSM3427612   R09N      RA  naive_CD4T
+ 6: GSM3427614   C01M Control memory_CD4T
+ 7: GSM3427617   C06M Control memory_CD4T
+ 8: GSM3427619   C08M Control memory_CD4T
+ 9: GSM3427620   R02M      RA memory_CD4T
+10: GSM3427621   R03M      RA memory_CD4T
+11: GSM3427628   R09M      RA memory_CD4T
+12: GSM3427630   C01B Control    monocyte
+13: GSM3427633   C06B Control    monocyte
+14: GSM3427635   C08B Control    monocyte
+15: GSM3427636   R02B      RA    monocyte
+16: GSM3427637   R03B      RA    monocyte
+17: GSM3427644   R09B      RA    monocyte
+[11:57:42]  found 46/46 total IDAT sample pairs on disk; using the 17 male-sample pairs 
+[11:57:42]  reading male-sample IDATs into RGChannelSet (minfi::read.metharray.exp) 
+[11:58:02]  RGChannelSet: 622399 probes/controls x 17 samples 
+[11:58:02]  preprocessNoob 
+           used  (Mb) gc trigger   (Mb) limit (Mb)  max used   (Mb)
+Ncells 13597486 726.2   23809692 1271.6         NA  14205506  758.7
+Vcells 90457331 690.2  245930512 1876.4      16384 245593071 1873.8
+       celltype algorithm     n  n_ra n_control       auc   note
+         <char>    <char> <int> <int>     <int>     <num> <char>
+ 1: memory_CD4T        rf     6     3         3 0.4444444   <NA>
+ 2: memory_CD4T       svm     6     3         3 0.4444444   <NA>
+ 3: memory_CD4T   xgboost     6     3         3 0.4444444   <NA>
+ 4: memory_CD4T    logreg     6     3         3 0.2222222   <NA>
+ 5: memory_CD4T       knn     6     3         3 0.2222222   <NA>
+ 6: memory_CD4T       ann     6     3         3 0.2222222   <NA>
+ 7:    monocyte        rf     6     3         3 0.8888889   <NA>
+ 8:    monocyte    logreg     6     3         3 0.7777778   <NA>
+ 9:    monocyte       ann     6     3         3 0.7777778   <NA>
+10:    monocyte       svm     6     3         3 0.6666667   <NA>
+11:    monocyte   xgboost     6     3         3 0.6666667   <NA>
+12:    monocyte       knn     6     3         3 0.5555556   <NA>
+13:  naive_CD4T       ann     5     3         2 0.8333333   <NA>
+14:  naive_CD4T   xgboost     5     3         2 0.6666667   <NA>
+15:  naive_CD4T       knn     5     3         2 0.5000000   <NA>
+16:  naive_CD4T        rf     5     3         2 0.2500000   <NA>
+17:  naive_CD4T    logreg     5     3         2 0.1666667   <NA>
+18:  naive_CD4T       svm     5     3         2 0.1666667   <NA>
+[11:58:37]  SUMMARY: across 3 cell types x 6 algorithms, AUC range = [0.167, 0.889], median = 0.472 (n per cell type: memory_CD4T=6, monocyte=6, naive_CD4T=5; a 3-vs-3 or 2-vs-3 continuous-score AUC can only take one of ~10 discrete values, so no single number here should be read as an effect-size estimate) 
+Warning message:
+package ‘ggplot2’ was built under R version 4.4.3 
+[11:58:39]  saved diagnostic_panel_roc_male_GSE121192_EXPLORATORY.png (kept separate from diagnostic_panel_roc_male.png -- see comment above) 
+[11:58:39]  DONE. Reported as an exploratory, explicitly underpowered and cell-type-mismatched result -- not a validation claim (see header). 

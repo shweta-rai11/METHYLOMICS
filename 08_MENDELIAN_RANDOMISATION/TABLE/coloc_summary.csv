@@ -1,0 +1,4 @@
+verdict,n
+coloc-supported (shared causal variant),3
+inconclusive (<0.8 posterior for H3 or H4),6
+coloc-refuted (distinct variants; MR estimate LD-confounded),18

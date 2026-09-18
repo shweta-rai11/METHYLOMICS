@@ -1,0 +1,5 @@
+dataset,group,sex,Freq
+GSE42861,RA,F,253
+GSE42861,Control,M,96
+GSE42861,RA,M,101
+GSE42861,Control,F,239

@@ -1,0 +1,9 @@
+sex,fold,model,n,n_RA,AUC,AUC_lo,AUC_hi,delong_p_panel_vs_composition,LRT_df,LRT_deviance,LRT_p_panel_beyond_composition,reference_celltype,separation_warning,n_cpgs
+male,train (apparent),panel,138,71,1,1,1,,54,134.86,7.35e-09,Neutro,TRUE,54
+male,train (apparent),composition,138,71,0.839,0.774,0.903,,54,134.86,7.35e-09,Neutro,TRUE,54
+male,train (apparent),both,138,71,1,1,1,,54,134.86,7.35e-09,Neutro,TRUE,54
+male,train (apparent),residualised_panel,138,71,0.988,0.971,1,9.64e-07,54,134.86,7.35e-09,Neutro,TRUE,54
+male,internal test,panel,58,30,0.58,0.433,0.728,,54,134.86,7.35e-09,Neutro,TRUE,54
+male,internal test,composition,58,30,0.71,0.569,0.85,,54,134.86,7.35e-09,Neutro,TRUE,54
+male,internal test,both,58,30,0.65,0.511,0.789,,54,134.86,7.35e-09,Neutro,TRUE,54
+male,internal test,residualised_panel,58,30,0.649,0.504,0.793,0.188,54,134.86,7.35e-09,Neutro,TRUE,54

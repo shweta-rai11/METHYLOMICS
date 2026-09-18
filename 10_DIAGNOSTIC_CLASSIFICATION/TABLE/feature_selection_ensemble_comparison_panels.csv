@@ -1,0 +1,41 @@
+sex,pipeline,ensemble,method,n_selected,tuned,n_input,n_train
+male,MR_filtered,SVMRFE_trio,LASSO,5,"lambda.min, freq>=0.5/100 repeats",15,138
+male,MR_filtered,SVMRFE_trio,RandomForest,8,"mtry=1, ntree=1000, Gini>mean",15,138
+male,MR_filtered,SVMRFE_trio,SVM-RFE,5,"cost=0.01, size=5",15,138
+male,MR_filtered,SVMRFE_trio,Majority (>=2 of 3),5,"",15,138
+male,MR_filtered,SVMRFE_trio,Consensus (all three),4,"",15,138
+female,MR_filtered,SVMRFE_trio,LASSO,6,"lambda.min, freq>=0.5/100 repeats",14,345
+female,MR_filtered,SVMRFE_trio,RandomForest,7,"mtry=1, ntree=1000, Gini>mean",14,345
+female,MR_filtered,SVMRFE_trio,SVM-RFE,7,"cost=0.01, size=7",14,345
+female,MR_filtered,SVMRFE_trio,Majority (>=2 of 3),7,"",14,345
+female,MR_filtered,SVMRFE_trio,Consensus (all three),6,"",14,345
+male,moduledmr,SVMRFE_trio,LASSO,0,,733,138
+male,moduledmr,SVMRFE_trio,RandomForest,361,,733,138
+male,moduledmr,SVMRFE_trio,SVM-RFE,91,,733,138
+male,moduledmr,SVMRFE_trio,Majority (>=2 of 3),54,,733,138
+male,moduledmr,SVMRFE_trio,Consensus (all three),0,,733,138
+female,moduledmr,SVMRFE_trio,LASSO,16,,864,345
+female,moduledmr,SVMRFE_trio,RandomForest,256,,864,345
+female,moduledmr,SVMRFE_trio,SVM-RFE,182,,864,345
+female,moduledmr,SVMRFE_trio,Majority (>=2 of 3),84,,864,345
+female,moduledmr,SVMRFE_trio,Consensus (all three),11,,864,345
+male,MR_filtered,LBR_trio,LASSO,5,"lambda.min, freq>=0.5/100 repeats",15,138
+male,MR_filtered,LBR_trio,Boruta,4,"maxRuns=200, ntree=500, Confirmed only",15,138
+male,MR_filtered,LBR_trio,RFE,13,"caret::rfe RF wrapper, ROC-optimal size=13",15,138
+male,MR_filtered,LBR_trio,Majority (>=2 of 3),7,"",15,138
+male,MR_filtered,LBR_trio,Consensus (all three),2,"",15,138
+female,MR_filtered,LBR_trio,LASSO,6,"lambda.min, freq>=0.5/100 repeats",14,345
+female,MR_filtered,LBR_trio,Boruta,9,"maxRuns=200, ntree=500, Confirmed only",14,345
+female,MR_filtered,LBR_trio,RFE,14,"caret::rfe RF wrapper, ROC-optimal size=14",14,345
+female,MR_filtered,LBR_trio,Majority (>=2 of 3),9,"",14,345
+female,MR_filtered,LBR_trio,Consensus (all three),6,"",14,345
+male,moduledmr,LBR_trio,LASSO,0,,733,138
+male,moduledmr,LBR_trio,Boruta,13,,733,138
+male,moduledmr,LBR_trio,RFE,733,,733,138
+male,moduledmr,LBR_trio,Majority (>=2 of 3),13,,733,138
+male,moduledmr,LBR_trio,Consensus (all three),0,,733,138
+female,moduledmr,LBR_trio,LASSO,16,,864,345
+female,moduledmr,LBR_trio,Boruta,29,,864,345
+female,moduledmr,LBR_trio,RFE,18,,864,345
+female,moduledmr,LBR_trio,Majority (>=2 of 3),17,,864,345
+female,moduledmr,LBR_trio,Consensus (all three),4,,864,345

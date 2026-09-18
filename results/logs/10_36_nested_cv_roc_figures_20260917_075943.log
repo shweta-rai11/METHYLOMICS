@@ -1,0 +1,14 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘ggplot2’ was built under R version 4.4.3 
+2: package ‘lattice’ was built under R version 4.4.3 
+3: package ‘xgboost’ was built under R version 4.4.3 
+Warning message:
+package ‘data.table’ was built under R version 4.4.3 
+[07:59:47]  saved diagnostic_panel_roc_male_DMP_NESTEDCV.png 
+[07:59:52]  saved diagnostic_panel_roc_female_DMP_NESTEDCV.png 
+[07:59:53]  saved diagnostic_panel_roc_male_NESTEDCV.png 
+[07:59:54]  saved diagnostic_panel_roc_female_NESTEDCV.png 
+[07:59:54]  saved diagnostic_panel_roc_male_ORIGINAL_vs_DMP_COMPARISON.png 
+[07:59:54]  saved diagnostic_panel_roc_female_ORIGINAL_vs_DMP_COMPARISON.png 
+[07:59:54]  DONE. 

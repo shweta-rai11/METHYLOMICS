@@ -1,0 +1,4 @@
+module,size,cor_RA,p_RA,cor_Male,p_Male,direction,fdr_RA
+turquoise,6996,0.284,2.26e-10,-0.033,0.472,hyper in RA,4.52e-10
+blue,131,-0.158,0.000487,-0.243,6.58e-08,hypo in RA,0.000487
+grey,4873,-0.244,5.74e-08,0.03,0.513,hypo in RA,

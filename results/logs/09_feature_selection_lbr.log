@@ -1,0 +1,102 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘e1071’ was built under R version 4.4.3 
+3: package ‘ggplot2’ was built under R version 4.4.3 
+4: package ‘lattice’ was built under R version 4.4.3 
+[21:51:06]  loading beta_raw.rds (once, both sexes) 
+[21:51:23]  === female (LASSO/Boruta/RFE) === 
+[21:51:23]  female: training fold n=345 (Control=167, RA=178) 
+[21:51:23]  female: 14 MR-prioritised CpGs as selector input (tiers: FDR<0.05=14) 
+[21:51:32]  female: LASSO selected 6/14 (frequency >= 50% over 100 repeats, lambda.min) 
+[21:52:08]  female: Boruta confirmed 9/14 (1 tentative) 
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+[21:55:56]  female: RFE selected 14/14 (caret::rfe, RF wrapper, ROC-optimal size=14) 
+[21:55:56]  female: majority panel = 9 CpGs: cg00569673, cg02538825, cg06685968, cg09191810, cg19968421, cg25584081, cg04558174, cg13671249, cg26210602 | consensus = 6 
+[21:55:57]  === male (LASSO/Boruta/RFE) === 
+[21:55:57]  male: training fold n=138 (Control=67, RA=71) 
+[21:55:57]  male: 15 MR-prioritised CpGs as selector input (tiers: FDR<0.05=15) 
+[21:56:02]  male: LASSO selected 5/15 (frequency >= 50% over 100 repeats, lambda.min) 
+[21:56:12]  male: Boruta confirmed 4/15 (1 tentative) 
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+note: only 2 unique complexity parameters in default grid. Truncating the grid to 2 .
+
+note: only 1 unique complexity parameters in default grid. Truncating the grid to 1 .
+
+[21:57:34]  male: RFE selected 15/15 (caret::rfe, RF wrapper, ROC-optimal size=15) 
+[21:57:34]  male: majority panel = 7 CpGs: cg13671249, cg26381352, cg00913755, cg04602387, cg07946923, cg23207361, cg24321030 | consensus = 2 
+[21:57:35]  DONE 

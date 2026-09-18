@@ -1,0 +1,22 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘e1071’ was built under R version 4.4.3 
+3: package ‘ggplot2’ was built under R version 4.4.3 
+4: package ‘lattice’ was built under R version 4.4.3 
+[08:05:31]  loading beta_raw.rds (once, both sexes) 
+[08:05:43]  === female (module x DMR convergence-fed) === 
+[08:05:43]  female: training fold n=345 (Control=167, RA=178) 
+[08:05:43]  female: 864 module x DMR convergence CpGs as selector input (blue_module_x_dmr_common_probes_female.csv) 
+[08:07:29]  female: LASSO selected 16/864 (frequency >= 50% over 100 repeats, lambda.min) 
+[08:19:19]  female: RF selected 256/864 (Gini > mean 0.199; tuned mtry=288; OOB=0.307) 
+[08:36:13]  female: SVM-RFE selected 182/864 (tuned cost=0.01; CV-optimal size 182, error 0.171) 
+[08:36:14]  female: module x DMR-fed majority panel = 84 CpGs | consensus = 11 
+[08:36:14]  === male (module x DMR convergence-fed) === 
+[08:36:14]  male: training fold n=138 (Control=67, RA=71) 
+[08:36:14]  male: 733 module x DMR convergence CpGs as selector input (darkgrey_module_x_dmr_common_probes_male.csv) 
+[08:36:50]  male: LASSO selected 0/733 (frequency >= 50% over 100 repeats, lambda.min) 
+[08:39:55]  male: RF selected 361/733 (Gini > mean 0.093; tuned mtry=1; OOB=0.370) 
+[08:43:30]  male: SVM-RFE selected 91/733 (tuned cost=0.01; CV-optimal size 91, error 0.152) 
+[08:43:31]  male: module x DMR-fed majority panel = 54 CpGs | consensus = 0 
+[08:43:31]  DONE 

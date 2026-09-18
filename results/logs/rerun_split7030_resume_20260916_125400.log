@@ -1,0 +1,247 @@
+##### START 10_DIAGNOSTIC_CLASSIFICATION/SCRIPT/08_filtered_qualifying_roc.R 12:54:00
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘ggplot2’ was built under R version 4.4.3 
+3: package ‘lattice’ was built under R version 4.4.3 
+4: package ‘xgboost’ was built under R version 4.4.3 
+[12:54:02]  female combined panel, qualifying algorithms (train>0.70 & internal test>0.70): svm, knn, rf, logreg 
+[12:54:02]  male combined panel, qualifying algorithms:  
+[12:54:04]  saved female combined-panel filtered ROC figure 
+[12:54:04]  male combined panel: ZERO algorithms clear both thresholds -- no filtered figure produced (nothing to plot), stated explicitly, not silently skipped. 
+[1] TRUE
+[12:54:04]  male per-probe, qualifying CpGs (train>0.70 & internal test>0.70):  
+[12:54:06]  male per-probe: ZERO CpGs clear both thresholds -- no male per-probe filtered figure produced (nothing to plot). 
+[12:54:06]  NOTE: female per-probe has ZERO CpGs clearing both thresholds -- no female per-probe filtered figure produced (nothing to plot), confirmed against diagnostic_perprobe_all_algorithms_female.csv, not assumed. 
+[12:54:06]  DONE. 
+##### END 10_DIAGNOSTIC_CLASSIFICATION/SCRIPT/08_filtered_qualifying_roc.R 12:54:06
+##### START 10_DIAGNOSTIC_CLASSIFICATION/SCRIPT/09_external_male_gse121192_exploratory.R 12:54:06
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning message:
+package ‘data.table’ was built under R version 4.4.3 
+[12:54:15]  GSE121192: 46 total samples (46 unique donors: 3 RA + 3 Control, verified), 17 male samples across cell types (memory_CD4T: n=6, monocyte: n=6, naive_CD4T: n=5) 
+           gsm  title   group    celltype
+        <char> <char>  <fctr>      <char>
+ 1: GSM3427601   C06N Control  naive_CD4T
+ 2: GSM3427603   C08N Control  naive_CD4T
+ 3: GSM3427604   R02N      RA  naive_CD4T
+ 4: GSM3427605   R03N      RA  naive_CD4T
+ 5: GSM3427612   R09N      RA  naive_CD4T
+ 6: GSM3427614   C01M Control memory_CD4T
+ 7: GSM3427617   C06M Control memory_CD4T
+ 8: GSM3427619   C08M Control memory_CD4T
+ 9: GSM3427620   R02M      RA memory_CD4T
+10: GSM3427621   R03M      RA memory_CD4T
+11: GSM3427628   R09M      RA memory_CD4T
+12: GSM3427630   C01B Control    monocyte
+13: GSM3427633   C06B Control    monocyte
+14: GSM3427635   C08B Control    monocyte
+15: GSM3427636   R02B      RA    monocyte
+16: GSM3427637   R03B      RA    monocyte
+17: GSM3427644   R09B      RA    monocyte
+[12:54:15]  found 46/46 total IDAT sample pairs on disk; using the 17 male-sample pairs 
+[12:54:15]  reading male-sample IDATs into RGChannelSet (minfi::read.metharray.exp) 
+[12:54:30]  RGChannelSet: 622399 probes/controls x 17 samples 
+[12:54:30]  preprocessNoob 
+           used  (Mb) gc trigger   (Mb) limit (Mb)  max used   (Mb)
+Ncells 13597488 726.2   23809695 1271.6         NA  14205507  758.7
+Vcells 90457331 690.2  245930512 1876.4      16384 245593071 1873.8
+       celltype algorithm     n  n_ra n_control       auc   note
+         <char>    <char> <int> <int>     <int>     <num> <char>
+ 1: memory_CD4T        rf     6     3         3 0.6666667   <NA>
+ 2: memory_CD4T   xgboost     6     3         3 0.5000000   <NA>
+ 3: memory_CD4T    logreg     6     3         3 0.4444444   <NA>
+ 4: memory_CD4T       ann     6     3         3 0.4444444   <NA>
+ 5: memory_CD4T       svm     6     3         3 0.3333333   <NA>
+ 6: memory_CD4T       knn     6     3         3 0.2222222   <NA>
+ 7:    monocyte       knn     6     3         3 0.7222222   <NA>
+ 8:    monocyte        rf     6     3         3 0.6666667   <NA>
+ 9:    monocyte    logreg     6     3         3 0.6666667   <NA>
+10:    monocyte   xgboost     6     3         3 0.5000000   <NA>
+11:    monocyte       svm     6     3         3 0.3333333   <NA>
+12:    monocyte       ann     6     3         3 0.3333333   <NA>
+13:  naive_CD4T   xgboost     5     3         2 0.7500000   <NA>
+14:  naive_CD4T        rf     5     3         2 0.6666667   <NA>
+15:  naive_CD4T       knn     5     3         2 0.6666667   <NA>
+16:  naive_CD4T       ann     5     3         2 0.6666667   <NA>
+17:  naive_CD4T       svm     5     3         2 0.5000000   <NA>
+18:  naive_CD4T    logreg     5     3         2 0.0000000   <NA>
+[12:54:53]  SUMMARY: across 3 cell types x 6 algorithms, AUC range = [0.000, 0.750], median = 0.500 (n per cell type: memory_CD4T=6, monocyte=6, naive_CD4T=5; a 3-vs-3 or 2-vs-3 continuous-score AUC can only take one of ~10 discrete values, so no single number here should be read as an effect-size estimate) 
+Warning message:
+package ‘ggplot2’ was built under R version 4.4.3 
+[12:54:55]  saved diagnostic_panel_roc_male_GSE121192_EXPLORATORY.png (kept separate from diagnostic_panel_roc_male.png -- see comment above) 
+[12:54:55]  DONE. Reported as an exploratory, explicitly underpowered and cell-type-mismatched result -- not a validation claim (see header). 
+##### END 10_DIAGNOSTIC_CLASSIFICATION/SCRIPT/09_external_male_gse121192_exploratory.R 12:54:55
+##### START 10_DIAGNOSTIC_CLASSIFICATION/SCRIPT/10_clinical_utility.R 12:54:55
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘Hmisc’ was built under R version 4.4.3 
+2: package ‘data.table’ was built under R version 4.4.3 
+[12:54:57]  === female === 
+
+n=345   Mean absolute error=0.033   Mean squared error=0.00195
+0.9 Quantile of absolute error=0.064
+
+[12:55:00]  female: AUC train 0.735, internal test 0.709; calibration slope 0.94, Brier 0.218; wrote clinical_utility_female.png 
+[12:55:00]  === male === 
+
+n=138   Mean absolute error=0.035   Mean squared error=0.00188
+0.9 Quantile of absolute error=0.053
+
+[12:55:02]  male: AUC train 0.651, internal test 0.602; calibration slope 0.97, Brier 0.240; wrote clinical_utility_male.png 
+[12:55:02]  DONE 
+##### END 10_DIAGNOSTIC_CLASSIFICATION/SCRIPT/10_clinical_utility.R 12:55:02
+##### START 10_DIAGNOSTIC_CLASSIFICATION/SCRIPT/11_incremental_value_celltype.R 12:55:02
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning message:
+package ‘data.table’ was built under R version 4.4.3 
+[12:55:02]  === female === 
+               fold              model     n   AUC AUC_lo AUC_hi
+             <char>             <char> <int> <num>  <num>  <num>
+1: train (apparent)              panel   345 0.759  0.709  0.810
+2: train (apparent)        composition   345 0.830  0.788  0.872
+3: train (apparent)               both   345 0.894  0.860  0.927
+4: train (apparent) residualised_panel   345 0.711  0.656  0.766
+5:    internal test              panel   146 0.740  0.660  0.821
+6:    internal test        composition   146 0.863  0.805  0.921
+7:    internal test               both   146 0.881  0.826  0.936
+8:    internal test residualised_panel   146 0.635  0.545  0.726
+   delong_p_panel_vs_composition LRT_p_panel_beyond_composition
+                           <num>                          <num>
+1:                            NA                       2.34e-09
+2:                            NA                       2.34e-09
+3:                            NA                       2.34e-09
+4:                        0.0332                       2.34e-09
+5:                            NA                       2.34e-09
+6:                            NA                       2.34e-09
+7:                            NA                       2.34e-09
+8:                        0.0132                       2.34e-09
+[12:55:03]  === male === 
+               fold              model     n   AUC AUC_lo AUC_hi
+             <char>             <char> <int> <num>  <num>  <num>
+1: train (apparent)              panel   138 0.712  0.625  0.800
+2: train (apparent)        composition   138 0.839  0.774  0.903
+3: train (apparent)               both   138 0.871  0.813  0.928
+4: train (apparent) residualised_panel   138 0.645  0.553  0.738
+5:    internal test              panel    58 0.648  0.504  0.791
+6:    internal test        composition    58 0.710  0.569  0.850
+7:    internal test               both    58 0.774  0.647  0.900
+8:    internal test residualised_panel    58 0.613  0.462  0.764
+   delong_p_panel_vs_composition LRT_p_panel_beyond_composition
+                           <num>                          <num>
+1:                            NA                         0.0121
+2:                            NA                         0.0121
+3:                            NA                         0.0121
+4:                        0.0172                         0.0121
+5:                            NA                         0.0121
+6:                            NA                         0.0121
+7:                            NA                         0.0121
+8:                        0.5420                         0.0121
+[12:55:03]  DONE 
+##### END 10_DIAGNOSTIC_CLASSIFICATION/SCRIPT/11_incremental_value_celltype.R 12:55:03
+##### START 11_FUNCTIONAL_ENRICHMENT/SCRIPT/01_gometh_enrichment.R 12:55:03
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘ggplot2’ was built under R version 4.4.3 
+[12:58:05]  dmp_sva_female_FDR05 GO: 18 CpGs, 0 terms at FDR<0.05 (top: regulation of ferrochelatase activity, FDR 1) 
+[12:58:20]  dmp_sva_female_FDR05 KEGG: 18 CpGs, 0 terms at FDR<0.05 (top: Primary bile acid biosynthesis, FDR 1) 
+[12:59:32]  dmp_sva_male_suggestive GO: 70 CpGs, 0 terms at FDR<0.05 (top: positive regulation of type I interferon-mediated signaling pathway, FDR 1) 
+[12:59:45]  dmp_sva_male_suggestive KEGG: 70 CpGs, 0 terms at FDR<0.05 (top: Viral myocarditis, FDR 0.98) 
+[13:00:39]  interaction_all_60 GO: 60 CpGs, 0 terms at FDR<0.05 (top: L-leucine transport, FDR 1) 
+[13:00:59]  interaction_all_60 KEGG: 60 CpGs, 0 terms at FDR<0.05 (top: Polycomb repressive complex, FDR 0.93) 
+[13:01:57]  interaction_female_dominant GO: 42 CpGs, 0 terms at FDR<0.05 (top: L-leucine transport, FDR 1) 
+[13:02:09]  interaction_female_dominant KEGG: 42 CpGs, 0 terms at FDR<0.05 (top: Cholesterol metabolism, FDR 1) 
+[13:03:28]  interaction_male_dominant GO: 18 CpGs, 0 terms at FDR<0.05 (top: cellular response to lipopolysaccharide, FDR 1) 
+[13:03:53]  interaction_male_dominant KEGG: 18 CpGs, 0 terms at FDR<0.05 (top: Polycomb repressive complex, FDR 0.83) 
+[13:04:58]  dmr_panel_female GO: 810 CpGs, 1 terms at FDR<0.05 (top: defense response, FDR 0.031) 
+[13:05:11]  dmr_panel_female KEGG: 810 CpGs, 4 terms at FDR<0.05 (top: Human cytomegalovirus infection, FDR 0.029) 
+[13:06:13]  dmr_panel_male GO: 724 CpGs, 0 terms at FDR<0.05 (top: peptide transport, FDR 1) 
+[13:06:26]  dmr_panel_male KEGG: 724 CpGs, 0 terms at FDR<0.05 (top: Autoimmune thyroid disease, FDR 1) 
+[13:07:09]  wgcna_black_module_female GO: 8447 CpGs, 0 terms at FDR<0.05 (top: DNA damage response, FDR 0.82) 
+[13:07:20]  wgcna_black_module_female KEGG: 8447 CpGs, 1 terms at FDR<0.05 (top: ATP-dependent chromatin remodeling, FDR 0.016) 
+[13:08:04]  wgcna_cyan_module_male GO: 9776 CpGs, 0 terms at FDR<0.05 (top: negative regulation of nucleobase-containing compound metabolic process, FDR 1) 
+[13:08:14]  wgcna_cyan_module_male KEGG: 9776 CpGs, 0 terms at FDR<0.05 (top: Cell cycle, FDR 0.064) 
+[13:09:20]  module_x_dmr_female GO: 1490 CpGs, 45 terms at FDR<0.05 (top: DNA damage response, FDR 1.3e-05) 
+[13:09:35]  module_x_dmr_female KEGG: 1490 CpGs, 7 terms at FDR<0.05 (top: Systemic lupus erythematosus, FDR 1.6e-05) 
+[13:10:43]  module_x_dmr_male GO: 557 CpGs, 0 terms at FDR<0.05 (top: establishment of RNA localization, FDR 0.43) 
+[13:10:56]  module_x_dmr_male KEGG: 557 CpGs, 1 terms at FDR<0.05 (top: Ribosome, FDR 0.0062) 
+[13:12:00]  mr_prioritised_female GO: 36 CpGs, 0 terms at FDR<0.05 (top: protein localization to chromatin, FDR 1) 
+[13:12:20]  mr_prioritised_female KEGG: 36 CpGs, 0 terms at FDR<0.05 (top: Systemic lupus erythematosus, FDR 1) 
+[13:13:17]  mr_prioritised_male GO: 13 CpGs, 0 terms at FDR<0.05 (top: cellular response to 2,3,7,8-tetrachlorodibenzodioxine, FDR 1) 
+[13:13:27]  mr_prioritised_male KEGG: 13 CpGs, 0 terms at FDR<0.05 (top: Fatty acid elongation, FDR 1) 
+[13:14:17]  panel_female GO: 12 CpGs, 0 terms at FDR<0.05 (top: endoplasmic reticulum stress-induced pre-emptive quality control, FDR 1) 
+[13:14:35]  panel_female KEGG: 12 CpGs, 0 terms at FDR<0.05 (top: Protein export, FDR 1) 
+[13:16:56]  panel_male GO: 3 CpGs, 0 terms at FDR<0.05 (top: macromolecule depalmitoylation, FDR 1) 
+[13:17:18]  panel_male KEGG: 3 CpGs, 0 terms at FDR<0.05 (top: Fatty acid elongation, FDR 1) 
+                            set collection n_cpgs n_terms_FDR05
+                         <char>     <char>  <int>         <int>
+ 1:        dmp_sva_female_FDR05         GO     18             0
+ 2:        dmp_sva_female_FDR05       KEGG     18             0
+ 3:     dmp_sva_male_suggestive         GO     70             0
+ 4:     dmp_sva_male_suggestive       KEGG     70             0
+ 5:          interaction_all_60         GO     60             0
+ 6:          interaction_all_60       KEGG     60             0
+ 7: interaction_female_dominant         GO     42             0
+ 8: interaction_female_dominant       KEGG     42             0
+ 9:   interaction_male_dominant         GO     18             0
+10:   interaction_male_dominant       KEGG     18             0
+11:            dmr_panel_female         GO    810             1
+12:            dmr_panel_female       KEGG    810             4
+13:              dmr_panel_male         GO    724             0
+14:              dmr_panel_male       KEGG    724             0
+15:   wgcna_black_module_female         GO   8447             0
+16:   wgcna_black_module_female       KEGG   8447             1
+17:      wgcna_cyan_module_male         GO   9776             0
+18:      wgcna_cyan_module_male       KEGG   9776             0
+19:         module_x_dmr_female         GO   1490            45
+20:         module_x_dmr_female       KEGG   1490             7
+21:           module_x_dmr_male         GO    557             0
+22:           module_x_dmr_male       KEGG    557             1
+23:       mr_prioritised_female         GO     36             0
+24:       mr_prioritised_female       KEGG     36             0
+25:         mr_prioritised_male         GO     13             0
+26:         mr_prioritised_male       KEGG     13             0
+27:                panel_female         GO     12             0
+28:                panel_female       KEGG     12             0
+29:                  panel_male         GO      3             0
+30:                  panel_male       KEGG      3             0
+                            set collection n_cpgs n_terms_FDR05
+                         <char>     <char>  <int>         <int>
+                                                                   top_term
+                                                                     <char>
+ 1:                                   regulation of ferrochelatase activity
+ 2:                                          Primary bile acid biosynthesis
+ 3:     positive regulation of type I interferon-mediated signaling pathway
+ 4:                                                       Viral myocarditis
+ 5:                                                     L-leucine transport
+ 6:                                             Polycomb repressive complex
+ 7:                                                     L-leucine transport
+ 8:                                                  Cholesterol metabolism
+ 9:                                 cellular response to lipopolysaccharide
+10:                                             Polycomb repressive complex
+11:                                                        defense response
+12:                                         Human cytomegalovirus infection
+13:                                                       peptide transport
+14:                                              Autoimmune thyroid disease
+15:                                                     DNA damage response
+16:                                      ATP-dependent chromatin remodeling
+17: negative regulation of nucleobase-containing compound metabolic process
+18:                                                              Cell cycle
+19:                                                     DNA damage response
+20:                                            Systemic lupus erythematosus
+21:                                       establishment of RNA localization
+22:                                                                Ribosome
+23:                                       protein localization to chromatin
+24:                                            Systemic lupus erythematosus
+25:                  cellular response to 2,3,7,8-tetrachlorodibenzodioxine
+26:                                                   Fatty acid elongation
+27:        endoplasmic reticulum stress-induced pre-emptive quality control
+28:                                                          Protein export
+29:                                          macromolecule depalmitoylation
+30:                                                   Fatty acid elongation
+                                                                   top_term
+                                                                     <char>
+[13:17:20]  DONE 
+##### END 11_FUNCTIONAL_ENRICHMENT/SCRIPT/01_gometh_enrichment.R 13:17:21
+##### ALL DONE 13:17:21

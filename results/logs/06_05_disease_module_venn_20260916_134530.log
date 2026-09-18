@@ -1,0 +1,25 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘ggVennDiagram’ was built under R version 4.4.3 
+3: package ‘ggplot2’ was built under R version 4.4.3 
+disease modules: turquoise
+disease-module CpGs: 6842
+  turquoise   n=6842  cor(ME,RA)=+0.269  ->  consistent overlap: HYPER DMR CpGs
+
+===== CANDIDATE VENN (disease modules n sex DMR CpGs) =====
+Coordinate system already present.
+ℹ Adding new coordinate system, which will replace the existing one.
+  wrote fig_venn_male_disease_candidates.png
+Coordinate system already present.
+ℹ Adding new coordinate system, which will replace the existing one.
+  wrote fig_venn_female_disease_candidates.png
+
+===== Female : 17873 hyper-in-RA / 7412 hypo-in-RA DMR CpGs =====
+Coordinate system already present.
+ℹ Adding new coordinate system, which will replace the existing one.
+  wrote fig_diseasemod_venn_turquoise_female_hyper.png
+Error in rgb(255 - (255 - r) * (1 - f), maxColorValue = 255) : 
+  argument "green" is missing, with no default
+Calls: save_venn ... pal_gradient_n -> colour_ramp -> venn_hi -> lighten -> rgb
+Execution halted

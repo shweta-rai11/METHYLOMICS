@@ -1,0 +1,720 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning message:
+[11:18:23]  1956 candidate CpGs: 1490 female, 557 male, 91 shared 
+[11:18:24]  184 candidates in the extended MHC (chr6:25-34 Mb): female 153, male 42 
+[11:18:30]  236557 cis rows (p<5e-08, +/-1000 kb verified, rsid, F>=10) across 504 CpGs 
+[11:18:31]  648 instruments across 504 CpGs (median 1 per CpG; 485 CpGs from GoDMC clumped flag, 19 from single lead SNP) 
+[11:18:31]  reading outcome associations for 639 instrument SNPs from GCST90132223_buildGRCh37.tsv.gz 
+No phenotype name specified, defaulting to 'outcome'.
+Warning messages:
+1: In FUN(X[[i]], ...) :
+  Duplicated SNPs present in exposure data for phenotype 'outcome. Just keeping the first instance:
+rs6867628
+2: In format_data(as.data.frame(outcome_dat), type = "outcome", snps = snps,  :
+  The following columns are not present but are helpful for harmonisation
+eaf
+3: In format_data(as.data.frame(outcome_dat), type = "outcome", snps = snps,  :
+  pval column is not numeric. Coercing...
+[11:20:02]  627/639 instrument SNPs found in the RA GWAS 
+Harmonising cg05482973 (C852f4) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg08470875 (iifViy) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg18924965 (3Yqnof) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs10145502
+Harmonising cg26665480 (6QHHXU) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg25147866 (0RPJqm) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs10218681
+Harmonising cg16125762 (qV4VlV) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs10218681
+Harmonising cg20517616 (m7ILXK) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg01763702 (OToSpW) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg27028030 (3bJQrw) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg02824295 (iTMrfQ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg27369934 (ADauz4) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg03609493 (qv8AMk) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg02828858 (5cX2ra) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg06257227 (ZpcnBm) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg10811681 (gjPjPS) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg19365884 (2pGufz) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg08313638 (zEFtK6) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg13108328 (m5GziU) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg05338745 (DlPwva) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg26138937 (P83p0E) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs10793007
+Harmonising cg17723355 (QtS29N) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs2251710
+Harmonising cg21756465 (tuD9Zz) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg04897621 (6Luu4h) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11985680 (pdiHPm) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg27312944 (ZAJOgk) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg00322319 (OePCgb) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg02324737 (Q72X6G) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs17499593
+Harmonising cg12357681 (ZC15Ja) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11789530 (ICH7Eu) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg21966289 (pHCCnp) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg23837188 (qPg2zW) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg26210447 (Ygn9Gz) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg02108068 (Ek21id) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg08294750 (nV0hNO) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs11085047
+Harmonising cg15216636 (4CMLqU) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg21540775 (vRKWsp) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg08854313 (Q9tQ8P) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg13582818 (dJBdsE) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg06248406 (q8EMRR) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs2661678
+Harmonising cg24826885 (HteHr1) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs111862476
+Harmonising cg06940851 (WdXuIi) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg05847772 (4K1WOK) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11275803 (VMLaFc) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg20909159 (dTl895) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg14073219 (AX58i6) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg14970029 (5Ppfv0) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg15225701 (yInTG9) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg12630974 (dxpEhJ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg24135438 (BOWBbP) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg13550731 (S2LciP) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg09536031 (3md1ro) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg10541313 (2cDasg) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg04387418 (FiiaQ6) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11295144 (wNfnpo) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg14330853 (ZyWkuI) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg07771287 (aZbtAM) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs113567975
+Harmonising cg17510056 (gl7bnw) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg06460869 (LGT5AU) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg18712677 (bLgSLF) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg08883134 (tlLqsA) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg14048834 (g9812F) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg04602387 (nB9dwo) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg20212699 (Wco4YH) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs114668148
+Harmonising cg24487908 (K7qW28) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg14022881 (UjHZiw) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg04478727 (UJ2LIT) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg15043711 (rGCRAR) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg19160520 (BVYngz) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg06316553 (iEfHIJ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg12242373 (XPK7qx) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs4917416
+Harmonising cg13232357 (CjhBqL) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs116222163
+Harmonising cg22208361 (I4F96e) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs338785
+Harmonising cg16468079 (Ja0uuR) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs2351488
+Harmonising cg01733217 (HrmMXr) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg00443673 (5Ht5eJ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg07844021 (iM9Pnk) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs189972
+Harmonising cg27094117 (uO20Vj) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg18472945 (tqwRYS) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg04422896 (0pqLIy) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg07080220 (eeEKCa) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs117020305
+Harmonising cg02090547 (kpJF2O) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg01812337 (WqzQQH) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg14311471 (I61tSz) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg10570941 (JrvRrb) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg24109415 (1rA5RX) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg05301102 (C7Hc14) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg26513180 (nJsb0A) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs3826070
+Harmonising cg22389964 (anBBw0) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg27208307 (XeNNTE) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg25061131 (GYas5W) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs11823913
+Harmonising cg23113963 (AJVTiB) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg26721264 (kRkPq8) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg18091469 (3R2D2W) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg17666096 (zkiA1j) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg12283822 (28h2Mw) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg09735598 (e2v5a1) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg25975626 (L8QQ2n) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg22518046 (aE5Tiz) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg22940848 (c3G0PW) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg12878710 (VgYt7C) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg10118513 (Ps35xF) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg12033781 (dkEYgY) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs12128435
+Harmonising cg03438692 (eSNAF0) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg05080281 (gttTQp) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs12196452
+Harmonising cg24215070 (LDlv1z) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg02095937 (9tzPW4) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg10287303 (hyTkQ5) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs12260812
+Harmonising cg16056465 (4yumij) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg06251929 (7rTSv7) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg09191810 (N0Ij17) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg02053964 (Im2WwC) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg02310882 (FF5eF4) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs12444827
+Harmonising cg21665078 (g0azNn) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg09543727 (zD3YcA) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs12501602
+Harmonising cg06802812 (MvdmxB) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg09523472 (RghWIR) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg22148115 (IaMauQ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg23026048 (6Hzzp4) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg14284289 (mO9Kj7) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg04375931 (zfZwiY) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs12602492, rs2641431
+Harmonising cg15561583 (LXzSZ3) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs12623618
+Harmonising cg15160843 (ymkumC) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs164841
+Harmonising cg13445218 (LlmzIU) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs12656
+Harmonising cg10763059 (H26VOb) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11731114 (SEraWm) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg07648498 (qiZlTs) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs12709092
+Harmonising cg26165853 (4ij3AD) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg20489345 (lDhDus) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg10490147 (t5oFps) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg19407459 (VPvNkR) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs34520993
+Harmonising cg20691120 (wLHzdL) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11933757 (HJqIQ1) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs12947945
+Harmonising cg23090583 (ghfYzQ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs12951967
+Harmonising cg07480327 (aQhJWl) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs12978031
+Harmonising cg03859395 (2lxJpG) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg24321030 (WVIkNS) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg14054013 (fgp20c) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg08875078 (ZPym4r) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg07890032 (XVJjSn) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11956825 (6XU1Nj) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg12929486 (qm7d5c) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg24786579 (kWGCyX) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg09574807 (lLBg7H) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs141013800
+Harmonising cg17555712 (Cjw1Hj) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg08206898 (holxko) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg04467278 (5y0RD5) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg01003015 (TZ5SeU) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs142252263
+Harmonising cg07804481 (xKYpSt) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs142487893
+Harmonising cg17081644 (plfliO) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg25623977 (vle1NI) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg09274402 (xcjV69) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg19813935 (y1StaB) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg09391128 (aGcLsL) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg17545218 (PgZfO2) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11710334 (8R7hU1) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg07541023 (3H8ciL) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg05022225 (tuRpfm) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs76623909
+Harmonising cg18672670 (8oS7wY) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg09818520 (44bwVT) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg13671249 (EXK3jC) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg24763953 (YvX6jh) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg00569673 (EqwIMC) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg05598546 (DpdrqJ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg05083358 (uTzpNp) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs1548594
+Harmonising cg03904607 (9uAv7T) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg26453169 (nlkNdO) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg02973270 (JGmtsy) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg06071395 (wom8FE) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg12089985 (mCnDea) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg14648265 (krPj6T) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg00563238 (0CKQYx) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11433553 (KXgDng) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg25036284 (wsCHp7) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg01770109 (pDZtXf) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11341527 (q5GI5g) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs17131722
+Harmonising cg11784071 (FMJQvy) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs7902804
+Harmonising cg22501294 (ZFK6xF) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg08222662 (I7C827) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs1814170
+Harmonising cg12022184 (asBgFW) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg19853516 (XxVsa0) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs1839888
+Harmonising cg12193484 (4tvT6S) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg04590313 (s6yrFZ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg16434002 (XBYExZ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg21361702 (v6utl9) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg13361705 (syE9rj) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg18357526 (UR93js) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs72830750
+Harmonising cg05804587 (Q7i2mG) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11661250 (FnfHZa) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg13665940 (e92zfZ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg13852791 (xk9Fqw) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg06230948 (PeLEbE) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg04551440 (VQUZ0J) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg12024328 (yoHwD5) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg16483840 (uEtjIz) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg00499399 (lpjIeA) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg14624895 (A0sHXP) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg14690343 (JG4ywf) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg09007161 (WzTSd5) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg00347643 (ci87J1) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg19156220 (xoLPjT) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg16986851 (34nGeL) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg21026663 (CRRp0H) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg27631256 (NVOX9U) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs2900588, rs6478122
+Harmonising cg03841065 (bqCapD) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg23214565 (2No04R) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs60678552
+Harmonising cg25917893 (WPFg7q) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg04277193 (uNPun4) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg18803655 (3Fl0Z9) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg27085741 (Td8B0K) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg06317056 (o2uBAY) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs2287499
+Harmonising cg06876708 (SMFJcD) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg23610053 (QcVErQ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs232262
+Harmonising cg05718343 (6UrsfP) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg00676224 (vxVejD) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg15056119 (rP2usg) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg05732876 (JaMTaZ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg03117949 (qb9At0) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs2409315
+Harmonising cg26924012 (ZjAkUp) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg16659480 (di3skY) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs246142
+Harmonising cg13410446 (o3ywTn) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs2488274
+Harmonising cg21080034 (Kr6Acm) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs2523913
+Harmonising cg26112797 (Gyv44M) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg23257604 (RjVsQO) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg23856027 (FXni0r) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg14526732 (eLapQZ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs2596495
+Harmonising cg13063357 (eaxVUI) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs2607015
+Harmonising cg24877963 (bDtaFA) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg03778669 (9sWifS) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg18258770 (geft2e) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg26522946 (6Ajtng) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg19968421 (cOda9R) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg17225129 (RO0Vwg) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs9277730
+Harmonising cg09651496 (RNKNwB) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs28365946
+Harmonising cg24725522 (0f9d5H) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg13828873 (f3TKxx) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg25009451 (IDxrSk) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs7154937
+Harmonising cg05302386 (OFGfC4) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg07519721 (M1evCq) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs28819462
+Harmonising cg07776900 (jHlAr3) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg06935598 (5htbaA) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs2920907
+Harmonising cg22521096 (mLXRDc) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11657970 (HKuumm) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg26207201 (FyWYhD) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11058730 (s95ELz) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg12879386 (WsSe3m) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg06697294 (ZauvuM) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg18020334 (jYIocb) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg09531436 (9dgyon) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs3094722
+Harmonising cg20372689 (y6CPwf) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg10883503 (MS12wx) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg08502490 (Veuqay) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg27052777 (sheMtg) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg26246658 (rY8lID) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg03434432 (LhccEh) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs6937723
+Harmonising cg14771938 (WWEYKS) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs3134941
+Harmonising cg15844785 (MfCoiT) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg01013630 (fwkxBv) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg15649774 (6WWjaD) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg10186232 (F9jP5Q) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg12490816 (KvAtPQ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg09189258 (U431dV) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs34221494
+Harmonising cg02321381 (BKO4uU) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg06458732 (leBdrv) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg25598086 (YwnAbx) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs34616731
+Harmonising cg10734240 (1vJrBb) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg27137978 (PhhlgS) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs61648765
+Harmonising cg24702253 (7JThXK) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg21962423 (oQvsOW) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg10826200 (LwYcQf) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg07344955 (thr3FM) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs35915701
+Harmonising cg15035350 (Ikr8zL) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg04773990 (e8C1Ma) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg25262044 (9mt1g5) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg09796376 (idfffq) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg27665377 (3x3zYH) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg21284119 (TVBjvv) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg17577923 (lkQWnH) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg02357389 (3AOUgL) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg15571376 (HkTce4) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg06853609 (5dC7RR) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg15581365 (xwbq8x) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg22077389 (0ZAQia) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg22652561 (37hJhg) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg16280705 (1LREJc) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg08212230 (XWzBSz) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg03017653 (V6WFzD) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs3818847
+Harmonising cg02925840 (wdQoDk) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg25364880 (ZWWjzt) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg04109898 (3n9Del) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs3998799
+Harmonising cg01864468 (edRwKA) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs9368571
+Harmonising cg14361162 (v7qivg) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg18020381 (qMBf44) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg19681188 (qP3rJH) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs4245700
+Harmonising cg01434608 (3dfcFt) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg26210602 (E3SOQm) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg09224134 (K9mhIo) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg26632494 (8fajZJ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs444045
+Harmonising cg20223162 (UHu9rO) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg00462311 (FIPvDN) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs45565135
+Harmonising cg12045294 (Vqwce0) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg14380111 (jkKDMl) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg20694715 (U6Ytl0) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11245233 (Z9cPLL) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg05166316 (vmlePv) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs467436
+Harmonising cg16435820 (qwgFDO) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11379888 (bCqdJE) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg13332474 (5wGczo) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg20041683 (c56oFo) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg04017458 (ur7Zz8) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg25350122 (3VaM4B) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg23699239 (9I5P9m) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg26230819 (xKxD9x) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg08611677 (yuZ6Eq) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg26437123 (28JQSY) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs4887149
+Harmonising cg20569141 (6Nm43V) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg03039025 (U03RAy) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg03559815 (n0bzy6) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg00590081 (2Oa13T) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg24826892 (iBDMk5) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg23305502 (7dLH0k) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg22603934 (WTxCB9) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg05377417 (LC8nVJ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11504511 (iW9iTH) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg16774604 (W0sIt0) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg05857979 (thNM2e) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg19538502 (Jfpe0f) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg25910506 (B0DJsP) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg00402812 (WlA9Zb) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs521734
+Harmonising cg06937548 (BvWhlV) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs546521
+Harmonising cg15692032 (dxmP3V) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg27134147 (7IdxIZ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg00580805 (akJ9Po) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg08180285 (M3WWCL) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg08629417 (imePsy) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg02397686 (6hs1tp) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg04672538 (Irq6O4) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg02842197 (08NFa0) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg21654974 (Gl9YH5) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg02538825 (M3wi4f) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg23806715 (JeRqYN) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg05318486 (Oo9y8y) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg18924222 (ZDrS84) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg15893373 (MPJFab) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg00370820 (at4eKi) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11696475 (Co0uTH) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg12652739 (nO23GK) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg07078960 (lwnOTQ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs75266011
+Harmonising cg04589027 (63CNbF) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11119131 (br4Jz2) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg09808176 (OJQJI9) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs59021565
+Harmonising cg05200628 (4WbtEn) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg22877623 (8jVxyc) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg01051546 (R58dOo) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg00829406 (vsOnJn) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg05221369 (LF6kNX) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg20988549 (ZnU9qn) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11080530 (nLjZ5q) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg13091707 (iF8ILa) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg16705073 (N3SMHn) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs62049032
+Harmonising cg01990225 (61VslY) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg01675229 (NyTBWn) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg13374688 (eml9Qp) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs62196483
+Harmonising cg24676817 (jcDAsX) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs6451658
+Harmonising cg17842157 (hmYYdY) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg08593051 (bYFTL8) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11854791 (1DxqqK) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs6510768
+Harmonising cg23181861 (qnvlAK) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg21973275 (n4y2f2) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg06811478 (GQGPvQ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg16801535 (0ZDEsj) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg02288777 (aEBdWo) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg21346818 (x2b4h5) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs66985080
+Harmonising cg18754555 (QD3Li0) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg18823846 (wAr3D6) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg26450944 (cyz8rK) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg13526981 (ltoCdC) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg20089095 (ZArZ8T) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg20625393 (tdwkYi) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg00507259 (ReOOjS) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg04360458 (DhQoqL) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg17879320 (0W4lPG) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs6854452
+Harmonising cg11190156 (Ixsvz3) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg09283635 (sX5AdJ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs6956825
+Harmonising cg10348543 (MmFhn4) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg06685968 (FQt632) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg25284208 (Xmjg0A) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs6982634
+Harmonising cg11460820 (ksbOH3) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg09667551 (aJVVne) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg20198108 (e3TsZy) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg17006042 (UJwq4a) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg08885659 (xSpcYs) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg07510080 (B9EubU) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg07491444 (5is8yP) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg01526870 (HZ3krl) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg14768367 (MEUTQD) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg07696178 (VjcAvj) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg10272779 (gXdBAh) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg08632659 (Yep2CR) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg16744862 (b68dBn) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg02126435 (7ZL5Vs) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg10360323 (Pc3sRK) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs9915489
+Harmonising cg17934743 (m80wtI) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg19877371 (XQ3TPl) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11662224 (VAZDvn) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg02779667 (mI68z4) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11395893 (xPHsfr) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg20699200 (6B9hfP) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg26082690 (WzPSeC) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg18947032 (qPnzZG) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg09164559 (kFIsfJ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg13756768 (hRirBF) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs79672037
+Harmonising cg08401990 (ZDPSjT) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg00515161 (gsN1N4) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg05074892 (TKf8YL) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs72868703
+Harmonising cg22763753 (ztNywk) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs7296714
+Harmonising cg19792908 (dRZlNk) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs73038529
+Harmonising cg15692666 (4xeC6U) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg21081097 (B2TsqK) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg26694713 (4CvvBF) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg16732115 (J7PhyI) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg16830966 (7JBmdR) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg07451084 (htX0tV) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg14696535 (beAwJ4) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg07031797 (XVEeNY) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg25114075 (7m6SUp) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg19477551 (SngEAB) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs74531161
+Harmonising cg12520919 (TmBeQp) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg05216888 (B340W8) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg02811312 (i0Ykyv) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11615303 (kJkK8U) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg01554235 (pWCXe3) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg21815047 (dWIKA3) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg07162124 (c9MCXR) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg05898602 (G7IAkv) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs75353838
+Harmonising cg19216490 (pMxUnM) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg22726760 (C8Fpou) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg06366585 (Yp1eXm) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg03243497 (p7xMVA) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg17159093 (XHLJlF) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg23881902 (h3LPCs) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg25435332 (p0NGMR) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg12262681 (0U4QdM) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs7624719
+Harmonising cg05972047 (8z0HQ3) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg22748740 (oAmEEp) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg17925022 (7PySD4) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg20521702 (ALMkP3) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs7649812
+Harmonising cg21986225 (AnvaR5) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg00188503 (ouUMBY) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg08447658 (i3uShV) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg12503243 (qPDWZO) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg27554514 (IWB09x) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg05130022 (Ot0n2k) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg10944144 (VzxBbt) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg08390760 (wL9ih9) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg17190403 (uj7Mld) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg16070018 (3ZVwJe) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs77727979
+Harmonising cg10443987 (C8YPSt) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg01292486 (9SeD8a) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg21515788 (yihoeT) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg23157971 (c1jsCl) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg10651319 (a5muHS) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg02288001 (nAKwpH) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg25379161 (GvdPUU) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs79063721
+Harmonising cg08682341 (2jEsvf) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg07212292 (0WauoQ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg15478005 (6OnJnd) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg06785302 (SwoWvE) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs79832655
+Harmonising cg14101193 (wGtpUO) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg27449651 (U2JOQa) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg07368146 (ZAZ5F5) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg22619763 (KcNEdL) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg02604407 (lt4JRB) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs80023929
+Harmonising cg14633504 (Qiz7MK) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg05871781 (kNCa7Q) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg10341935 (gg9ZC5) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg01493303 (cPiBHb) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg21395723 (Go42dh) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg01394138 (KxvE5o) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs820168
+Harmonising cg08969912 (0QUHVR) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg22832135 (KSKgpN) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg14148609 (iXAL6U) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg14193550 (BOS6kz) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg12103149 (l5uayS) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg03500965 (8HHnOO) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg06244522 (xdxyih) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs937232
+Harmonising cg07549162 (RCjiRN) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11844660 (5FYbXO) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg00733288 (reQtoV) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg11302887 (YvvIIu) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg16878088 (9Hqf9u) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg06657243 (LFYfBb) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg02637781 (HUJjPL) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg12270520 (wBVYwI) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg08526162 (k6kSSY) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg04320255 (Rps91k) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg19354091 (ihkQIS) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Harmonising cg19830147 (5VVwfQ) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+Removing the following SNPs for being palindromic with intermediate allele frequencies:
+rs9984242
+Harmonising cg23232844 (tEzLkg) and Rheumatoid arthritis || Ishigaki et al. 2022 (European) || GCST90132223 (GCST90132223)
+[11:20:06]  harmonised: 533 SNP-CpG pairs, 435 CpGs with >=1 instrument (female 331/1490, male 120/557); tiers: 1 SNP=350, 2=73, >=3=12 
+[11:20:06]  saved /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY/data/processed/mr_screen_harmonised.rds 

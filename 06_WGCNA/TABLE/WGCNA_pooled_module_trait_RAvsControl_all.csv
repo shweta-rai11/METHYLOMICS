@@ -1,0 +1,4 @@
+module,size,n_samples,cor_Control,p_Control,cor_RA,p_RA,is_disease_module
+turquoise,6842,684,-0.269,8.83e-13,0.269,8.83e-13,TRUE
+blue,149,684,0.134,0.00044,-0.134,0.00044,FALSE
+grey,5009,684,0.237,3.21e-10,-0.237,3.21e-10,FALSE

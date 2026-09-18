@@ -1,0 +1,5 @@
+[11:09:23] 1956 candidate CpGs (union of both sexes' module x DMR convergence sets)
+[11:09:23] pass 1/2: single scan of assoc_meta_all.csv.gz (expect a few minutes)
+[11:17:11] 327133 association rows for 864/1956 candidate CpGs with any GoDMC row
+[11:17:11] pass 2/2: rsid lookup for the matched SNPs
+[11:17:45] DONE: 175815 rsid rows -> /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY/data/processed/godmc_snp_rsid_lookup.csv ; 327133 rows -> /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY/data/processed/godmc_candidate_rows.csv

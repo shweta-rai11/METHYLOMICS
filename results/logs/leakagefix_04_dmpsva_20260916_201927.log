@@ -1,0 +1,42 @@
+config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
+Warning messages:
+1: package ‘data.table’ was built under R version 4.4.3 
+2: package ‘ggplot2’ was built under R version 4.4.3 
+3: package ‘BiocParallel’ was built under R version 4.4.3 
+[20:19:31]  loading beta_raw.rds, pheno_celltype.rds, anno450k.rds, gene annotation 
+[20:19:46]  dropped 2 sample(s) with unresolved smoking status (689 -> 687) 
+[20:19:48]  restricted to training fold: 687 -> 483 samples 
+[20:19:48]  cell-type covariates: Neutro used as implicit reference (mean fraction=0.698); adjusting for: B, NK, CD4T, CD8T, Mono, Eosino 
+            used   (Mb) gc trigger   (Mb) limit (Mb)   max used   (Mb)
+Ncells   6370015  340.2   12459590  665.5         NA    6505315  347.5
+Vcells 416296600 3176.1 1015152594 7745.0      16384 1013998577 7736.2
+[20:19:59]  fitting female-stratum model 
+[20:20:01]  F: estimating surrogate variables (sva, top 20000 variable probes) 
+Number of significant surrogate variables is:  61 
+Iteration (out of 5 ):1  2  3  4  5  [20:24:04]  F: sva estimated 61 surrogate variables 
+[20:25:14]  F stratum: n=345 | 61 SVs | bacon inflation lambda=1.237 | FDR<0.05: 7 CpGs 
+[20:25:22]  F: computed null-model residuals for 20000 top-variable probes (WGCNA input) 
+[20:25:22]  fitting male-stratum model 
+[20:25:30]  M: estimating surrogate variables (sva, top 20000 variable probes) 
+Number of significant surrogate variables is:  31 
+Iteration (out of 5 ):1  2  3  4  5  [20:26:24]  M: sva estimated 31 surrogate variables 
+[20:26:46]  M stratum: n=138 | 31 SVs | bacon inflation lambda=1.157 | FDR<0.05: 0 CpGs 
+[20:26:47]  M: computed null-model residuals for 20000 top-variable probes (WGCNA input) 
+[20:26:47]  female panel: 7 significant CpGs (5 annotated genes) 
+[20:26:48]  male panel: 0 significant CpGs (0 annotated genes) 
+[20:26:48]  male SUGGESTIVE panel (nominal p_bacon<1e-04, not genome-wide significant): 103 CpGs (80 annotated genes) 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+null device 
+          1 
+[20:27:17]  saving 
+[20:27:25]  saved null-model residuals for WGCNA: female 20000 x 345, male 20000 x 138 
+[20:27:25]  DONE. female panel: 7 CpGs | male panel: 0 CpGs 
