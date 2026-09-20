@@ -1,8 +1,12 @@
 # Raw and processed data (~25 GB). Regenerable from the scripts plus the GEO,
 # GoDMC and GWAS Catalog downloads named in UTILITIES/SCRIPT/config.R and the
-# Makefile header. Everything else -- every SCRIPT/, FIGURE/, TABLE/,
-# METHODS note, run log and the chapter draft -- is tracked.
+# Makefile header. Everything else -- every SCRIPT/, FIGURE/, TABLE/ and
+# run log -- is tracked. Markdown notes and drafts stay local (README.md excepted).
 data/
+
+# Markdown notes, METHODS/RESULTS drafts and the chapter draft: local only
+*.md
+!README.md
 
 # R session / editor / OS artefacts
 .Rhistory
