@@ -1,0 +1,11 @@
+what,level,N
+gene region,Gene body,7
+gene region,Intergenic,5
+gene region,"Promoter (TSS1500, TSS200, 5'UTR, 1st exon)",3
+gene region,3'UTR,1
+"direction, females",Hypermethylated in RA,13
+"direction, females",Hypomethylated in RA,3
+"direction, males",Hypomethylated in RA,11
+"direction, males",Hypermethylated in RA,5
+"direction, females vs males",opposite directions,10
+"direction, females vs males",same direction in both sexes,6

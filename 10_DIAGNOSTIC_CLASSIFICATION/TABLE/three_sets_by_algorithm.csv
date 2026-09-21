@@ -1,0 +1,253 @@
+set,stratum,algorithm,evaluation,n,n_RA,auc,ci_lo,ci_hi
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,ann,Training (apparent),345,178,0.7624974769562,0.710301586240047,0.814693367672353
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,ann,Nested CV,491,253,0.77940346098914,0.737681115183371,0.821125806794907
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,ann,Internal test,146,75,0.647699530516432,0.556475430098042,0.738923630934822
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,ann,GSE111942,43,25,0.671111111111111,0.5018934105264,0.840328811695822
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,ann,E-MTAB-6988,130,65,0.502958579881657,0.423668639053255,0.580372781065089
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,knn,Training (apparent),345,178,0.800561797752809,0.753848497704646,0.847275097800973
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,knn,Nested CV,491,253,0.733782841199722,0.688416538628064,0.779149143771378
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,knn,Internal test,146,75,0.677276995305164,0.589781298793199,0.76477269181713
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,knn,GSE111942,43,25,0.51,0.332956207110421,0.687043792889579
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,knn,E-MTAB-6988,130,65,0.45585798816568,0.377156804733728,0.536461538461539
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,logreg,Training (apparent),345,178,0.76000807374016,0.70809804514214,0.811918102338181
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,logreg,Nested CV,491,253,0.72077922077922,0.674598066286279,0.766960375272162
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,logreg,Internal test,146,75,0.648826291079812,0.557726829731159,0.739925752428466
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,logreg,GSE111942,43,25,0.302222222222222,0.144977976271011,0.459466468173434
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,logreg,E-MTAB-6988,130,65,0.555029585798817,0.487094674556213,0.621313609467456
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,rf,Training (apparent),345,178,1,1,1
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,rf,Nested CV,491,253,0.819925598697978,0.782324027338649,0.857527170057305
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,rf,Internal test,146,75,0.730234741784038,0.648482238954293,0.811987244613782
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,rf,GSE111942,43,25,0.494444444444445,0.304006435496726,0.684882453392163
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,rf,E-MTAB-6988,130,65,0.521065088757397,0.433366863905325,0.609724852071006
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,svm,Training (apparent),345,178,0.948563547063176,0.923141645023606,0.973985449102748
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,svm,Nested CV,491,253,0.748214700900123,0.703939027014905,0.79249037478534
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,svm,Internal test,146,75,0.670422535211268,0.581524315126207,0.759320755296328
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,svm,GSE111942,43,25,0.637777777777778,0.469189641361339,0.806365914194217
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,svm,E-MTAB-6988,130,65,0.534911242603551,0.448751479289941,0.615390532544379
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,xgboost,Training (apparent),345,178,0.941263540335061,0.918719777508645,0.963807303161476
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,xgboost,Nested CV,491,253,0.846945892981699,0.812867690120279,0.881024095843118
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,xgboost,Internal test,146,75,0.831549295774648,0.765952248295139,0.897146343254157
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,xgboost,GSE111942,43,25,0.513333333333333,0.313531522347084,0.713135144319582
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Female,xgboost,E-MTAB-6988,130,65,0.575857988165681,0.479278106508876,0.663674556213018
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,ann,Training (apparent),138,71,1,1,1
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,ann,Nested CV,196,101,0.781344450234497,0.715904362174384,0.84678453829461
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,ann,Internal test,58,30,0.551190476190476,0.396189135560371,0.706191816820581
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,ann,E-MTAB-6988,24,12,0.652777777777778,0.49296875,0.833333333333333
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,knn,Training (apparent),138,71,0.931889846541938,0.894601607484596,0.969178085599281
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,knn,Nested CV,196,101,0.779989577905159,0.715238270039155,0.844740885771163
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,knn,Internal test,58,30,0.602976190476191,0.459221747337458,0.746730633614923
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,knn,E-MTAB-6988,24,12,0.600694444444445,0.375,0.823003472222222
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,logreg,Training (apparent),138,71,0.982131595543409,0.965989380525133,0.998273810561686
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,logreg,Nested CV,196,101,0.751849921834289,0.681640870257568,0.822058973411009
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,logreg,Internal test,58,30,0.473809523809524,0.321759546023663,0.625859501595385
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,logreg,E-MTAB-6988,24,12,0.444444444444444,0.305555555555556,0.555555555555556
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,rf,Training (apparent),138,71,1,1,1
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,rf,Nested CV,196,101,0.836060448150078,0.780048592571276,0.892072303728881
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,rf,Internal test,58,30,0.715476190476191,0.579479706300541,0.85147267465184
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,rf,E-MTAB-6988,24,12,0.572916666666667,0.430555555555556,0.743229166666666
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,svm,Training (apparent),138,71,1,1,1
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,svm,Nested CV,196,101,0.827826993225638,0.770546970922775,0.885107015528502
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,svm,Internal test,58,30,0.660714285714286,0.51654285355812,0.804885717870452
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,svm,E-MTAB-6988,24,12,0.618055555555556,0.402604166666667,0.819444444444445
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,xgboost,Training (apparent),138,71,1,1,1
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,xgboost,Nested CV,196,101,0.813757165190204,0.75240025869164,0.875114071688766
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,xgboost,Internal test,58,30,0.723809523809524,0.590368409258637,0.857250638360411
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Male,xgboost,E-MTAB-6988,24,12,0.520833333333333,0.333333333333333,0.729166666666667
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,ann,Training (apparent),483,249,0.767737617135208,0.724928574876315,0.8105466593941
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,ann,Nested CV,687,354,0.691292987903157,0.651133012982508,0.731452962823807
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,ann,Internal test,204,105,0.597113997113997,0.517737753655915,0.676490240572079
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,ann,GSE111942,43,25,0.315555555555556,0.156070862501408,0.475040248609703
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,ann,E-MTAB-6988,154,77,0.560465508517456,0.492996289424861,0.635528756957328
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,knn,Training (apparent),483,249,0.775872721655854,0.734387685313075,0.817357757998633
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,knn,Nested CV,687,354,0.700229890907857,0.66019681578015,0.740262966035564
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,knn,Internal test,204,105,0.60966810966811,0.530812768277437,0.688523451058783
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,knn,GSE111942,43,25,0.653333333333333,0.494789211803168,0.811877454863499
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,knn,E-MTAB-6988,154,77,0.611654579187047,0.543597149603643,0.678957244054647
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,logreg,Training (apparent),483,249,0.756787835101088,0.713014934310531,0.800560735891646
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,logreg,Nested CV,687,354,0.704950713425289,0.665258974803201,0.744642452047378
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,logreg,Internal test,204,105,0.602886002886003,0.523496324583746,0.68227568118826
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,logreg,GSE111942,43,25,0.306666666666667,0.147183722837281,0.466149610496052
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,logreg,E-MTAB-6988,154,77,0.557260920897284,0.491305447798954,0.623207960870298
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,rf,Training (apparent),483,249,1,1,1
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,rf,Nested CV,687,354,0.700955192480616,0.661324984789176,0.740585400172057
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,rf,Internal test,204,105,0.612457912457913,0.533808625092998,0.691107199822827
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,rf,GSE111942,43,25,0.518888888888889,0.33430966456995,0.703468113207828
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,rf,E-MTAB-6988,154,77,0.615365154326193,0.542671614100186,0.690008854781582
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,svm,Training (apparent),483,249,0.798458792434697,0.758564972168513,0.838352612700879
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,svm,Nested CV,687,354,0.709022581903939,0.669826331342629,0.748218832465247
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,svm,Internal test,204,105,0.613371813371813,0.534516224049703,0.692227402693923
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,svm,GSE111942,43,25,0.726666666666667,0.57606648235533,0.877266850978003
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,svm,E-MTAB-6988,154,77,0.557935570922584,0.491309664361612,0.626412548490471
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,xgboost,Training (apparent),483,249,0.824443071431024,0.787868672518867,0.861017470343179
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,xgboost,Nested CV,687,354,0.688510544442748,0.648253301858414,0.728767787027081
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,xgboost,Internal test,204,105,0.594179894179894,0.514650987226775,0.673708801133013
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,xgboost,GSE111942,43,25,0.372222222222222,0.201130475436137,0.543313969008307
+"1 module x DMR pool, CpGs selected by all three selectors (male: majority vote, none is selected by all three)",Combined,xgboost,E-MTAB-6988,154,77,0.550430089391128,0.490637122617642,0.608958087367178
+"2 Mendelian-randomisation CpGs, no selection",Female,ann,Training (apparent),345,178,0.736829711363789,0.683499213912912,0.790160208814666
+"2 Mendelian-randomisation CpGs, no selection",Female,ann,Nested CV,491,253,0.671189424386355,0.622208635055648,0.720170213717063
+"2 Mendelian-randomisation CpGs, no selection",Female,ann,Internal test,146,75,0.632863849765258,0.540487255115274,0.725240444415242
+"2 Mendelian-randomisation CpGs, no selection",Female,ann,GSE111942,43,25,0.468888888888889,0.383509254972926,0.554268522804851
+"2 Mendelian-randomisation CpGs, no selection",Female,ann,E-MTAB-6988,130,65,0.515384615384615,0.5,0.538461538461538
+"2 Mendelian-randomisation CpGs, no selection",Female,knn,Training (apparent),345,178,0.745727645831932,0.694148379345549,0.797306912318315
+"2 Mendelian-randomisation CpGs, no selection",Female,knn,Nested CV,491,253,0.684242867107318,0.636742647282726,0.731743086931908
+"2 Mendelian-randomisation CpGs, no selection",Female,knn,Internal test,146,75,0.700093896713615,0.614679771072577,0.785508022354653
+"2 Mendelian-randomisation CpGs, no selection",Female,knn,GSE111942,43,25,0.671111111111111,0.509438292068168,0.832783930154055
+"2 Mendelian-randomisation CpGs, no selection",Female,knn,E-MTAB-6988,130,65,0.529704142011835,0.435360946745562,0.624736686390533
+"2 Mendelian-randomisation CpGs, no selection",Female,logreg,Training (apparent),345,178,0.716948126219472,0.66228295695743,0.771613295481513
+"2 Mendelian-randomisation CpGs, no selection",Female,logreg,Nested CV,491,253,0.681735144650746,0.634026417946835,0.729443871354656
+"2 Mendelian-randomisation CpGs, no selection",Female,logreg,Internal test,146,75,0.645821596244131,0.555828093096581,0.735815099391681
+"2 Mendelian-randomisation CpGs, no selection",Female,logreg,GSE111942,43,25,0.446666666666667,0.265640943128145,0.627692390205188
+"2 Mendelian-randomisation CpGs, no selection",Female,logreg,E-MTAB-6988,130,65,0.583195266272189,0.506970414201183,0.662041420118343
+"2 Mendelian-randomisation CpGs, no selection",Female,rf,Training (apparent),345,178,1,1,1
+"2 Mendelian-randomisation CpGs, no selection",Female,rf,Nested CV,491,253,0.708630883183313,0.662526882037845,0.754734884328781
+"2 Mendelian-randomisation CpGs, no selection",Female,rf,Internal test,146,75,0.690234741784037,0.603211673019779,0.777257810548296
+"2 Mendelian-randomisation CpGs, no selection",Female,rf,GSE111942,43,25,0.57,0.383876226730825,0.756123773269175
+"2 Mendelian-randomisation CpGs, no selection",Female,rf,E-MTAB-6988,130,65,0.520236686390533,0.439050295857988,0.597399408284024
+"2 Mendelian-randomisation CpGs, no selection",Female,svm,Training (apparent),345,178,0.950682903855212,0.93045570511824,0.970910102592182
+"2 Mendelian-randomisation CpGs, no selection",Female,svm,Nested CV,491,253,0.696798086823662,0.649408800845994,0.744187372801331
+"2 Mendelian-randomisation CpGs, no selection",Female,svm,Internal test,146,75,0.668732394366197,0.577359727729113,0.760105061003281
+"2 Mendelian-randomisation CpGs, no selection",Female,svm,GSE111942,43,25,0.433333333333333,0.258606646452366,0.608060020214301
+"2 Mendelian-randomisation CpGs, no selection",Female,svm,E-MTAB-6988,130,65,0.487573964497041,0.400692307692308,0.574674556213018
+"2 Mendelian-randomisation CpGs, no selection",Female,xgboost,Training (apparent),345,178,0.806684384040907,0.761303615910631,0.852065152171183
+"2 Mendelian-randomisation CpGs, no selection",Female,xgboost,Nested CV,491,253,0.685803965855117,0.638470623501099,0.733137308209135
+"2 Mendelian-randomisation CpGs, no selection",Female,xgboost,Internal test,146,75,0.676713615023474,0.58943519039383,0.763992039653119
+"2 Mendelian-randomisation CpGs, no selection",Female,xgboost,GSE111942,43,25,0.558888888888889,0.405206954662116,0.712570823115662
+"2 Mendelian-randomisation CpGs, no selection",Female,xgboost,E-MTAB-6988,130,65,0.492544378698225,0.414674556213018,0.568523668639053
+"2 Mendelian-randomisation CpGs, no selection",Male,ann,Training (apparent),138,71,0.959217994534371,0.921159276389734,0.997276712679007
+"2 Mendelian-randomisation CpGs, no selection",Male,ann,Nested CV,196,101,0.760917144346014,0.693543656631078,0.82829063206095
+"2 Mendelian-randomisation CpGs, no selection",Male,ann,Internal test,58,30,0.626190476190476,0.478808629945466,0.773572322435487
+"2 Mendelian-randomisation CpGs, no selection",Male,ann,E-MTAB-6988,24,12,0.298611111111111,0.0972222222222222,0.513888888888889
+"2 Mendelian-randomisation CpGs, no selection",Male,knn,Training (apparent),138,71,0.831931889846542,0.765231348041153,0.898632431651931
+"2 Mendelian-randomisation CpGs, no selection",Male,knn,Nested CV,196,101,0.767274622199062,0.700579198565532,0.833970045832592
+"2 Mendelian-randomisation CpGs, no selection",Male,knn,Internal test,58,30,0.719047619047619,0.586830823939503,0.851264414155735
+"2 Mendelian-randomisation CpGs, no selection",Male,knn,E-MTAB-6988,24,12,0.628472222222222,0.413194444444444,0.822916666666667
+"2 Mendelian-randomisation CpGs, no selection",Male,logreg,Training (apparent),138,71,0.715577044355686,0.627280348754102,0.803873739957271
+"2 Mendelian-randomisation CpGs, no selection",Male,logreg,Nested CV,196,101,0.636164669098489,0.554595555106229,0.717733783090749
+"2 Mendelian-randomisation CpGs, no selection",Male,logreg,Internal test,58,30,0.527380952380952,0.36910546248062,0.685656442281285
+"2 Mendelian-randomisation CpGs, no selection",Male,logreg,E-MTAB-6988,24,12,0.597222222222222,0.402604166666667,0.777777777777778
+"2 Mendelian-randomisation CpGs, no selection",Male,rf,Training (apparent),138,71,1,1,1
+"2 Mendelian-randomisation CpGs, no selection",Male,rf,Nested CV,196,101,0.748097967691506,0.679790208667596,0.816405726715416
+"2 Mendelian-randomisation CpGs, no selection",Male,rf,Internal test,58,30,0.663690476190476,0.519674481334918,0.807706471046034
+"2 Mendelian-randomisation CpGs, no selection",Male,rf,E-MTAB-6988,24,12,0.576388888888889,0.353993055555556,0.805555555555556
+"2 Mendelian-randomisation CpGs, no selection",Male,svm,Training (apparent),138,71,1,1,1
+"2 Mendelian-randomisation CpGs, no selection",Male,svm,Nested CV,196,101,0.763210005211048,0.696031927015976,0.830388083406119
+"2 Mendelian-randomisation CpGs, no selection",Male,svm,Internal test,58,30,0.641666666666667,0.496979445477935,0.786353887855399
+"2 Mendelian-randomisation CpGs, no selection",Male,svm,E-MTAB-6988,24,12,0.611111111111111,0.347222222222222,0.805555555555556
+"2 Mendelian-randomisation CpGs, no selection",Male,xgboost,Training (apparent),138,71,0.99516501997057,0.98894463575298,1
+"2 Mendelian-randomisation CpGs, no selection",Male,xgboost,Nested CV,196,101,0.731526836894216,0.661349949920074,0.801703723868358
+"2 Mendelian-randomisation CpGs, no selection",Male,xgboost,Internal test,58,30,0.658928571428571,0.513613577819283,0.80424356503786
+"2 Mendelian-randomisation CpGs, no selection",Male,xgboost,E-MTAB-6988,24,12,0.479166666666667,0.25,0.722222222222222
+"2 Mendelian-randomisation CpGs, no selection",Combined,ann,Training (apparent),483,249,0.730889369443587,0.689150456794624,0.772628282092549
+"2 Mendelian-randomisation CpGs, no selection",Combined,ann,Nested CV,687,354,0.678381771602111,0.637770779196398,0.718992764007823
+"2 Mendelian-randomisation CpGs, no selection",Combined,ann,Internal test,204,105,0.649254449254449,0.580167779250684,0.718341119258215
+"2 Mendelian-randomisation CpGs, no selection",Combined,ann,GSE111942,43,25,0.3,0.137104370628347,0.462895629371653
+"2 Mendelian-randomisation CpGs, no selection",Combined,ann,E-MTAB-6988,154,77,0.515263956822398,0.441558441558442,0.588973688649013
+"2 Mendelian-randomisation CpGs, no selection",Combined,knn,Training (apparent),483,249,0.7665619743933,0.724132422852576,0.808991525934023
+"2 Mendelian-randomisation CpGs, no selection",Combined,knn,Nested CV,687,354,0.705052510137255,0.665606894442216,0.744498125832295
+"2 Mendelian-randomisation CpGs, no selection",Combined,knn,Internal test,204,105,0.655507455507456,0.578899305057988,0.732115605956923
+"2 Mendelian-randomisation CpGs, no selection",Combined,knn,GSE111942,43,25,0.607777777777778,0.435993499176496,0.77956205637906
+"2 Mendelian-randomisation CpGs, no selection",Combined,knn,E-MTAB-6988,154,77,0.531455557429583,0.445656940462135,0.611340445269017
+"2 Mendelian-randomisation CpGs, no selection",Combined,logreg,Training (apparent),483,249,0.707668279957436,0.660436576831599,0.754899983083274
+"2 Mendelian-randomisation CpGs, no selection",Combined,logreg,Nested CV,687,354,0.676871787041278,0.635859114207749,0.717884459874809
+"2 Mendelian-randomisation CpGs, no selection",Combined,logreg,Internal test,204,105,0.632227032227032,0.553684697089413,0.710769367364652
+"2 Mendelian-randomisation CpGs, no selection",Combined,logreg,GSE111942,43,25,0.282222222222222,0.127244510075395,0.437199934369049
+"2 Mendelian-randomisation CpGs, no selection",Combined,logreg,E-MTAB-6988,154,77,0.589981447124305,0.518632990386237,0.663522516444595
+"2 Mendelian-randomisation CpGs, no selection",Combined,rf,Training (apparent),483,249,1,1,1
+"2 Mendelian-randomisation CpGs, no selection",Combined,rf,Nested CV,687,354,0.706066235727253,0.666713641477632,0.745418829976874
+"2 Mendelian-randomisation CpGs, no selection",Combined,rf,Internal test,204,105,0.669504569504569,0.593763063459594,0.745246075549545
+"2 Mendelian-randomisation CpGs, no selection",Combined,rf,GSE111942,43,25,0.678888888888889,0.508822635996242,0.848955141781536
+"2 Mendelian-randomisation CpGs, no selection",Combined,rf,E-MTAB-6988,154,77,0.561730477314893,0.482779558104233,0.641263282172373
+"2 Mendelian-randomisation CpGs, no selection",Combined,svm,Training (apparent),483,249,0.999553770638108,0.99894294207122,1
+"2 Mendelian-randomisation CpGs, no selection",Combined,svm,Nested CV,687,354,0.702151303846219,0.662654590399237,0.741648017293202
+"2 Mendelian-randomisation CpGs, no selection",Combined,svm,Internal test,204,105,0.659163059163059,0.583305252189566,0.735020866136552
+"2 Mendelian-randomisation CpGs, no selection",Combined,svm,GSE111942,43,25,0.748888888888889,0.599881554751468,0.89789622302631
+"2 Mendelian-randomisation CpGs, no selection",Combined,svm,E-MTAB-6988,154,77,0.539214032720526,0.461275088547816,0.618826952268511
+"2 Mendelian-randomisation CpGs, no selection",Combined,xgboost,Training (apparent),483,249,0.796090344283116,0.756637442652564,0.835543245913667
+"2 Mendelian-randomisation CpGs, no selection",Combined,xgboost,Nested CV,687,354,0.708556013640759,0.669632608688237,0.747479418593282
+"2 Mendelian-randomisation CpGs, no selection",Combined,xgboost,Internal test,204,105,0.67032227032227,0.595889771513285,0.744754769131256
+"2 Mendelian-randomisation CpGs, no selection",Combined,xgboost,GSE111942,43,25,0.523333333333334,0.335035610096683,0.711631056569984
+"2 Mendelian-randomisation CpGs, no selection",Combined,xgboost,E-MTAB-6988,154,77,0.476977567886659,0.385720610558273,0.565700371057514
+"3 sex x RA interaction CpGs, no selection",Female,ann,Training (apparent),345,178,0.761656462356186,0.710748786618918,0.812564138093455
+"3 sex x RA interaction CpGs, no selection",Female,ann,Nested CV,491,253,0.68548842461886,0.638043266080022,0.732933583157697
+"3 sex x RA interaction CpGs, no selection",Female,ann,Internal test,146,75,0.606009389671361,0.51385178079926,0.698166998543463
+"3 sex x RA interaction CpGs, no selection",Female,ann,GSE111942,43,25,0.286666666666667,0.128717450414767,0.444615882918567
+"3 sex x RA interaction CpGs, no selection",Female,ann,E-MTAB-6988,130,65,0.451360946745562,0.382473372781065,0.519065088757396
+"3 sex x RA interaction CpGs, no selection",Female,knn,Training (apparent),345,178,0.813631164637018,0.769600902936636,0.857661426337401
+"3 sex x RA interaction CpGs, no selection",Female,knn,Nested CV,491,253,0.682698375793005,0.635496856766819,0.729899894819191
+"3 sex x RA interaction CpGs, no selection",Female,knn,Internal test,146,75,0.597464788732395,0.505685673123605,0.689243904341184
+"3 sex x RA interaction CpGs, no selection",Female,knn,GSE111942,43,25,0.451111111111111,0.278729100022318,0.623493122199905
+"3 sex x RA interaction CpGs, no selection",Female,knn,E-MTAB-6988,130,65,0.389704142011834,0.309822485207101,0.474443786982249
+"3 sex x RA interaction CpGs, no selection",Female,logreg,Training (apparent),345,178,0.760479041916167,0.709959097689146,0.810998986143189
+"3 sex x RA interaction CpGs, no selection",Female,logreg,Nested CV,491,253,0.689241704586974,0.641868805301932,0.736614603872014
+"3 sex x RA interaction CpGs, no selection",Female,logreg,Internal test,146,75,0.592488262910798,0.499818824824884,0.685157700996712
+"3 sex x RA interaction CpGs, no selection",Female,logreg,GSE111942,43,25,0.248888888888889,0.0959898140109589,0.401787963766819
+"3 sex x RA interaction CpGs, no selection",Female,logreg,E-MTAB-6988,130,65,0.452544378698225,0.391230769230769,0.516218934911243
+"3 sex x RA interaction CpGs, no selection",Female,rf,Training (apparent),345,178,1,1,1
+"3 sex x RA interaction CpGs, no selection",Female,rf,Nested CV,491,253,0.677732753180324,0.630497946830697,0.724967559529951
+"3 sex x RA interaction CpGs, no selection",Female,rf,Internal test,146,75,0.596525821596244,0.504268302813701,0.688783340378787
+"3 sex x RA interaction CpGs, no selection",Female,rf,GSE111942,43,25,0.431111111111111,0.257105457741958,0.605116764480264
+"3 sex x RA interaction CpGs, no selection",Female,rf,E-MTAB-6988,130,65,0.441538461538462,0.354789940828402,0.528062130177515
+"3 sex x RA interaction CpGs, no selection",Female,svm,Training (apparent),345,178,0.933391643678935,0.906607327192554,0.960175960165315
+"3 sex x RA interaction CpGs, no selection",Female,svm,Nested CV,491,253,0.690885840502209,0.643858653284309,0.737913027720109
+"3 sex x RA interaction CpGs, no selection",Female,svm,Internal test,146,75,0.611267605633803,0.518845841156573,0.703689370111033
+"3 sex x RA interaction CpGs, no selection",Female,svm,GSE111942,43,25,0.253333333333333,0.101333673478677,0.40533299318799
+"3 sex x RA interaction CpGs, no selection",Female,svm,E-MTAB-6988,130,65,0.567100591715977,0.485905325443787,0.642609467455621
+"3 sex x RA interaction CpGs, no selection",Female,xgboost,Training (apparent),345,178,0.856623830989706,0.817581879672573,0.895665782306839
+"3 sex x RA interaction CpGs, no selection",Female,xgboost,Nested CV,491,253,0.679991364134587,0.632227172830813,0.72775555543836
+"3 sex x RA interaction CpGs, no selection",Female,xgboost,Internal test,146,75,0.606478873239437,0.514872892280485,0.698084854198388
+"3 sex x RA interaction CpGs, no selection",Female,xgboost,GSE111942,43,25,0.7,0.602001800772997,0.797998199227003
+"3 sex x RA interaction CpGs, no selection",Female,xgboost,E-MTAB-6988,130,65,0.443786982248521,0.350633136094675,0.534807692307692
+"3 sex x RA interaction CpGs, no selection",Male,ann,Training (apparent),138,71,0.766449442926214,0.686383808800695,0.846515077051733
+"3 sex x RA interaction CpGs, no selection",Male,ann,Nested CV,196,101,0.607295466388744,0.526394984733128,0.688195948044361
+"3 sex x RA interaction CpGs, no selection",Male,ann,Internal test,58,30,0.491666666666667,0.339413012184804,0.64392032114853
+"3 sex x RA interaction CpGs, no selection",Male,ann,E-MTAB-6988,24,12,0.673611111111111,0.451388888888889,0.868055555555556
+"3 sex x RA interaction CpGs, no selection",Male,knn,Training (apparent),138,71,0.784738280428842,0.705974478156793,0.863502082700891
+"3 sex x RA interaction CpGs, no selection",Male,knn,Nested CV,196,101,0.575091193329859,0.494692153272439,0.65549023338728
+"3 sex x RA interaction CpGs, no selection",Male,knn,Internal test,58,30,0.44702380952381,0.29704893000935,0.596998689038269
+"3 sex x RA interaction CpGs, no selection",Male,knn,E-MTAB-6988,24,12,0.659722222222222,0.472135416666667,0.826475694444444
+"3 sex x RA interaction CpGs, no selection",Male,logreg,Training (apparent),138,71,0.757830565482447,0.677474916667484,0.83818621429741
+"3 sex x RA interaction CpGs, no selection",Male,logreg,Nested CV,196,101,0.642209484106305,0.563630679053782,0.720788289158829
+"3 sex x RA interaction CpGs, no selection",Male,logreg,Internal test,58,30,0.460714285714286,0.30899267494115,0.612435896487422
+"3 sex x RA interaction CpGs, no selection",Male,logreg,E-MTAB-6988,24,12,0.680555555555555,0.458333333333333,0.875
+"3 sex x RA interaction CpGs, no selection",Male,rf,Training (apparent),138,71,1,1,1
+"3 sex x RA interaction CpGs, no selection",Male,rf,Nested CV,196,101,0.633454924439812,0.55356143542076,0.713348413458865
+"3 sex x RA interaction CpGs, no selection",Male,rf,Internal test,58,30,0.478571428571429,0.325256776667854,0.631886080475003
+"3 sex x RA interaction CpGs, no selection",Male,rf,E-MTAB-6988,24,12,0.611111111111111,0.378472222222222,0.81953125
+"3 sex x RA interaction CpGs, no selection",Male,svm,Training (apparent),138,71,0.798192137902039,0.720001044536071,0.876383231268007
+"3 sex x RA interaction CpGs, no selection",Male,svm,Nested CV,196,101,0.636998436685774,0.555338817623655,0.718658055747892
+"3 sex x RA interaction CpGs, no selection",Male,svm,Internal test,58,30,0.497619047619048,0.344898245302861,0.650339849935234
+"3 sex x RA interaction CpGs, no selection",Male,svm,E-MTAB-6988,24,12,0.590277777777778,0.374826388888889,0.8125
+"3 sex x RA interaction CpGs, no selection",Male,xgboost,Training (apparent),138,71,0.853899516501997,0.790094471610662,0.917704561393332
+"3 sex x RA interaction CpGs, no selection",Male,xgboost,Nested CV,196,101,0.638978634705576,0.558986286411902,0.71897098299925
+"3 sex x RA interaction CpGs, no selection",Male,xgboost,Internal test,58,30,0.480952380952381,0.327235964493118,0.634668797411644
+"3 sex x RA interaction CpGs, no selection",Male,xgboost,E-MTAB-6988,24,12,0.482638888888889,0.267361111111111,0.698003472222222
+"3 sex x RA interaction CpGs, no selection",Combined,ann,Training (apparent),483,249,0.835839082827035,0.800002712156993,0.871675453497076
+"3 sex x RA interaction CpGs, no selection",Combined,ann,Nested CV,687,354,0.690877317995962,0.65124544142022,0.730509194571704
+"3 sex x RA interaction CpGs, no selection",Combined,ann,Internal test,204,105,0.601154401154401,0.523015101842006,0.679293700466796
+"3 sex x RA interaction CpGs, no selection",Combined,ann,GSE111942,43,25,0.586666666666667,0.408723643463381,0.764609689869952
+"3 sex x RA interaction CpGs, no selection",Combined,ann,E-MTAB-6988,154,77,0.456906729634002,0.367511384719177,0.543957665710912
+"3 sex x RA interaction CpGs, no selection",Combined,knn,Training (apparent),483,249,0.792245906703738,0.752862549197788,0.831629264209689
+"3 sex x RA interaction CpGs, no selection",Combined,knn,Nested CV,687,354,0.698792012351335,0.659634203549954,0.737949821152715
+"3 sex x RA interaction CpGs, no selection",Combined,knn,Internal test,204,105,0.622510822510823,0.546046317953402,0.698975327068243
+"3 sex x RA interaction CpGs, no selection",Combined,knn,GSE111942,43,25,0.788888888888889,0.646089225351057,0.931688552426721
+"3 sex x RA interaction CpGs, no selection",Combined,knn,E-MTAB-6988,154,77,0.423089897115871,0.352753415415753,0.489462809917355
+"3 sex x RA interaction CpGs, no selection",Combined,logreg,Training (apparent),483,249,0.710706072151856,0.664487857366761,0.75692428693695
+"3 sex x RA interaction CpGs, no selection",Combined,logreg,Nested CV,687,354,0.633803294820244,0.592263150037508,0.67534343960298
+"3 sex x RA interaction CpGs, no selection",Combined,logreg,Internal test,204,105,0.587782587782588,0.509215236916359,0.666349938648817
+"3 sex x RA interaction CpGs, no selection",Combined,logreg,GSE111942,43,25,0.408888888888889,0.232310877047682,0.585466900730095
+"3 sex x RA interaction CpGs, no selection",Combined,logreg,E-MTAB-6988,154,77,0.482880755608029,0.407488615280823,0.560975712599089
+"3 sex x RA interaction CpGs, no selection",Combined,rf,Training (apparent),483,249,1,1,1
+"3 sex x RA interaction CpGs, no selection",Combined,rf,Nested CV,687,354,0.71266181435673,0.674390053170842,0.750933575542618
+"3 sex x RA interaction CpGs, no selection",Combined,rf,Internal test,204,105,0.601875901875902,0.523961032175478,0.679790771576326
+"3 sex x RA interaction CpGs, no selection",Combined,rf,GSE111942,43,25,0.75,0.599919541197845,0.900080458802155
+"3 sex x RA interaction CpGs, no selection",Combined,rf,E-MTAB-6988,154,77,0.516275931860347,0.467266824085006,0.570003373250126
+"3 sex x RA interaction CpGs, no selection",Combined,svm,Training (apparent),483,249,0.904180825867573,0.878297536365016,0.93006411537013
+"3 sex x RA interaction CpGs, no selection",Combined,svm,Nested CV,687,354,0.702711185762033,0.663895870494712,0.741526501029355
+"3 sex x RA interaction CpGs, no selection",Combined,svm,Internal test,204,105,0.603559403559404,0.525575187366103,0.681543619752704
+"3 sex x RA interaction CpGs, no selection",Combined,svm,GSE111942,43,25,0.435555555555556,0.258382928038682,0.612728183072429
+"3 sex x RA interaction CpGs, no selection",Combined,svm,E-MTAB-6988,154,77,0.550683083150615,0.481860347444763,0.620349131388092
+"3 sex x RA interaction CpGs, no selection",Combined,xgboost,Training (apparent),483,249,1,1,1
+"3 sex x RA interaction CpGs, no selection",Combined,xgboost,Nested CV,687,354,0.696153780899545,0.657195672608861,0.735111889190226
+"3 sex x RA interaction CpGs, no selection",Combined,xgboost,Internal test,204,105,0.558537758537759,0.479327462524829,0.637748054550688
+"3 sex x RA interaction CpGs, no selection",Combined,xgboost,GSE111942,43,25,0.787777777777778,0.648736310032972,0.926819245522584
+"3 sex x RA interaction CpGs, no selection",Combined,xgboost,E-MTAB-6988,154,77,0.492916174734357,0.427053466014505,0.560138724911452

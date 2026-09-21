@@ -1,12 +1,23 @@
 # Raw and processed data (~25 GB). Regenerable from the scripts plus the GEO,
 # GoDMC and GWAS Catalog downloads named in UTILITIES/SCRIPT/config.R and the
-# Makefile header. Everything else -- every SCRIPT/, FIGURE/, TABLE/ and
-# run log -- is tracked. Markdown notes and drafts stay local (README.md excepted).
+# Makefile header. Every SCRIPT/, FIGURE/ and TABLE/ is tracked. Run logs and
+# markdown notes and drafts stay local (README.md excepted).
 data/
+
+# Run logs (config.R recreates results/logs on every run)
+results/
+
+# Assistant / editor project settings
+.claude/
 
 # Markdown notes, METHODS/RESULTS drafts and the chapter draft: local only
 *.md
 !README.md
+
+# CellDMC per-cell-type coefficient tables (24 files, 40-62 MB each, ~1.2 GB).
+# Regenerable: 02_CELLTYPE_DECONVOLUTION/SCRIPT/03_celldmc_cell_specific_dmc.R
+# and 04_celldmc_bacon_correction.R write them; 05 reads them.
+02_CELLTYPE_DECONVOLUTION/TABLE/celldmc_coef_*.csv
 
 # R session / editor / OS artefacts
 .Rhistory
@@ -18,3 +29,6 @@ Rplots.pdf
 
 # MS Office lock files
 **/~$*
+
+# WGCNA::modulePreservation by-product (older runs wrote it into the working directory)
+permutedStats-*.RData

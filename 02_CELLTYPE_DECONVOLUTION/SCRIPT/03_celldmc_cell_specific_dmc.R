@@ -1,57 +1,10 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 03_celldmc_cell_specific_dmc.R -- cell-type-specific differential
-# methylation (CellDMC, Zheng et al. 2018, part of the already-installed
-# EpiDISH package used for deconvolution itself, 01_celltype_deconvolution.R)
-# on GSE42861, run separately per sex, training fold only.
-#
-# WHY: the diagnostic-classification stage (10_DIAGNOSTIC_CLASSIFICATION/
-# SCRIPT/11_, 42_) found that estimated blood cell-type composition alone
-# discriminates RA better than any CpG panel built in this chapter, and that
-# residualising a panel on composition collapses its hold-out AUC toward
-# chance. That analysis asks "how much of the panel's apparent signal is a
-# composition proxy" by REMOVING composition from an already-selected
-# panel. CellDMC asks the complementary, more direct question at the
-# discovery stage: for EVERY CpG genome-wide, does its RA-methylation
-# association differ WITHIN a given estimated cell type, after explicitly
-# modelling a per-cell-type methylation x disease interaction (rather than
-# adjusting a bulk association for composition as a covariate, which is
-# what every earlier stage in this chapter does). A significant CellDMC hit
-# is evidence of real cell-type-intrinsic disease methylation, structurally
-# immune to the composition-proxy explanation.
-#
-# METHOD (Zheng SC et al., Genome Biology 2018): weighted least squares of
-# methylation on cell-type fraction x disease-status interaction terms,
-# one coefficient per estimated cell type, with the SAME EpiDISH RPC
-# fractions already computed in 01_celltype_deconvolution.R
-# (data/processed/pheno_celltype.rds) as the basis -- no new deconvolution
-# is run, this is a different STATISTICAL MODEL applied to the same
-# fractions and the same genome-wide beta matrix (data/processed/
-# beta_raw.rds) already used throughout this chapter.
-#
-# LEAKAGE DISCIPLINE: restricted to each sex's TRAINING fold only
-# (traintest_split_{sex}.rds), consistent with every other discovery-stage
-# script in this chapter (03_DIFFERENTIAL_METHYLATION onward) -- this is a
-# new candidate-generating analysis, not a validation of an existing panel,
-# so it is bound by the same leakage rule.
-#
-# Run after 01_celltype_deconvolution.R and 02_create_traintest_split.R.
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({ library(data.table); library(EpiDISH) })
 log <- function(...) cat(sprintf("[%s] ", format(Sys.time(), "%H:%M:%S")), ..., "\n")
 STAGE_DIR <- file.path(ROOT, "02_CELLTYPE_DECONVOLUTION")
 DIR$tab <- file.path(STAGE_DIR, "TABLE"); DIR$fig <- file.path(STAGE_DIR, "FIGURE")
-# Eosino excluded: >=97.8% of samples in both sexes' training folds have an
-# EpiDISH-estimated eosinophil fraction of exactly 0 (confirmed directly:
-# 177/178 female RA, 166/167 female Control, 68/71 male RA, 67/67 male
-# Control -- every male Control sample), which makes the CellDMC design
-# matrix (cell-type main effects + cell-type x disease interactions)
-# computationally singular ("not full ranked" error, reproduced before
-# writing this exclusion). The other six cell types carry the estimable
-# signal; Eosino was already a near-degenerate covariate everywhere else
-# in this chapter (Section 2.CC/3.4.2's own text notes it is "occasionally
-# up to 0.27" but otherwise ~0).
 CELLTYPES <- c("B", "NK", "CD4T", "CD8T", "Mono", "Neutro")
 
 beta <- readRDS(F$beta_rds)

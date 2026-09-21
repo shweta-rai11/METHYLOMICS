@@ -1,26 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
-# 02_module_preservation_hubs.R -- two additions to the sex-stratified WGCNA:
-#  (1) hub CpGs: module membership kME (signedKME) and CpG significance for
-#      RA (GS = correlation with RA status) for every CpG, on the post-hoc
-#      consolidated (merged10) module assignment reported in the chapter;
-#      hub = |kME| > 0.80 and |GS| > 0.20 (transcriptomics chapter rule).
-#      Tables for all modules and for each sex's top RA-associated module
-#      (identified dynamically from module_trait_{sex}_merged10.csv as the
-#      lowest-FDR non-grey module, same rule as 07_MODULE_DMR_CONVERGENCE --
-#      NOT hardcoded, since which module is "top" depends on the network,
-#      and the leakage-fix re-run changed it in both sexes, e.g. no longer
-#      black/cyan), with gene annotation.
-#  (2) cross-sex module preservation (WGCNA::modulePreservation): are the
-#      female modules preserved in the male network and vice versa?
-#      Zsummary > 10 strong, 2-10 moderate, < 2 no evidence. Run on the
-#      probes common to both sexes' 20,000-probe networks, 100 permutations,
-#      module size capped at 1,000 CpGs for tractability.
-# Inputs: resid_{female,male}_sva.rds (20,000 x n residual M-values, same
-# matrices 01_wgcna_sexstratified.R built its networks from), the merged10
-# module assignments, pheno_celltype.rds, cpg_positions_450k.rds.
-# Run after 01_wgcna_sexstratified.R. Slow (tens of minutes).
-# =============================================================================
+# 02_module_preservation_hubs.R -- two additions to the sex-stratified WGCNA
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({ library(data.table); library(WGCNA); library(ggplot2) })
 options(stringsAsFactors = FALSE); allowWGCNAThreads(max(1, PARAM$cores - 2))
@@ -28,9 +7,6 @@ log <- function(...) cat(sprintf("[%s] ", format(Sys.time(), "%H:%M:%S")), ..., 
 STAGE_DIR <- file.path(ROOT, "06_WGCNA")
 DIR$fig <- file.path(STAGE_DIR, "FIGURE"); DIR$tab <- file.path(STAGE_DIR, "TABLE")
 HUB_KME <- 0.80; HUB_GS <- 0.20; N_PERM <- 100; MAX_MOD <- 1000
-## Top RA-associated module per sex, identified the same way as
-## 07_MODULE_DMR_CONVERGENCE (lowest fdr_RA among non-grey modules) rather
-## than hardcoded -- module colors are reassigned by WGCNA on every rerun.
 top_module_of <- function(sx) {
   mt <- fread(file.path(ROOT, "06_WGCNA", "TABLE", sprintf("module_trait_%s_merged10.csv", sx)))
   mt[module != "grey"][order(fdr_RA)][1, module]
@@ -38,19 +14,8 @@ top_module_of <- function(sx) {
 TOP_MODULE <- c(female = top_module_of("female"), male = top_module_of("male"))
 log(sprintf("top RA-associated module: female=%s, male=%s", TOP_MODULE[["female"]], TOP_MODULE[["male"]]))
 pheno <- readRDS(F$pheno_celltype_rds); cpg_pos <- readRDS(F$cpg_pos_rds)[, .(cpg, gene = as.character(gene), chr, pos)]
-## Rebuild the exact WGCNA input: known-covariate residual M-values (age,
-## smoking, six cell-type fractions; largest fraction pooled across sexes is
-## the reference) restricted to the 20,000 probes of each sex's module
-## assignment. 01_wgcna_sexstratified.R builds these in memory and does not
-## save them; data/processed/resid_*_sva.rds are the SVA residuals of stage
-## 04 and are NOT the network input. Saved here as wgcna_input_{sex}.rds.
 CELLTYPES <- c("B", "NK", "CD4T", "CD8T", "Mono", "Neutro", "Eosino")
 pheno <- pheno[!is.na(smoking) & !(smoking %in% c("", "na", "NA", "N/A", "n/a"))]
-## restrict to the training fold (leakage fix, see 03_DIFFERENTIAL_METHYLATION/
-## SCRIPT/01's Section 2b) -- module preservation/hub CpG stats must never
-## see a test-fold sample. NOTE: delete stale data/processed/wgcna_input_
-## {female,male}.rds before re-running this script after this change, or
-## load_sex() will silently reuse the pre-fix, full-cohort-fitted residuals.
 pheno <- pheno[gsm %in% train_gsms()]
 pheno[, group := factor(group, levels = c("Control", "RA"))]; pheno[, sex := factor(sex, levels = c("F", "M"))]; pheno[, smoking := factor(smoking)]
 ref_ct <- names(which.max(sapply(CELLTYPES, function(ct) mean(pheno[[ct]])))); adj_ct <- setdiff(CELLTYPES, ref_ct)
@@ -106,7 +71,8 @@ multiExpr <- list(female = list(data = S$female$datExpr[, common]), male = list(
 multiColor <- list(female = S$female$colors[match(common, colnames(S$female$datExpr))], male = S$male$colors[match(common, colnames(S$male$datExpr))])
 set.seed(PARAM$seed)
 mp <- modulePreservation(multiExpr, multiColor, referenceNetworks = c(1, 2), nPermutations = N_PERM, networkType = "signed",
-                         maxModuleSize = MAX_MOD, maxGoldModuleSize = MAX_MOD, randomSeed = PARAM$seed, quickCor = 0, verbose = 1)
+                         maxModuleSize = MAX_MOD, maxGoldModuleSize = MAX_MOD, randomSeed = PARAM$seed, quickCor = 0, verbose = 1,
+                         savePermutedStatistics = FALSE)
 pres <- rbindlist(lapply(c("female", "male"), function(ref) {
   test <- setdiff(c("female", "male"), ref)
   Z <- mp$preservation$Z[[paste0("ref.", ref)]][[paste0("inColumnsAlsoPresentIn.", test)]]

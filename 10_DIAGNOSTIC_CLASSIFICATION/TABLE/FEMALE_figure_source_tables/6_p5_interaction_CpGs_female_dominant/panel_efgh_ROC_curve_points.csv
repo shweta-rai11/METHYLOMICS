@@ -1,0 +1,4195 @@
+evaluation,panel,algorithm,fpr,tpr
+Nested CV,e,rf,0,0
+Nested CV,e,rf,0.004202,0
+Nested CV,e,rf,0.004202,0.003953
+Nested CV,e,rf,0.004202,0.007905
+Nested CV,e,rf,0.008403,0.007905
+Nested CV,e,rf,0.008403,0.011858
+Nested CV,e,rf,0.008403,0.01581
+Nested CV,e,rf,0.012605,0.01581
+Nested CV,e,rf,0.016807,0.01581
+Nested CV,e,rf,0.016807,0.019763
+Nested CV,e,rf,0.021008,0.019763
+Nested CV,e,rf,0.021008,0.023715
+Nested CV,e,rf,0.021008,0.027668
+Nested CV,e,rf,0.021008,0.031621
+Nested CV,e,rf,0.021008,0.035573
+Nested CV,e,rf,0.021008,0.039526
+Nested CV,e,rf,0.021008,0.043478
+Nested CV,e,rf,0.021008,0.047431
+Nested CV,e,rf,0.02521,0.047431
+Nested CV,e,rf,0.029412,0.047431
+Nested CV,e,rf,0.029412,0.051383
+Nested CV,e,rf,0.029412,0.055336
+Nested CV,e,rf,0.029412,0.059289
+Nested CV,e,rf,0.037815,0.063241
+Nested CV,e,rf,0.037815,0.067194
+Nested CV,e,rf,0.042017,0.067194
+Nested CV,e,rf,0.042017,0.071146
+Nested CV,e,rf,0.042017,0.075099
+Nested CV,e,rf,0.042017,0.079051
+Nested CV,e,rf,0.042017,0.083004
+Nested CV,e,rf,0.042017,0.090909
+Nested CV,e,rf,0.046218,0.090909
+Nested CV,e,rf,0.046218,0.094862
+Nested CV,e,rf,0.046218,0.098814
+Nested CV,e,rf,0.046218,0.102767
+Nested CV,e,rf,0.046218,0.106719
+Nested CV,e,rf,0.046218,0.110672
+Nested CV,e,rf,0.05042,0.110672
+Nested CV,e,rf,0.05042,0.114625
+Nested CV,e,rf,0.05042,0.118577
+Nested CV,e,rf,0.054622,0.118577
+Nested CV,e,rf,0.058824,0.118577
+Nested CV,e,rf,0.058824,0.12253
+Nested CV,e,rf,0.058824,0.126482
+Nested CV,e,rf,0.058824,0.130435
+Nested CV,e,rf,0.058824,0.134387
+Nested CV,e,rf,0.058824,0.13834
+Nested CV,e,rf,0.063025,0.13834
+Nested CV,e,rf,0.063025,0.142292
+Nested CV,e,rf,0.067227,0.142292
+Nested CV,e,rf,0.067227,0.146245
+Nested CV,e,rf,0.067227,0.150198
+Nested CV,e,rf,0.067227,0.158103
+Nested CV,e,rf,0.067227,0.162055
+Nested CV,e,rf,0.071429,0.162055
+Nested CV,e,rf,0.071429,0.166008
+Nested CV,e,rf,0.07563,0.166008
+Nested CV,e,rf,0.07563,0.16996
+Nested CV,e,rf,0.07563,0.177866
+Nested CV,e,rf,0.079832,0.177866
+Nested CV,e,rf,0.079832,0.181818
+Nested CV,e,rf,0.079832,0.185771
+Nested CV,e,rf,0.079832,0.189723
+Nested CV,e,rf,0.079832,0.193676
+Nested CV,e,rf,0.079832,0.197628
+Nested CV,e,rf,0.079832,0.201581
+Nested CV,e,rf,0.079832,0.205534
+Nested CV,e,rf,0.079832,0.209486
+Nested CV,e,rf,0.079832,0.213439
+Nested CV,e,rf,0.079832,0.221344
+Nested CV,e,rf,0.084034,0.221344
+Nested CV,e,rf,0.084034,0.225296
+Nested CV,e,rf,0.084034,0.229249
+Nested CV,e,rf,0.084034,0.237154
+Nested CV,e,rf,0.084034,0.241107
+Nested CV,e,rf,0.084034,0.245059
+Nested CV,e,rf,0.084034,0.249012
+Nested CV,e,rf,0.084034,0.252964
+Nested CV,e,rf,0.084034,0.256917
+Nested CV,e,rf,0.084034,0.26087
+Nested CV,e,rf,0.084034,0.264822
+Nested CV,e,rf,0.084034,0.268775
+Nested CV,e,rf,0.084034,0.272727
+Nested CV,e,rf,0.088235,0.272727
+Nested CV,e,rf,0.088235,0.27668
+Nested CV,e,rf,0.088235,0.280632
+Nested CV,e,rf,0.088235,0.284585
+Nested CV,e,rf,0.088235,0.288538
+Nested CV,e,rf,0.088235,0.29249
+Nested CV,e,rf,0.092437,0.29249
+Nested CV,e,rf,0.096639,0.29249
+Nested CV,e,rf,0.096639,0.296443
+Nested CV,e,rf,0.10084,0.296443
+Nested CV,e,rf,0.10084,0.300395
+Nested CV,e,rf,0.10084,0.304348
+Nested CV,e,rf,0.105042,0.304348
+Nested CV,e,rf,0.109244,0.304348
+Nested CV,e,rf,0.113445,0.304348
+Nested CV,e,rf,0.113445,0.3083
+Nested CV,e,rf,0.113445,0.312253
+Nested CV,e,rf,0.113445,0.316206
+Nested CV,e,rf,0.117647,0.316206
+Nested CV,e,rf,0.117647,0.320158
+Nested CV,e,rf,0.117647,0.324111
+Nested CV,e,rf,0.121849,0.324111
+Nested CV,e,rf,0.121849,0.328063
+Nested CV,e,rf,0.121849,0.332016
+Nested CV,e,rf,0.12605,0.332016
+Nested CV,e,rf,0.130252,0.335968
+Nested CV,e,rf,0.130252,0.339921
+Nested CV,e,rf,0.130252,0.343874
+Nested CV,e,rf,0.130252,0.347826
+Nested CV,e,rf,0.134454,0.347826
+Nested CV,e,rf,0.138655,0.347826
+Nested CV,e,rf,0.138655,0.351779
+Nested CV,e,rf,0.142857,0.355731
+Nested CV,e,rf,0.142857,0.359684
+Nested CV,e,rf,0.147059,0.359684
+Nested CV,e,rf,0.151261,0.359684
+Nested CV,e,rf,0.151261,0.363636
+Nested CV,e,rf,0.155462,0.363636
+Nested CV,e,rf,0.155462,0.367589
+Nested CV,e,rf,0.159664,0.367589
+Nested CV,e,rf,0.159664,0.371542
+Nested CV,e,rf,0.159664,0.375494
+Nested CV,e,rf,0.159664,0.379447
+Nested CV,e,rf,0.159664,0.383399
+Nested CV,e,rf,0.159664,0.387352
+Nested CV,e,rf,0.159664,0.391304
+Nested CV,e,rf,0.163866,0.395257
+Nested CV,e,rf,0.163866,0.399209
+Nested CV,e,rf,0.163866,0.403162
+Nested CV,e,rf,0.163866,0.407115
+Nested CV,e,rf,0.168067,0.407115
+Nested CV,e,rf,0.168067,0.411067
+Nested CV,e,rf,0.172269,0.411067
+Nested CV,e,rf,0.176471,0.411067
+Nested CV,e,rf,0.180672,0.411067
+Nested CV,e,rf,0.184874,0.411067
+Nested CV,e,rf,0.184874,0.41502
+Nested CV,e,rf,0.184874,0.418972
+Nested CV,e,rf,0.189076,0.418972
+Nested CV,e,rf,0.193277,0.418972
+Nested CV,e,rf,0.193277,0.422925
+Nested CV,e,rf,0.197479,0.422925
+Nested CV,e,rf,0.205882,0.422925
+Nested CV,e,rf,0.210084,0.422925
+Nested CV,e,rf,0.210084,0.426877
+Nested CV,e,rf,0.210084,0.43083
+Nested CV,e,rf,0.210084,0.434783
+Nested CV,e,rf,0.214286,0.434783
+Nested CV,e,rf,0.218487,0.438735
+Nested CV,e,rf,0.218487,0.442688
+Nested CV,e,rf,0.218487,0.450593
+Nested CV,e,rf,0.218487,0.454545
+Nested CV,e,rf,0.222689,0.454545
+Nested CV,e,rf,0.226891,0.454545
+Nested CV,e,rf,0.231092,0.454545
+Nested CV,e,rf,0.235294,0.454545
+Nested CV,e,rf,0.235294,0.458498
+Nested CV,e,rf,0.239496,0.458498
+Nested CV,e,rf,0.239496,0.462451
+Nested CV,e,rf,0.239496,0.466403
+Nested CV,e,rf,0.243697,0.466403
+Nested CV,e,rf,0.247899,0.466403
+Nested CV,e,rf,0.247899,0.474308
+Nested CV,e,rf,0.247899,0.478261
+Nested CV,e,rf,0.247899,0.482213
+Nested CV,e,rf,0.252101,0.494071
+Nested CV,e,rf,0.256303,0.494071
+Nested CV,e,rf,0.260504,0.494071
+Nested CV,e,rf,0.260504,0.498024
+Nested CV,e,rf,0.260504,0.501976
+Nested CV,e,rf,0.260504,0.505929
+Nested CV,e,rf,0.264706,0.505929
+Nested CV,e,rf,0.268908,0.509881
+Nested CV,e,rf,0.268908,0.513834
+Nested CV,e,rf,0.273109,0.513834
+Nested CV,e,rf,0.273109,0.517787
+Nested CV,e,rf,0.273109,0.521739
+Nested CV,e,rf,0.277311,0.525692
+Nested CV,e,rf,0.281513,0.525692
+Nested CV,e,rf,0.285714,0.525692
+Nested CV,e,rf,0.289916,0.525692
+Nested CV,e,rf,0.289916,0.529644
+Nested CV,e,rf,0.289916,0.533597
+Nested CV,e,rf,0.289916,0.537549
+Nested CV,e,rf,0.289916,0.541502
+Nested CV,e,rf,0.294118,0.541502
+Nested CV,e,rf,0.294118,0.545455
+Nested CV,e,rf,0.294118,0.549407
+Nested CV,e,rf,0.294118,0.55336
+Nested CV,e,rf,0.294118,0.557312
+Nested CV,e,rf,0.298319,0.557312
+Nested CV,e,rf,0.302521,0.557312
+Nested CV,e,rf,0.302521,0.561265
+Nested CV,e,rf,0.302521,0.565217
+Nested CV,e,rf,0.310924,0.565217
+Nested CV,e,rf,0.315126,0.56917
+Nested CV,e,rf,0.319328,0.56917
+Nested CV,e,rf,0.323529,0.56917
+Nested CV,e,rf,0.323529,0.573123
+Nested CV,e,rf,0.327731,0.573123
+Nested CV,e,rf,0.331933,0.577075
+Nested CV,e,rf,0.336134,0.577075
+Nested CV,e,rf,0.336134,0.58498
+Nested CV,e,rf,0.340336,0.588933
+Nested CV,e,rf,0.340336,0.592885
+Nested CV,e,rf,0.344538,0.592885
+Nested CV,e,rf,0.344538,0.596838
+Nested CV,e,rf,0.348739,0.596838
+Nested CV,e,rf,0.352941,0.596838
+Nested CV,e,rf,0.357143,0.600791
+Nested CV,e,rf,0.361345,0.600791
+Nested CV,e,rf,0.361345,0.604743
+Nested CV,e,rf,0.365546,0.604743
+Nested CV,e,rf,0.369748,0.604743
+Nested CV,e,rf,0.369748,0.608696
+Nested CV,e,rf,0.369748,0.612648
+Nested CV,e,rf,0.369748,0.616601
+Nested CV,e,rf,0.369748,0.620553
+Nested CV,e,rf,0.369748,0.624506
+Nested CV,e,rf,0.37395,0.624506
+Nested CV,e,rf,0.378151,0.624506
+Nested CV,e,rf,0.382353,0.624506
+Nested CV,e,rf,0.386555,0.624506
+Nested CV,e,rf,0.386555,0.628458
+Nested CV,e,rf,0.386555,0.632411
+Nested CV,e,rf,0.390756,0.632411
+Nested CV,e,rf,0.394958,0.632411
+Nested CV,e,rf,0.39916,0.632411
+Nested CV,e,rf,0.39916,0.636364
+Nested CV,e,rf,0.403361,0.636364
+Nested CV,e,rf,0.403361,0.640316
+Nested CV,e,rf,0.407563,0.640316
+Nested CV,e,rf,0.411765,0.640316
+Nested CV,e,rf,0.415966,0.640316
+Nested CV,e,rf,0.415966,0.644269
+Nested CV,e,rf,0.415966,0.648221
+Nested CV,e,rf,0.420168,0.648221
+Nested CV,e,rf,0.42437,0.648221
+Nested CV,e,rf,0.428571,0.648221
+Nested CV,e,rf,0.432773,0.648221
+Nested CV,e,rf,0.432773,0.652174
+Nested CV,e,rf,0.432773,0.656126
+Nested CV,e,rf,0.432773,0.660079
+Nested CV,e,rf,0.432773,0.664032
+Nested CV,e,rf,0.432773,0.667984
+Nested CV,e,rf,0.432773,0.671937
+Nested CV,e,rf,0.436975,0.671937
+Nested CV,e,rf,0.436975,0.675889
+Nested CV,e,rf,0.436975,0.679842
+Nested CV,e,rf,0.436975,0.683794
+Nested CV,e,rf,0.441176,0.683794
+Nested CV,e,rf,0.445378,0.683794
+Nested CV,e,rf,0.445378,0.687747
+Nested CV,e,rf,0.445378,0.6917
+Nested CV,e,rf,0.445378,0.695652
+Nested CV,e,rf,0.44958,0.695652
+Nested CV,e,rf,0.453782,0.695652
+Nested CV,e,rf,0.457983,0.695652
+Nested CV,e,rf,0.457983,0.699605
+Nested CV,e,rf,0.462185,0.699605
+Nested CV,e,rf,0.462185,0.703557
+Nested CV,e,rf,0.466387,0.703557
+Nested CV,e,rf,0.466387,0.70751
+Nested CV,e,rf,0.470588,0.70751
+Nested CV,e,rf,0.470588,0.711462
+Nested CV,e,rf,0.470588,0.715415
+Nested CV,e,rf,0.470588,0.719368
+Nested CV,e,rf,0.470588,0.72332
+Nested CV,e,rf,0.47479,0.731225
+Nested CV,e,rf,0.47479,0.735178
+Nested CV,e,rf,0.47479,0.73913
+Nested CV,e,rf,0.478992,0.73913
+Nested CV,e,rf,0.483193,0.73913
+Nested CV,e,rf,0.487395,0.73913
+Nested CV,e,rf,0.487395,0.743083
+Nested CV,e,rf,0.487395,0.747036
+Nested CV,e,rf,0.491597,0.747036
+Nested CV,e,rf,0.491597,0.750988
+Nested CV,e,rf,0.491597,0.754941
+Nested CV,e,rf,0.491597,0.758893
+Nested CV,e,rf,0.495798,0.758893
+Nested CV,e,rf,0.5,0.758893
+Nested CV,e,rf,0.504202,0.758893
+Nested CV,e,rf,0.504202,0.762846
+Nested CV,e,rf,0.508403,0.762846
+Nested CV,e,rf,0.512605,0.762846
+Nested CV,e,rf,0.512605,0.766798
+Nested CV,e,rf,0.512605,0.770751
+Nested CV,e,rf,0.521008,0.770751
+Nested CV,e,rf,0.521008,0.774704
+Nested CV,e,rf,0.521008,0.778656
+Nested CV,e,rf,0.52521,0.778656
+Nested CV,e,rf,0.529412,0.778656
+Nested CV,e,rf,0.533613,0.782609
+Nested CV,e,rf,0.533613,0.786561
+Nested CV,e,rf,0.537815,0.786561
+Nested CV,e,rf,0.542017,0.790514
+Nested CV,e,rf,0.546218,0.794466
+Nested CV,e,rf,0.55042,0.794466
+Nested CV,e,rf,0.554622,0.794466
+Nested CV,e,rf,0.554622,0.798419
+Nested CV,e,rf,0.558824,0.798419
+Nested CV,e,rf,0.558824,0.802372
+Nested CV,e,rf,0.558824,0.806324
+Nested CV,e,rf,0.563025,0.810277
+Nested CV,e,rf,0.567227,0.810277
+Nested CV,e,rf,0.567227,0.814229
+Nested CV,e,rf,0.571429,0.814229
+Nested CV,e,rf,0.57563,0.814229
+Nested CV,e,rf,0.579832,0.814229
+Nested CV,e,rf,0.584034,0.818182
+Nested CV,e,rf,0.584034,0.822134
+Nested CV,e,rf,0.584034,0.826087
+Nested CV,e,rf,0.588235,0.826087
+Nested CV,e,rf,0.592437,0.826087
+Nested CV,e,rf,0.596639,0.826087
+Nested CV,e,rf,0.605042,0.826087
+Nested CV,e,rf,0.605042,0.83004
+Nested CV,e,rf,0.605042,0.837945
+Nested CV,e,rf,0.609244,0.837945
+Nested CV,e,rf,0.613445,0.837945
+Nested CV,e,rf,0.613445,0.841897
+Nested CV,e,rf,0.617647,0.841897
+Nested CV,e,rf,0.621849,0.841897
+Nested CV,e,rf,0.621849,0.84585
+Nested CV,e,rf,0.621849,0.849802
+Nested CV,e,rf,0.62605,0.849802
+Nested CV,e,rf,0.62605,0.853755
+Nested CV,e,rf,0.62605,0.857708
+Nested CV,e,rf,0.62605,0.86166
+Nested CV,e,rf,0.630252,0.86166
+Nested CV,e,rf,0.634454,0.86166
+Nested CV,e,rf,0.638655,0.86166
+Nested CV,e,rf,0.642857,0.86166
+Nested CV,e,rf,0.647059,0.86166
+Nested CV,e,rf,0.647059,0.865613
+Nested CV,e,rf,0.647059,0.869565
+Nested CV,e,rf,0.647059,0.873518
+Nested CV,e,rf,0.647059,0.87747
+Nested CV,e,rf,0.651261,0.87747
+Nested CV,e,rf,0.651261,0.881423
+Nested CV,e,rf,0.655462,0.881423
+Nested CV,e,rf,0.655462,0.885375
+Nested CV,e,rf,0.659664,0.885375
+Nested CV,e,rf,0.663866,0.889328
+Nested CV,e,rf,0.668067,0.889328
+Nested CV,e,rf,0.672269,0.893281
+Nested CV,e,rf,0.672269,0.897233
+Nested CV,e,rf,0.676471,0.897233
+Nested CV,e,rf,0.680672,0.897233
+Nested CV,e,rf,0.684874,0.897233
+Nested CV,e,rf,0.684874,0.901186
+Nested CV,e,rf,0.684874,0.905138
+Nested CV,e,rf,0.689076,0.905138
+Nested CV,e,rf,0.693277,0.905138
+Nested CV,e,rf,0.697479,0.905138
+Nested CV,e,rf,0.697479,0.909091
+Nested CV,e,rf,0.701681,0.909091
+Nested CV,e,rf,0.705882,0.909091
+Nested CV,e,rf,0.710084,0.909091
+Nested CV,e,rf,0.714286,0.909091
+Nested CV,e,rf,0.718487,0.909091
+Nested CV,e,rf,0.722689,0.909091
+Nested CV,e,rf,0.726891,0.909091
+Nested CV,e,rf,0.731092,0.909091
+Nested CV,e,rf,0.735294,0.909091
+Nested CV,e,rf,0.739496,0.909091
+Nested CV,e,rf,0.743697,0.909091
+Nested CV,e,rf,0.747899,0.909091
+Nested CV,e,rf,0.752101,0.909091
+Nested CV,e,rf,0.756303,0.909091
+Nested CV,e,rf,0.760504,0.909091
+Nested CV,e,rf,0.764706,0.909091
+Nested CV,e,rf,0.768908,0.909091
+Nested CV,e,rf,0.768908,0.913043
+Nested CV,e,rf,0.768908,0.916996
+Nested CV,e,rf,0.773109,0.916996
+Nested CV,e,rf,0.773109,0.920949
+Nested CV,e,rf,0.777311,0.920949
+Nested CV,e,rf,0.781513,0.920949
+Nested CV,e,rf,0.785714,0.920949
+Nested CV,e,rf,0.789916,0.920949
+Nested CV,e,rf,0.789916,0.924901
+Nested CV,e,rf,0.789916,0.928854
+Nested CV,e,rf,0.794118,0.932806
+Nested CV,e,rf,0.794118,0.936759
+Nested CV,e,rf,0.798319,0.936759
+Nested CV,e,rf,0.798319,0.940711
+Nested CV,e,rf,0.798319,0.944664
+Nested CV,e,rf,0.802521,0.944664
+Nested CV,e,rf,0.806723,0.944664
+Nested CV,e,rf,0.810924,0.948617
+Nested CV,e,rf,0.815126,0.948617
+Nested CV,e,rf,0.819328,0.948617
+Nested CV,e,rf,0.823529,0.948617
+Nested CV,e,rf,0.827731,0.948617
+Nested CV,e,rf,0.831933,0.948617
+Nested CV,e,rf,0.831933,0.952569
+Nested CV,e,rf,0.840336,0.952569
+Nested CV,e,rf,0.844538,0.952569
+Nested CV,e,rf,0.844538,0.956522
+Nested CV,e,rf,0.848739,0.956522
+Nested CV,e,rf,0.852941,0.956522
+Nested CV,e,rf,0.857143,0.956522
+Nested CV,e,rf,0.861345,0.956522
+Nested CV,e,rf,0.865546,0.956522
+Nested CV,e,rf,0.865546,0.960474
+Nested CV,e,rf,0.869748,0.960474
+Nested CV,e,rf,0.87395,0.960474
+Nested CV,e,rf,0.878151,0.960474
+Nested CV,e,rf,0.882353,0.960474
+Nested CV,e,rf,0.886555,0.960474
+Nested CV,e,rf,0.890756,0.960474
+Nested CV,e,rf,0.894958,0.960474
+Nested CV,e,rf,0.89916,0.960474
+Nested CV,e,rf,0.89916,0.964427
+Nested CV,e,rf,0.89916,0.968379
+Nested CV,e,rf,0.89916,0.972332
+Nested CV,e,rf,0.903361,0.972332
+Nested CV,e,rf,0.907563,0.972332
+Nested CV,e,rf,0.911765,0.972332
+Nested CV,e,rf,0.915966,0.972332
+Nested CV,e,rf,0.915966,0.976285
+Nested CV,e,rf,0.920168,0.976285
+Nested CV,e,rf,0.92437,0.976285
+Nested CV,e,rf,0.928571,0.976285
+Nested CV,e,rf,0.928571,0.980237
+Nested CV,e,rf,0.932773,0.980237
+Nested CV,e,rf,0.941176,0.980237
+Nested CV,e,rf,0.945378,0.980237
+Nested CV,e,rf,0.94958,0.980237
+Nested CV,e,rf,0.953782,0.980237
+Nested CV,e,rf,0.957983,0.980237
+Nested CV,e,rf,0.962185,0.980237
+Nested CV,e,rf,0.966387,0.980237
+Nested CV,e,rf,0.970588,0.980237
+Nested CV,e,rf,0.97479,0.980237
+Nested CV,e,rf,0.978992,0.980237
+Nested CV,e,rf,0.983193,0.980237
+Nested CV,e,rf,0.987395,0.980237
+Nested CV,e,rf,0.991597,0.980237
+Nested CV,e,rf,0.991597,0.98419
+Nested CV,e,rf,0.995798,0.98419
+Nested CV,e,rf,0.995798,0.988142
+Nested CV,e,rf,1,0.988142
+Nested CV,e,rf,1,0.992095
+Nested CV,e,rf,1,0.996047
+Nested CV,e,rf,1,1
+Nested CV,e,svm,0,0
+Nested CV,e,svm,0,0.003953
+Nested CV,e,svm,0,0.007905
+Nested CV,e,svm,0,0.011858
+Nested CV,e,svm,0.004202,0.011858
+Nested CV,e,svm,0.008403,0.011858
+Nested CV,e,svm,0.012605,0.011858
+Nested CV,e,svm,0.012605,0.01581
+Nested CV,e,svm,0.012605,0.019763
+Nested CV,e,svm,0.012605,0.023715
+Nested CV,e,svm,0.012605,0.027668
+Nested CV,e,svm,0.012605,0.031621
+Nested CV,e,svm,0.012605,0.035573
+Nested CV,e,svm,0.016807,0.035573
+Nested CV,e,svm,0.016807,0.039526
+Nested CV,e,svm,0.016807,0.043478
+Nested CV,e,svm,0.016807,0.047431
+Nested CV,e,svm,0.016807,0.051383
+Nested CV,e,svm,0.016807,0.055336
+Nested CV,e,svm,0.021008,0.055336
+Nested CV,e,svm,0.021008,0.059289
+Nested CV,e,svm,0.021008,0.063241
+Nested CV,e,svm,0.021008,0.067194
+Nested CV,e,svm,0.021008,0.071146
+Nested CV,e,svm,0.021008,0.075099
+Nested CV,e,svm,0.02521,0.075099
+Nested CV,e,svm,0.029412,0.075099
+Nested CV,e,svm,0.029412,0.079051
+Nested CV,e,svm,0.029412,0.083004
+Nested CV,e,svm,0.033613,0.083004
+Nested CV,e,svm,0.033613,0.086957
+Nested CV,e,svm,0.033613,0.090909
+Nested CV,e,svm,0.037815,0.090909
+Nested CV,e,svm,0.042017,0.090909
+Nested CV,e,svm,0.046218,0.090909
+Nested CV,e,svm,0.05042,0.090909
+Nested CV,e,svm,0.05042,0.094862
+Nested CV,e,svm,0.05042,0.098814
+Nested CV,e,svm,0.05042,0.102767
+Nested CV,e,svm,0.054622,0.102767
+Nested CV,e,svm,0.058824,0.102767
+Nested CV,e,svm,0.058824,0.106719
+Nested CV,e,svm,0.058824,0.110672
+Nested CV,e,svm,0.058824,0.114625
+Nested CV,e,svm,0.058824,0.118577
+Nested CV,e,svm,0.058824,0.12253
+Nested CV,e,svm,0.058824,0.126482
+Nested CV,e,svm,0.058824,0.130435
+Nested CV,e,svm,0.058824,0.134387
+Nested CV,e,svm,0.058824,0.13834
+Nested CV,e,svm,0.058824,0.142292
+Nested CV,e,svm,0.058824,0.146245
+Nested CV,e,svm,0.058824,0.150198
+Nested CV,e,svm,0.063025,0.150198
+Nested CV,e,svm,0.063025,0.15415
+Nested CV,e,svm,0.063025,0.158103
+Nested CV,e,svm,0.063025,0.162055
+Nested CV,e,svm,0.063025,0.166008
+Nested CV,e,svm,0.063025,0.16996
+Nested CV,e,svm,0.067227,0.16996
+Nested CV,e,svm,0.067227,0.173913
+Nested CV,e,svm,0.071429,0.173913
+Nested CV,e,svm,0.07563,0.173913
+Nested CV,e,svm,0.079832,0.173913
+Nested CV,e,svm,0.079832,0.177866
+Nested CV,e,svm,0.079832,0.181818
+Nested CV,e,svm,0.079832,0.185771
+Nested CV,e,svm,0.079832,0.189723
+Nested CV,e,svm,0.079832,0.193676
+Nested CV,e,svm,0.079832,0.197628
+Nested CV,e,svm,0.084034,0.197628
+Nested CV,e,svm,0.088235,0.197628
+Nested CV,e,svm,0.092437,0.197628
+Nested CV,e,svm,0.092437,0.201581
+Nested CV,e,svm,0.092437,0.205534
+Nested CV,e,svm,0.092437,0.209486
+Nested CV,e,svm,0.096639,0.209486
+Nested CV,e,svm,0.096639,0.213439
+Nested CV,e,svm,0.10084,0.213439
+Nested CV,e,svm,0.105042,0.213439
+Nested CV,e,svm,0.105042,0.217391
+Nested CV,e,svm,0.109244,0.217391
+Nested CV,e,svm,0.109244,0.221344
+Nested CV,e,svm,0.109244,0.225296
+Nested CV,e,svm,0.113445,0.225296
+Nested CV,e,svm,0.117647,0.225296
+Nested CV,e,svm,0.117647,0.229249
+Nested CV,e,svm,0.117647,0.233202
+Nested CV,e,svm,0.117647,0.237154
+Nested CV,e,svm,0.117647,0.241107
+Nested CV,e,svm,0.117647,0.245059
+Nested CV,e,svm,0.121849,0.245059
+Nested CV,e,svm,0.121849,0.249012
+Nested CV,e,svm,0.12605,0.249012
+Nested CV,e,svm,0.130252,0.249012
+Nested CV,e,svm,0.134454,0.249012
+Nested CV,e,svm,0.134454,0.252964
+Nested CV,e,svm,0.138655,0.252964
+Nested CV,e,svm,0.142857,0.252964
+Nested CV,e,svm,0.142857,0.256917
+Nested CV,e,svm,0.142857,0.26087
+Nested CV,e,svm,0.142857,0.264822
+Nested CV,e,svm,0.142857,0.268775
+Nested CV,e,svm,0.142857,0.272727
+Nested CV,e,svm,0.147059,0.272727
+Nested CV,e,svm,0.151261,0.272727
+Nested CV,e,svm,0.151261,0.27668
+Nested CV,e,svm,0.151261,0.280632
+Nested CV,e,svm,0.151261,0.284585
+Nested CV,e,svm,0.151261,0.288538
+Nested CV,e,svm,0.151261,0.29249
+Nested CV,e,svm,0.151261,0.296443
+Nested CV,e,svm,0.151261,0.300395
+Nested CV,e,svm,0.155462,0.300395
+Nested CV,e,svm,0.155462,0.304348
+Nested CV,e,svm,0.155462,0.3083
+Nested CV,e,svm,0.155462,0.312253
+Nested CV,e,svm,0.159664,0.312253
+Nested CV,e,svm,0.163866,0.312253
+Nested CV,e,svm,0.163866,0.316206
+Nested CV,e,svm,0.168067,0.316206
+Nested CV,e,svm,0.168067,0.320158
+Nested CV,e,svm,0.172269,0.320158
+Nested CV,e,svm,0.172269,0.324111
+Nested CV,e,svm,0.172269,0.328063
+Nested CV,e,svm,0.172269,0.332016
+Nested CV,e,svm,0.172269,0.335968
+Nested CV,e,svm,0.172269,0.339921
+Nested CV,e,svm,0.172269,0.343874
+Nested CV,e,svm,0.172269,0.347826
+Nested CV,e,svm,0.172269,0.351779
+Nested CV,e,svm,0.176471,0.351779
+Nested CV,e,svm,0.176471,0.355731
+Nested CV,e,svm,0.176471,0.359684
+Nested CV,e,svm,0.176471,0.363636
+Nested CV,e,svm,0.180672,0.363636
+Nested CV,e,svm,0.180672,0.367589
+Nested CV,e,svm,0.180672,0.371542
+Nested CV,e,svm,0.180672,0.375494
+Nested CV,e,svm,0.180672,0.379447
+Nested CV,e,svm,0.180672,0.383399
+Nested CV,e,svm,0.180672,0.387352
+Nested CV,e,svm,0.180672,0.391304
+Nested CV,e,svm,0.180672,0.395257
+Nested CV,e,svm,0.180672,0.399209
+Nested CV,e,svm,0.180672,0.403162
+Nested CV,e,svm,0.180672,0.407115
+Nested CV,e,svm,0.180672,0.411067
+Nested CV,e,svm,0.180672,0.41502
+Nested CV,e,svm,0.180672,0.418972
+Nested CV,e,svm,0.180672,0.422925
+Nested CV,e,svm,0.180672,0.426877
+Nested CV,e,svm,0.184874,0.426877
+Nested CV,e,svm,0.184874,0.43083
+Nested CV,e,svm,0.184874,0.434783
+Nested CV,e,svm,0.184874,0.438735
+Nested CV,e,svm,0.184874,0.442688
+Nested CV,e,svm,0.189076,0.442688
+Nested CV,e,svm,0.193277,0.442688
+Nested CV,e,svm,0.193277,0.44664
+Nested CV,e,svm,0.193277,0.450593
+Nested CV,e,svm,0.197479,0.450593
+Nested CV,e,svm,0.201681,0.450593
+Nested CV,e,svm,0.205882,0.450593
+Nested CV,e,svm,0.205882,0.454545
+Nested CV,e,svm,0.210084,0.454545
+Nested CV,e,svm,0.210084,0.458498
+Nested CV,e,svm,0.210084,0.462451
+Nested CV,e,svm,0.210084,0.466403
+Nested CV,e,svm,0.214286,0.466403
+Nested CV,e,svm,0.214286,0.470356
+Nested CV,e,svm,0.214286,0.474308
+Nested CV,e,svm,0.214286,0.478261
+Nested CV,e,svm,0.218487,0.478261
+Nested CV,e,svm,0.222689,0.478261
+Nested CV,e,svm,0.222689,0.482213
+Nested CV,e,svm,0.226891,0.482213
+Nested CV,e,svm,0.231092,0.482213
+Nested CV,e,svm,0.235294,0.482213
+Nested CV,e,svm,0.235294,0.486166
+Nested CV,e,svm,0.235294,0.490119
+Nested CV,e,svm,0.235294,0.494071
+Nested CV,e,svm,0.235294,0.498024
+Nested CV,e,svm,0.239496,0.498024
+Nested CV,e,svm,0.239496,0.501976
+Nested CV,e,svm,0.239496,0.505929
+Nested CV,e,svm,0.239496,0.509881
+Nested CV,e,svm,0.243697,0.509881
+Nested CV,e,svm,0.243697,0.513834
+Nested CV,e,svm,0.243697,0.517787
+Nested CV,e,svm,0.247899,0.517787
+Nested CV,e,svm,0.247899,0.521739
+Nested CV,e,svm,0.247899,0.525692
+Nested CV,e,svm,0.252101,0.525692
+Nested CV,e,svm,0.252101,0.529644
+Nested CV,e,svm,0.256303,0.529644
+Nested CV,e,svm,0.256303,0.533597
+Nested CV,e,svm,0.256303,0.537549
+Nested CV,e,svm,0.260504,0.537549
+Nested CV,e,svm,0.264706,0.537549
+Nested CV,e,svm,0.268908,0.537549
+Nested CV,e,svm,0.268908,0.541502
+Nested CV,e,svm,0.268908,0.545455
+Nested CV,e,svm,0.268908,0.549407
+Nested CV,e,svm,0.268908,0.55336
+Nested CV,e,svm,0.268908,0.557312
+Nested CV,e,svm,0.268908,0.561265
+Nested CV,e,svm,0.273109,0.561265
+Nested CV,e,svm,0.277311,0.561265
+Nested CV,e,svm,0.281513,0.561265
+Nested CV,e,svm,0.281513,0.565217
+Nested CV,e,svm,0.281513,0.56917
+Nested CV,e,svm,0.285714,0.56917
+Nested CV,e,svm,0.289916,0.56917
+Nested CV,e,svm,0.294118,0.56917
+Nested CV,e,svm,0.294118,0.573123
+Nested CV,e,svm,0.294118,0.577075
+Nested CV,e,svm,0.298319,0.577075
+Nested CV,e,svm,0.302521,0.577075
+Nested CV,e,svm,0.302521,0.581028
+Nested CV,e,svm,0.302521,0.58498
+Nested CV,e,svm,0.302521,0.588933
+Nested CV,e,svm,0.302521,0.592885
+Nested CV,e,svm,0.302521,0.596838
+Nested CV,e,svm,0.302521,0.600791
+Nested CV,e,svm,0.306723,0.600791
+Nested CV,e,svm,0.306723,0.604743
+Nested CV,e,svm,0.310924,0.604743
+Nested CV,e,svm,0.315126,0.604743
+Nested CV,e,svm,0.315126,0.608696
+Nested CV,e,svm,0.315126,0.612648
+Nested CV,e,svm,0.315126,0.616601
+Nested CV,e,svm,0.319328,0.616601
+Nested CV,e,svm,0.319328,0.620553
+Nested CV,e,svm,0.323529,0.620553
+Nested CV,e,svm,0.323529,0.624506
+Nested CV,e,svm,0.327731,0.624506
+Nested CV,e,svm,0.327731,0.628458
+Nested CV,e,svm,0.331933,0.628458
+Nested CV,e,svm,0.336134,0.628458
+Nested CV,e,svm,0.340336,0.628458
+Nested CV,e,svm,0.340336,0.632411
+Nested CV,e,svm,0.340336,0.636364
+Nested CV,e,svm,0.340336,0.640316
+Nested CV,e,svm,0.340336,0.644269
+Nested CV,e,svm,0.344538,0.644269
+Nested CV,e,svm,0.348739,0.644269
+Nested CV,e,svm,0.348739,0.648221
+Nested CV,e,svm,0.348739,0.652174
+Nested CV,e,svm,0.352941,0.652174
+Nested CV,e,svm,0.357143,0.652174
+Nested CV,e,svm,0.357143,0.656126
+Nested CV,e,svm,0.361345,0.656126
+Nested CV,e,svm,0.365546,0.656126
+Nested CV,e,svm,0.369748,0.656126
+Nested CV,e,svm,0.37395,0.656126
+Nested CV,e,svm,0.378151,0.656126
+Nested CV,e,svm,0.382353,0.656126
+Nested CV,e,svm,0.382353,0.660079
+Nested CV,e,svm,0.382353,0.664032
+Nested CV,e,svm,0.382353,0.667984
+Nested CV,e,svm,0.382353,0.671937
+Nested CV,e,svm,0.382353,0.675889
+Nested CV,e,svm,0.382353,0.679842
+Nested CV,e,svm,0.382353,0.683794
+Nested CV,e,svm,0.382353,0.687747
+Nested CV,e,svm,0.382353,0.6917
+Nested CV,e,svm,0.382353,0.695652
+Nested CV,e,svm,0.386555,0.695652
+Nested CV,e,svm,0.386555,0.699605
+Nested CV,e,svm,0.390756,0.699605
+Nested CV,e,svm,0.390756,0.703557
+Nested CV,e,svm,0.394958,0.703557
+Nested CV,e,svm,0.39916,0.703557
+Nested CV,e,svm,0.403361,0.703557
+Nested CV,e,svm,0.403361,0.70751
+Nested CV,e,svm,0.407563,0.70751
+Nested CV,e,svm,0.411765,0.70751
+Nested CV,e,svm,0.411765,0.711462
+Nested CV,e,svm,0.415966,0.711462
+Nested CV,e,svm,0.420168,0.711462
+Nested CV,e,svm,0.42437,0.711462
+Nested CV,e,svm,0.428571,0.711462
+Nested CV,e,svm,0.428571,0.715415
+Nested CV,e,svm,0.428571,0.719368
+Nested CV,e,svm,0.428571,0.72332
+Nested CV,e,svm,0.432773,0.72332
+Nested CV,e,svm,0.436975,0.72332
+Nested CV,e,svm,0.436975,0.727273
+Nested CV,e,svm,0.436975,0.731225
+Nested CV,e,svm,0.441176,0.731225
+Nested CV,e,svm,0.441176,0.735178
+Nested CV,e,svm,0.445378,0.735178
+Nested CV,e,svm,0.445378,0.73913
+Nested CV,e,svm,0.44958,0.73913
+Nested CV,e,svm,0.453782,0.73913
+Nested CV,e,svm,0.453782,0.743083
+Nested CV,e,svm,0.453782,0.747036
+Nested CV,e,svm,0.453782,0.750988
+Nested CV,e,svm,0.453782,0.754941
+Nested CV,e,svm,0.457983,0.754941
+Nested CV,e,svm,0.457983,0.758893
+Nested CV,e,svm,0.457983,0.762846
+Nested CV,e,svm,0.462185,0.762846
+Nested CV,e,svm,0.462185,0.766798
+Nested CV,e,svm,0.462185,0.770751
+Nested CV,e,svm,0.462185,0.774704
+Nested CV,e,svm,0.466387,0.774704
+Nested CV,e,svm,0.466387,0.778656
+Nested CV,e,svm,0.470588,0.778656
+Nested CV,e,svm,0.470588,0.782609
+Nested CV,e,svm,0.470588,0.786561
+Nested CV,e,svm,0.47479,0.786561
+Nested CV,e,svm,0.47479,0.790514
+Nested CV,e,svm,0.478992,0.790514
+Nested CV,e,svm,0.483193,0.790514
+Nested CV,e,svm,0.483193,0.794466
+Nested CV,e,svm,0.487395,0.794466
+Nested CV,e,svm,0.487395,0.798419
+Nested CV,e,svm,0.491597,0.798419
+Nested CV,e,svm,0.495798,0.798419
+Nested CV,e,svm,0.5,0.798419
+Nested CV,e,svm,0.504202,0.798419
+Nested CV,e,svm,0.504202,0.802372
+Nested CV,e,svm,0.504202,0.806324
+Nested CV,e,svm,0.504202,0.810277
+Nested CV,e,svm,0.504202,0.814229
+Nested CV,e,svm,0.504202,0.818182
+Nested CV,e,svm,0.504202,0.822134
+Nested CV,e,svm,0.508403,0.822134
+Nested CV,e,svm,0.508403,0.826087
+Nested CV,e,svm,0.512605,0.826087
+Nested CV,e,svm,0.512605,0.83004
+Nested CV,e,svm,0.516807,0.83004
+Nested CV,e,svm,0.516807,0.833992
+Nested CV,e,svm,0.521008,0.833992
+Nested CV,e,svm,0.521008,0.837945
+Nested CV,e,svm,0.52521,0.837945
+Nested CV,e,svm,0.52521,0.841897
+Nested CV,e,svm,0.529412,0.841897
+Nested CV,e,svm,0.533613,0.841897
+Nested CV,e,svm,0.537815,0.841897
+Nested CV,e,svm,0.542017,0.841897
+Nested CV,e,svm,0.546218,0.841897
+Nested CV,e,svm,0.55042,0.841897
+Nested CV,e,svm,0.554622,0.841897
+Nested CV,e,svm,0.554622,0.84585
+Nested CV,e,svm,0.558824,0.84585
+Nested CV,e,svm,0.563025,0.84585
+Nested CV,e,svm,0.563025,0.849802
+Nested CV,e,svm,0.567227,0.849802
+Nested CV,e,svm,0.571429,0.849802
+Nested CV,e,svm,0.57563,0.849802
+Nested CV,e,svm,0.579832,0.849802
+Nested CV,e,svm,0.584034,0.849802
+Nested CV,e,svm,0.584034,0.853755
+Nested CV,e,svm,0.588235,0.853755
+Nested CV,e,svm,0.592437,0.853755
+Nested CV,e,svm,0.596639,0.853755
+Nested CV,e,svm,0.60084,0.853755
+Nested CV,e,svm,0.605042,0.853755
+Nested CV,e,svm,0.609244,0.853755
+Nested CV,e,svm,0.609244,0.857708
+Nested CV,e,svm,0.609244,0.86166
+Nested CV,e,svm,0.613445,0.86166
+Nested CV,e,svm,0.617647,0.86166
+Nested CV,e,svm,0.617647,0.865613
+Nested CV,e,svm,0.617647,0.869565
+Nested CV,e,svm,0.621849,0.869565
+Nested CV,e,svm,0.621849,0.873518
+Nested CV,e,svm,0.62605,0.873518
+Nested CV,e,svm,0.630252,0.873518
+Nested CV,e,svm,0.634454,0.873518
+Nested CV,e,svm,0.638655,0.873518
+Nested CV,e,svm,0.638655,0.87747
+Nested CV,e,svm,0.638655,0.881423
+Nested CV,e,svm,0.642857,0.881423
+Nested CV,e,svm,0.642857,0.885375
+Nested CV,e,svm,0.647059,0.885375
+Nested CV,e,svm,0.651261,0.885375
+Nested CV,e,svm,0.655462,0.885375
+Nested CV,e,svm,0.659664,0.885375
+Nested CV,e,svm,0.663866,0.885375
+Nested CV,e,svm,0.668067,0.885375
+Nested CV,e,svm,0.672269,0.885375
+Nested CV,e,svm,0.672269,0.889328
+Nested CV,e,svm,0.676471,0.889328
+Nested CV,e,svm,0.676471,0.893281
+Nested CV,e,svm,0.680672,0.893281
+Nested CV,e,svm,0.684874,0.893281
+Nested CV,e,svm,0.689076,0.893281
+Nested CV,e,svm,0.693277,0.893281
+Nested CV,e,svm,0.697479,0.893281
+Nested CV,e,svm,0.701681,0.893281
+Nested CV,e,svm,0.701681,0.897233
+Nested CV,e,svm,0.705882,0.897233
+Nested CV,e,svm,0.710084,0.897233
+Nested CV,e,svm,0.714286,0.897233
+Nested CV,e,svm,0.718487,0.897233
+Nested CV,e,svm,0.722689,0.897233
+Nested CV,e,svm,0.722689,0.901186
+Nested CV,e,svm,0.722689,0.905138
+Nested CV,e,svm,0.726891,0.905138
+Nested CV,e,svm,0.731092,0.905138
+Nested CV,e,svm,0.731092,0.909091
+Nested CV,e,svm,0.735294,0.909091
+Nested CV,e,svm,0.739496,0.909091
+Nested CV,e,svm,0.739496,0.913043
+Nested CV,e,svm,0.743697,0.913043
+Nested CV,e,svm,0.743697,0.916996
+Nested CV,e,svm,0.747899,0.916996
+Nested CV,e,svm,0.747899,0.920949
+Nested CV,e,svm,0.747899,0.924901
+Nested CV,e,svm,0.752101,0.924901
+Nested CV,e,svm,0.752101,0.928854
+Nested CV,e,svm,0.756303,0.928854
+Nested CV,e,svm,0.756303,0.932806
+Nested CV,e,svm,0.760504,0.932806
+Nested CV,e,svm,0.760504,0.936759
+Nested CV,e,svm,0.764706,0.936759
+Nested CV,e,svm,0.768908,0.936759
+Nested CV,e,svm,0.773109,0.936759
+Nested CV,e,svm,0.777311,0.936759
+Nested CV,e,svm,0.781513,0.936759
+Nested CV,e,svm,0.785714,0.936759
+Nested CV,e,svm,0.789916,0.936759
+Nested CV,e,svm,0.789916,0.940711
+Nested CV,e,svm,0.789916,0.944664
+Nested CV,e,svm,0.794118,0.944664
+Nested CV,e,svm,0.798319,0.944664
+Nested CV,e,svm,0.802521,0.944664
+Nested CV,e,svm,0.806723,0.944664
+Nested CV,e,svm,0.810924,0.944664
+Nested CV,e,svm,0.815126,0.944664
+Nested CV,e,svm,0.819328,0.944664
+Nested CV,e,svm,0.819328,0.948617
+Nested CV,e,svm,0.823529,0.948617
+Nested CV,e,svm,0.827731,0.948617
+Nested CV,e,svm,0.831933,0.948617
+Nested CV,e,svm,0.836134,0.948617
+Nested CV,e,svm,0.840336,0.948617
+Nested CV,e,svm,0.844538,0.948617
+Nested CV,e,svm,0.848739,0.948617
+Nested CV,e,svm,0.852941,0.948617
+Nested CV,e,svm,0.852941,0.952569
+Nested CV,e,svm,0.857143,0.952569
+Nested CV,e,svm,0.861345,0.952569
+Nested CV,e,svm,0.861345,0.956522
+Nested CV,e,svm,0.861345,0.960474
+Nested CV,e,svm,0.865546,0.960474
+Nested CV,e,svm,0.869748,0.960474
+Nested CV,e,svm,0.87395,0.960474
+Nested CV,e,svm,0.87395,0.964427
+Nested CV,e,svm,0.878151,0.964427
+Nested CV,e,svm,0.882353,0.964427
+Nested CV,e,svm,0.886555,0.964427
+Nested CV,e,svm,0.890756,0.964427
+Nested CV,e,svm,0.894958,0.964427
+Nested CV,e,svm,0.894958,0.968379
+Nested CV,e,svm,0.89916,0.968379
+Nested CV,e,svm,0.903361,0.968379
+Nested CV,e,svm,0.907563,0.968379
+Nested CV,e,svm,0.911765,0.968379
+Nested CV,e,svm,0.915966,0.968379
+Nested CV,e,svm,0.920168,0.968379
+Nested CV,e,svm,0.92437,0.968379
+Nested CV,e,svm,0.928571,0.968379
+Nested CV,e,svm,0.932773,0.968379
+Nested CV,e,svm,0.932773,0.972332
+Nested CV,e,svm,0.936975,0.972332
+Nested CV,e,svm,0.941176,0.972332
+Nested CV,e,svm,0.945378,0.972332
+Nested CV,e,svm,0.94958,0.972332
+Nested CV,e,svm,0.953782,0.972332
+Nested CV,e,svm,0.953782,0.976285
+Nested CV,e,svm,0.957983,0.976285
+Nested CV,e,svm,0.957983,0.980237
+Nested CV,e,svm,0.962185,0.980237
+Nested CV,e,svm,0.966387,0.980237
+Nested CV,e,svm,0.970588,0.980237
+Nested CV,e,svm,0.970588,0.98419
+Nested CV,e,svm,0.97479,0.98419
+Nested CV,e,svm,0.978992,0.98419
+Nested CV,e,svm,0.978992,0.988142
+Nested CV,e,svm,0.983193,0.988142
+Nested CV,e,svm,0.983193,0.992095
+Nested CV,e,svm,0.987395,0.992095
+Nested CV,e,svm,0.991597,0.992095
+Nested CV,e,svm,0.995798,0.992095
+Nested CV,e,svm,0.995798,0.996047
+Nested CV,e,svm,1,0.996047
+Nested CV,e,svm,1,1
+Nested CV,e,xgboost,0,0
+Nested CV,e,xgboost,0,0.003953
+Nested CV,e,xgboost,0,0.007905
+Nested CV,e,xgboost,0,0.011858
+Nested CV,e,xgboost,0.004202,0.011858
+Nested CV,e,xgboost,0.004202,0.01581
+Nested CV,e,xgboost,0.004202,0.019763
+Nested CV,e,xgboost,0.008403,0.019763
+Nested CV,e,xgboost,0.008403,0.023715
+Nested CV,e,xgboost,0.008403,0.027668
+Nested CV,e,xgboost,0.008403,0.031621
+Nested CV,e,xgboost,0.008403,0.035573
+Nested CV,e,xgboost,0.012605,0.035573
+Nested CV,e,xgboost,0.012605,0.039526
+Nested CV,e,xgboost,0.012605,0.043478
+Nested CV,e,xgboost,0.012605,0.047431
+Nested CV,e,xgboost,0.012605,0.051383
+Nested CV,e,xgboost,0.016807,0.051383
+Nested CV,e,xgboost,0.021008,0.051383
+Nested CV,e,xgboost,0.021008,0.055336
+Nested CV,e,xgboost,0.021008,0.059289
+Nested CV,e,xgboost,0.021008,0.063241
+Nested CV,e,xgboost,0.021008,0.067194
+Nested CV,e,xgboost,0.021008,0.071146
+Nested CV,e,xgboost,0.02521,0.071146
+Nested CV,e,xgboost,0.029412,0.071146
+Nested CV,e,xgboost,0.029412,0.075099
+Nested CV,e,xgboost,0.033613,0.075099
+Nested CV,e,xgboost,0.033613,0.079051
+Nested CV,e,xgboost,0.033613,0.083004
+Nested CV,e,xgboost,0.033613,0.086957
+Nested CV,e,xgboost,0.033613,0.090909
+Nested CV,e,xgboost,0.037815,0.090909
+Nested CV,e,xgboost,0.042017,0.090909
+Nested CV,e,xgboost,0.042017,0.094862
+Nested CV,e,xgboost,0.042017,0.098814
+Nested CV,e,xgboost,0.042017,0.102767
+Nested CV,e,xgboost,0.046218,0.102767
+Nested CV,e,xgboost,0.05042,0.102767
+Nested CV,e,xgboost,0.05042,0.106719
+Nested CV,e,xgboost,0.054622,0.106719
+Nested CV,e,xgboost,0.054622,0.110672
+Nested CV,e,xgboost,0.058824,0.110672
+Nested CV,e,xgboost,0.063025,0.110672
+Nested CV,e,xgboost,0.067227,0.110672
+Nested CV,e,xgboost,0.067227,0.114625
+Nested CV,e,xgboost,0.067227,0.118577
+Nested CV,e,xgboost,0.071429,0.118577
+Nested CV,e,xgboost,0.071429,0.12253
+Nested CV,e,xgboost,0.071429,0.126482
+Nested CV,e,xgboost,0.071429,0.130435
+Nested CV,e,xgboost,0.071429,0.134387
+Nested CV,e,xgboost,0.071429,0.13834
+Nested CV,e,xgboost,0.071429,0.142292
+Nested CV,e,xgboost,0.071429,0.146245
+Nested CV,e,xgboost,0.071429,0.150198
+Nested CV,e,xgboost,0.07563,0.150198
+Nested CV,e,xgboost,0.079832,0.150198
+Nested CV,e,xgboost,0.084034,0.150198
+Nested CV,e,xgboost,0.088235,0.150198
+Nested CV,e,xgboost,0.092437,0.150198
+Nested CV,e,xgboost,0.092437,0.15415
+Nested CV,e,xgboost,0.096639,0.15415
+Nested CV,e,xgboost,0.096639,0.158103
+Nested CV,e,xgboost,0.096639,0.162055
+Nested CV,e,xgboost,0.096639,0.166008
+Nested CV,e,xgboost,0.10084,0.166008
+Nested CV,e,xgboost,0.10084,0.16996
+Nested CV,e,xgboost,0.10084,0.173913
+Nested CV,e,xgboost,0.10084,0.177866
+Nested CV,e,xgboost,0.10084,0.181818
+Nested CV,e,xgboost,0.105042,0.181818
+Nested CV,e,xgboost,0.109244,0.181818
+Nested CV,e,xgboost,0.109244,0.185771
+Nested CV,e,xgboost,0.109244,0.189723
+Nested CV,e,xgboost,0.113445,0.189723
+Nested CV,e,xgboost,0.113445,0.193676
+Nested CV,e,xgboost,0.113445,0.197628
+Nested CV,e,xgboost,0.113445,0.201581
+Nested CV,e,xgboost,0.113445,0.205534
+Nested CV,e,xgboost,0.113445,0.209486
+Nested CV,e,xgboost,0.117647,0.209486
+Nested CV,e,xgboost,0.121849,0.209486
+Nested CV,e,xgboost,0.12605,0.209486
+Nested CV,e,xgboost,0.130252,0.209486
+Nested CV,e,xgboost,0.134454,0.209486
+Nested CV,e,xgboost,0.134454,0.213439
+Nested CV,e,xgboost,0.134454,0.217391
+Nested CV,e,xgboost,0.134454,0.221344
+Nested CV,e,xgboost,0.138655,0.221344
+Nested CV,e,xgboost,0.138655,0.225296
+Nested CV,e,xgboost,0.138655,0.229249
+Nested CV,e,xgboost,0.142857,0.229249
+Nested CV,e,xgboost,0.147059,0.229249
+Nested CV,e,xgboost,0.147059,0.233202
+Nested CV,e,xgboost,0.147059,0.237154
+Nested CV,e,xgboost,0.147059,0.241107
+Nested CV,e,xgboost,0.147059,0.245059
+Nested CV,e,xgboost,0.151261,0.245059
+Nested CV,e,xgboost,0.151261,0.249012
+Nested CV,e,xgboost,0.151261,0.252964
+Nested CV,e,xgboost,0.151261,0.256917
+Nested CV,e,xgboost,0.151261,0.26087
+Nested CV,e,xgboost,0.151261,0.264822
+Nested CV,e,xgboost,0.151261,0.268775
+Nested CV,e,xgboost,0.151261,0.272727
+Nested CV,e,xgboost,0.155462,0.272727
+Nested CV,e,xgboost,0.159664,0.272727
+Nested CV,e,xgboost,0.159664,0.27668
+Nested CV,e,xgboost,0.159664,0.280632
+Nested CV,e,xgboost,0.159664,0.284585
+Nested CV,e,xgboost,0.163866,0.284585
+Nested CV,e,xgboost,0.168067,0.284585
+Nested CV,e,xgboost,0.172269,0.284585
+Nested CV,e,xgboost,0.172269,0.288538
+Nested CV,e,xgboost,0.172269,0.29249
+Nested CV,e,xgboost,0.172269,0.296443
+Nested CV,e,xgboost,0.172269,0.300395
+Nested CV,e,xgboost,0.176471,0.300395
+Nested CV,e,xgboost,0.176471,0.304348
+Nested CV,e,xgboost,0.176471,0.3083
+Nested CV,e,xgboost,0.176471,0.312253
+Nested CV,e,xgboost,0.180672,0.312253
+Nested CV,e,xgboost,0.180672,0.316206
+Nested CV,e,xgboost,0.184874,0.316206
+Nested CV,e,xgboost,0.184874,0.320158
+Nested CV,e,xgboost,0.184874,0.324111
+Nested CV,e,xgboost,0.184874,0.328063
+Nested CV,e,xgboost,0.184874,0.332016
+Nested CV,e,xgboost,0.189076,0.332016
+Nested CV,e,xgboost,0.189076,0.335968
+Nested CV,e,xgboost,0.189076,0.339921
+Nested CV,e,xgboost,0.189076,0.343874
+Nested CV,e,xgboost,0.189076,0.347826
+Nested CV,e,xgboost,0.189076,0.351779
+Nested CV,e,xgboost,0.189076,0.355731
+Nested CV,e,xgboost,0.189076,0.359684
+Nested CV,e,xgboost,0.193277,0.359684
+Nested CV,e,xgboost,0.193277,0.363636
+Nested CV,e,xgboost,0.193277,0.367589
+Nested CV,e,xgboost,0.193277,0.371542
+Nested CV,e,xgboost,0.193277,0.375494
+Nested CV,e,xgboost,0.193277,0.379447
+Nested CV,e,xgboost,0.193277,0.383399
+Nested CV,e,xgboost,0.193277,0.387352
+Nested CV,e,xgboost,0.193277,0.391304
+Nested CV,e,xgboost,0.193277,0.395257
+Nested CV,e,xgboost,0.193277,0.399209
+Nested CV,e,xgboost,0.197479,0.399209
+Nested CV,e,xgboost,0.197479,0.403162
+Nested CV,e,xgboost,0.197479,0.407115
+Nested CV,e,xgboost,0.197479,0.411067
+Nested CV,e,xgboost,0.197479,0.41502
+Nested CV,e,xgboost,0.201681,0.41502
+Nested CV,e,xgboost,0.201681,0.418972
+Nested CV,e,xgboost,0.201681,0.422925
+Nested CV,e,xgboost,0.201681,0.426877
+Nested CV,e,xgboost,0.201681,0.43083
+Nested CV,e,xgboost,0.201681,0.434783
+Nested CV,e,xgboost,0.201681,0.438735
+Nested CV,e,xgboost,0.201681,0.442688
+Nested CV,e,xgboost,0.201681,0.44664
+Nested CV,e,xgboost,0.201681,0.450593
+Nested CV,e,xgboost,0.205882,0.450593
+Nested CV,e,xgboost,0.205882,0.454545
+Nested CV,e,xgboost,0.205882,0.458498
+Nested CV,e,xgboost,0.205882,0.462451
+Nested CV,e,xgboost,0.205882,0.466403
+Nested CV,e,xgboost,0.210084,0.466403
+Nested CV,e,xgboost,0.214286,0.466403
+Nested CV,e,xgboost,0.218487,0.466403
+Nested CV,e,xgboost,0.218487,0.470356
+Nested CV,e,xgboost,0.218487,0.474308
+Nested CV,e,xgboost,0.218487,0.478261
+Nested CV,e,xgboost,0.218487,0.482213
+Nested CV,e,xgboost,0.218487,0.486166
+Nested CV,e,xgboost,0.218487,0.490119
+Nested CV,e,xgboost,0.222689,0.490119
+Nested CV,e,xgboost,0.222689,0.494071
+Nested CV,e,xgboost,0.226891,0.494071
+Nested CV,e,xgboost,0.231092,0.494071
+Nested CV,e,xgboost,0.235294,0.494071
+Nested CV,e,xgboost,0.239496,0.494071
+Nested CV,e,xgboost,0.239496,0.498024
+Nested CV,e,xgboost,0.239496,0.501976
+Nested CV,e,xgboost,0.243697,0.501976
+Nested CV,e,xgboost,0.243697,0.505929
+Nested CV,e,xgboost,0.243697,0.509881
+Nested CV,e,xgboost,0.247899,0.509881
+Nested CV,e,xgboost,0.247899,0.513834
+Nested CV,e,xgboost,0.247899,0.517787
+Nested CV,e,xgboost,0.247899,0.521739
+Nested CV,e,xgboost,0.247899,0.525692
+Nested CV,e,xgboost,0.247899,0.529644
+Nested CV,e,xgboost,0.247899,0.533597
+Nested CV,e,xgboost,0.247899,0.537549
+Nested CV,e,xgboost,0.252101,0.537549
+Nested CV,e,xgboost,0.256303,0.537549
+Nested CV,e,xgboost,0.260504,0.537549
+Nested CV,e,xgboost,0.264706,0.537549
+Nested CV,e,xgboost,0.264706,0.541502
+Nested CV,e,xgboost,0.264706,0.545455
+Nested CV,e,xgboost,0.264706,0.549407
+Nested CV,e,xgboost,0.264706,0.55336
+Nested CV,e,xgboost,0.264706,0.557312
+Nested CV,e,xgboost,0.264706,0.561265
+Nested CV,e,xgboost,0.264706,0.565217
+Nested CV,e,xgboost,0.264706,0.56917
+Nested CV,e,xgboost,0.268908,0.56917
+Nested CV,e,xgboost,0.268908,0.573123
+Nested CV,e,xgboost,0.268908,0.577075
+Nested CV,e,xgboost,0.273109,0.577075
+Nested CV,e,xgboost,0.273109,0.581028
+Nested CV,e,xgboost,0.273109,0.58498
+Nested CV,e,xgboost,0.277311,0.58498
+Nested CV,e,xgboost,0.277311,0.588933
+Nested CV,e,xgboost,0.281513,0.588933
+Nested CV,e,xgboost,0.281513,0.592885
+Nested CV,e,xgboost,0.281513,0.596838
+Nested CV,e,xgboost,0.285714,0.596838
+Nested CV,e,xgboost,0.285714,0.600791
+Nested CV,e,xgboost,0.285714,0.604743
+Nested CV,e,xgboost,0.285714,0.608696
+Nested CV,e,xgboost,0.285714,0.612648
+Nested CV,e,xgboost,0.285714,0.616601
+Nested CV,e,xgboost,0.289916,0.616601
+Nested CV,e,xgboost,0.289916,0.620553
+Nested CV,e,xgboost,0.294118,0.620553
+Nested CV,e,xgboost,0.294118,0.624506
+Nested CV,e,xgboost,0.298319,0.624506
+Nested CV,e,xgboost,0.302521,0.624506
+Nested CV,e,xgboost,0.302521,0.628458
+Nested CV,e,xgboost,0.306723,0.628458
+Nested CV,e,xgboost,0.310924,0.628458
+Nested CV,e,xgboost,0.310924,0.632411
+Nested CV,e,xgboost,0.315126,0.632411
+Nested CV,e,xgboost,0.319328,0.632411
+Nested CV,e,xgboost,0.319328,0.636364
+Nested CV,e,xgboost,0.323529,0.636364
+Nested CV,e,xgboost,0.327731,0.636364
+Nested CV,e,xgboost,0.327731,0.640316
+Nested CV,e,xgboost,0.327731,0.644269
+Nested CV,e,xgboost,0.327731,0.648221
+Nested CV,e,xgboost,0.331933,0.648221
+Nested CV,e,xgboost,0.331933,0.652174
+Nested CV,e,xgboost,0.336134,0.652174
+Nested CV,e,xgboost,0.340336,0.652174
+Nested CV,e,xgboost,0.344538,0.652174
+Nested CV,e,xgboost,0.348739,0.652174
+Nested CV,e,xgboost,0.352941,0.652174
+Nested CV,e,xgboost,0.357143,0.652174
+Nested CV,e,xgboost,0.361345,0.652174
+Nested CV,e,xgboost,0.361345,0.656126
+Nested CV,e,xgboost,0.361345,0.660079
+Nested CV,e,xgboost,0.361345,0.664032
+Nested CV,e,xgboost,0.365546,0.664032
+Nested CV,e,xgboost,0.365546,0.667984
+Nested CV,e,xgboost,0.369748,0.667984
+Nested CV,e,xgboost,0.37395,0.667984
+Nested CV,e,xgboost,0.37395,0.671937
+Nested CV,e,xgboost,0.378151,0.671937
+Nested CV,e,xgboost,0.378151,0.675889
+Nested CV,e,xgboost,0.382353,0.675889
+Nested CV,e,xgboost,0.382353,0.679842
+Nested CV,e,xgboost,0.382353,0.683794
+Nested CV,e,xgboost,0.386555,0.683794
+Nested CV,e,xgboost,0.390756,0.683794
+Nested CV,e,xgboost,0.390756,0.687747
+Nested CV,e,xgboost,0.390756,0.6917
+Nested CV,e,xgboost,0.394958,0.6917
+Nested CV,e,xgboost,0.394958,0.695652
+Nested CV,e,xgboost,0.39916,0.695652
+Nested CV,e,xgboost,0.403361,0.695652
+Nested CV,e,xgboost,0.407563,0.695652
+Nested CV,e,xgboost,0.407563,0.699605
+Nested CV,e,xgboost,0.407563,0.703557
+Nested CV,e,xgboost,0.407563,0.70751
+Nested CV,e,xgboost,0.407563,0.711462
+Nested CV,e,xgboost,0.411765,0.711462
+Nested CV,e,xgboost,0.415966,0.711462
+Nested CV,e,xgboost,0.420168,0.711462
+Nested CV,e,xgboost,0.420168,0.715415
+Nested CV,e,xgboost,0.42437,0.715415
+Nested CV,e,xgboost,0.42437,0.719368
+Nested CV,e,xgboost,0.42437,0.72332
+Nested CV,e,xgboost,0.42437,0.727273
+Nested CV,e,xgboost,0.42437,0.731225
+Nested CV,e,xgboost,0.42437,0.735178
+Nested CV,e,xgboost,0.42437,0.73913
+Nested CV,e,xgboost,0.428571,0.73913
+Nested CV,e,xgboost,0.432773,0.73913
+Nested CV,e,xgboost,0.436975,0.73913
+Nested CV,e,xgboost,0.441176,0.73913
+Nested CV,e,xgboost,0.441176,0.743083
+Nested CV,e,xgboost,0.445378,0.743083
+Nested CV,e,xgboost,0.44958,0.743083
+Nested CV,e,xgboost,0.44958,0.747036
+Nested CV,e,xgboost,0.44958,0.750988
+Nested CV,e,xgboost,0.453782,0.750988
+Nested CV,e,xgboost,0.453782,0.754941
+Nested CV,e,xgboost,0.457983,0.754941
+Nested CV,e,xgboost,0.457983,0.758893
+Nested CV,e,xgboost,0.462185,0.758893
+Nested CV,e,xgboost,0.466387,0.758893
+Nested CV,e,xgboost,0.466387,0.762846
+Nested CV,e,xgboost,0.466387,0.766798
+Nested CV,e,xgboost,0.466387,0.770751
+Nested CV,e,xgboost,0.470588,0.770751
+Nested CV,e,xgboost,0.47479,0.770751
+Nested CV,e,xgboost,0.478992,0.770751
+Nested CV,e,xgboost,0.483193,0.770751
+Nested CV,e,xgboost,0.483193,0.774704
+Nested CV,e,xgboost,0.483193,0.778656
+Nested CV,e,xgboost,0.487395,0.778656
+Nested CV,e,xgboost,0.491597,0.778656
+Nested CV,e,xgboost,0.495798,0.778656
+Nested CV,e,xgboost,0.495798,0.782609
+Nested CV,e,xgboost,0.5,0.782609
+Nested CV,e,xgboost,0.504202,0.782609
+Nested CV,e,xgboost,0.504202,0.786561
+Nested CV,e,xgboost,0.508403,0.786561
+Nested CV,e,xgboost,0.508403,0.790514
+Nested CV,e,xgboost,0.512605,0.790514
+Nested CV,e,xgboost,0.516807,0.790514
+Nested CV,e,xgboost,0.516807,0.794466
+Nested CV,e,xgboost,0.521008,0.794466
+Nested CV,e,xgboost,0.521008,0.798419
+Nested CV,e,xgboost,0.52521,0.798419
+Nested CV,e,xgboost,0.52521,0.802372
+Nested CV,e,xgboost,0.52521,0.806324
+Nested CV,e,xgboost,0.52521,0.810277
+Nested CV,e,xgboost,0.529412,0.810277
+Nested CV,e,xgboost,0.533613,0.810277
+Nested CV,e,xgboost,0.537815,0.810277
+Nested CV,e,xgboost,0.542017,0.810277
+Nested CV,e,xgboost,0.546218,0.810277
+Nested CV,e,xgboost,0.55042,0.810277
+Nested CV,e,xgboost,0.554622,0.810277
+Nested CV,e,xgboost,0.554622,0.814229
+Nested CV,e,xgboost,0.554622,0.818182
+Nested CV,e,xgboost,0.558824,0.818182
+Nested CV,e,xgboost,0.563025,0.818182
+Nested CV,e,xgboost,0.567227,0.818182
+Nested CV,e,xgboost,0.571429,0.818182
+Nested CV,e,xgboost,0.571429,0.822134
+Nested CV,e,xgboost,0.57563,0.822134
+Nested CV,e,xgboost,0.57563,0.826087
+Nested CV,e,xgboost,0.57563,0.83004
+Nested CV,e,xgboost,0.57563,0.833992
+Nested CV,e,xgboost,0.579832,0.833992
+Nested CV,e,xgboost,0.584034,0.833992
+Nested CV,e,xgboost,0.588235,0.833992
+Nested CV,e,xgboost,0.592437,0.833992
+Nested CV,e,xgboost,0.592437,0.837945
+Nested CV,e,xgboost,0.596639,0.837945
+Nested CV,e,xgboost,0.60084,0.837945
+Nested CV,e,xgboost,0.605042,0.837945
+Nested CV,e,xgboost,0.609244,0.837945
+Nested CV,e,xgboost,0.609244,0.841897
+Nested CV,e,xgboost,0.613445,0.841897
+Nested CV,e,xgboost,0.617647,0.841897
+Nested CV,e,xgboost,0.621849,0.841897
+Nested CV,e,xgboost,0.62605,0.841897
+Nested CV,e,xgboost,0.630252,0.841897
+Nested CV,e,xgboost,0.634454,0.841897
+Nested CV,e,xgboost,0.638655,0.841897
+Nested CV,e,xgboost,0.642857,0.841897
+Nested CV,e,xgboost,0.642857,0.84585
+Nested CV,e,xgboost,0.642857,0.849802
+Nested CV,e,xgboost,0.647059,0.849802
+Nested CV,e,xgboost,0.651261,0.849802
+Nested CV,e,xgboost,0.651261,0.853755
+Nested CV,e,xgboost,0.655462,0.853755
+Nested CV,e,xgboost,0.659664,0.853755
+Nested CV,e,xgboost,0.663866,0.853755
+Nested CV,e,xgboost,0.668067,0.853755
+Nested CV,e,xgboost,0.672269,0.853755
+Nested CV,e,xgboost,0.672269,0.857708
+Nested CV,e,xgboost,0.672269,0.86166
+Nested CV,e,xgboost,0.676471,0.86166
+Nested CV,e,xgboost,0.680672,0.86166
+Nested CV,e,xgboost,0.684874,0.86166
+Nested CV,e,xgboost,0.689076,0.86166
+Nested CV,e,xgboost,0.689076,0.865613
+Nested CV,e,xgboost,0.693277,0.865613
+Nested CV,e,xgboost,0.693277,0.869565
+Nested CV,e,xgboost,0.693277,0.873518
+Nested CV,e,xgboost,0.697479,0.873518
+Nested CV,e,xgboost,0.697479,0.87747
+Nested CV,e,xgboost,0.697479,0.881423
+Nested CV,e,xgboost,0.701681,0.881423
+Nested CV,e,xgboost,0.701681,0.885375
+Nested CV,e,xgboost,0.705882,0.885375
+Nested CV,e,xgboost,0.710084,0.885375
+Nested CV,e,xgboost,0.714286,0.885375
+Nested CV,e,xgboost,0.718487,0.885375
+Nested CV,e,xgboost,0.722689,0.885375
+Nested CV,e,xgboost,0.726891,0.885375
+Nested CV,e,xgboost,0.726891,0.889328
+Nested CV,e,xgboost,0.731092,0.889328
+Nested CV,e,xgboost,0.731092,0.893281
+Nested CV,e,xgboost,0.731092,0.897233
+Nested CV,e,xgboost,0.735294,0.897233
+Nested CV,e,xgboost,0.735294,0.901186
+Nested CV,e,xgboost,0.739496,0.901186
+Nested CV,e,xgboost,0.739496,0.905138
+Nested CV,e,xgboost,0.739496,0.909091
+Nested CV,e,xgboost,0.739496,0.913043
+Nested CV,e,xgboost,0.743697,0.913043
+Nested CV,e,xgboost,0.747899,0.913043
+Nested CV,e,xgboost,0.752101,0.913043
+Nested CV,e,xgboost,0.756303,0.913043
+Nested CV,e,xgboost,0.760504,0.913043
+Nested CV,e,xgboost,0.760504,0.916996
+Nested CV,e,xgboost,0.764706,0.916996
+Nested CV,e,xgboost,0.764706,0.920949
+Nested CV,e,xgboost,0.764706,0.924901
+Nested CV,e,xgboost,0.764706,0.928854
+Nested CV,e,xgboost,0.768908,0.928854
+Nested CV,e,xgboost,0.773109,0.928854
+Nested CV,e,xgboost,0.773109,0.932806
+Nested CV,e,xgboost,0.773109,0.936759
+Nested CV,e,xgboost,0.777311,0.936759
+Nested CV,e,xgboost,0.781513,0.936759
+Nested CV,e,xgboost,0.785714,0.936759
+Nested CV,e,xgboost,0.789916,0.936759
+Nested CV,e,xgboost,0.794118,0.936759
+Nested CV,e,xgboost,0.798319,0.936759
+Nested CV,e,xgboost,0.802521,0.936759
+Nested CV,e,xgboost,0.806723,0.936759
+Nested CV,e,xgboost,0.810924,0.936759
+Nested CV,e,xgboost,0.815126,0.936759
+Nested CV,e,xgboost,0.819328,0.936759
+Nested CV,e,xgboost,0.823529,0.936759
+Nested CV,e,xgboost,0.827731,0.936759
+Nested CV,e,xgboost,0.831933,0.936759
+Nested CV,e,xgboost,0.836134,0.936759
+Nested CV,e,xgboost,0.836134,0.940711
+Nested CV,e,xgboost,0.840336,0.940711
+Nested CV,e,xgboost,0.844538,0.940711
+Nested CV,e,xgboost,0.848739,0.940711
+Nested CV,e,xgboost,0.848739,0.944664
+Nested CV,e,xgboost,0.852941,0.944664
+Nested CV,e,xgboost,0.857143,0.944664
+Nested CV,e,xgboost,0.861345,0.944664
+Nested CV,e,xgboost,0.865546,0.944664
+Nested CV,e,xgboost,0.869748,0.944664
+Nested CV,e,xgboost,0.869748,0.948617
+Nested CV,e,xgboost,0.87395,0.948617
+Nested CV,e,xgboost,0.87395,0.952569
+Nested CV,e,xgboost,0.878151,0.952569
+Nested CV,e,xgboost,0.878151,0.956522
+Nested CV,e,xgboost,0.882353,0.956522
+Nested CV,e,xgboost,0.882353,0.960474
+Nested CV,e,xgboost,0.886555,0.960474
+Nested CV,e,xgboost,0.890756,0.960474
+Nested CV,e,xgboost,0.894958,0.960474
+Nested CV,e,xgboost,0.89916,0.960474
+Nested CV,e,xgboost,0.89916,0.964427
+Nested CV,e,xgboost,0.903361,0.964427
+Nested CV,e,xgboost,0.907563,0.964427
+Nested CV,e,xgboost,0.907563,0.968379
+Nested CV,e,xgboost,0.911765,0.968379
+Nested CV,e,xgboost,0.915966,0.968379
+Nested CV,e,xgboost,0.915966,0.972332
+Nested CV,e,xgboost,0.915966,0.976285
+Nested CV,e,xgboost,0.920168,0.976285
+Nested CV,e,xgboost,0.92437,0.976285
+Nested CV,e,xgboost,0.928571,0.976285
+Nested CV,e,xgboost,0.932773,0.976285
+Nested CV,e,xgboost,0.932773,0.980237
+Nested CV,e,xgboost,0.936975,0.980237
+Nested CV,e,xgboost,0.941176,0.980237
+Nested CV,e,xgboost,0.945378,0.980237
+Nested CV,e,xgboost,0.94958,0.980237
+Nested CV,e,xgboost,0.953782,0.980237
+Nested CV,e,xgboost,0.953782,0.98419
+Nested CV,e,xgboost,0.957983,0.98419
+Nested CV,e,xgboost,0.962185,0.98419
+Nested CV,e,xgboost,0.966387,0.98419
+Nested CV,e,xgboost,0.970588,0.98419
+Nested CV,e,xgboost,0.97479,0.98419
+Nested CV,e,xgboost,0.97479,0.988142
+Nested CV,e,xgboost,0.97479,0.992095
+Nested CV,e,xgboost,0.978992,0.992095
+Nested CV,e,xgboost,0.983193,0.992095
+Nested CV,e,xgboost,0.987395,0.992095
+Nested CV,e,xgboost,0.987395,0.996047
+Nested CV,e,xgboost,0.987395,1
+Nested CV,e,xgboost,0.991597,1
+Nested CV,e,xgboost,0.995798,1
+Nested CV,e,xgboost,1,1
+Nested CV,e,ann,0,0
+Nested CV,e,ann,0.004202,0
+Nested CV,e,ann,0.008403,0
+Nested CV,e,ann,0.008403,0.003953
+Nested CV,e,ann,0.012605,0.003953
+Nested CV,e,ann,0.016807,0.003953
+Nested CV,e,ann,0.016807,0.007905
+Nested CV,e,ann,0.021008,0.007905
+Nested CV,e,ann,0.02521,0.007905
+Nested CV,e,ann,0.02521,0.011858
+Nested CV,e,ann,0.02521,0.01581
+Nested CV,e,ann,0.029412,0.01581
+Nested CV,e,ann,0.029412,0.019763
+Nested CV,e,ann,0.029412,0.023715
+Nested CV,e,ann,0.029412,0.027668
+Nested CV,e,ann,0.033613,0.027668
+Nested CV,e,ann,0.037815,0.027668
+Nested CV,e,ann,0.037815,0.031621
+Nested CV,e,ann,0.042017,0.031621
+Nested CV,e,ann,0.046218,0.031621
+Nested CV,e,ann,0.046218,0.035573
+Nested CV,e,ann,0.046218,0.039526
+Nested CV,e,ann,0.046218,0.043478
+Nested CV,e,ann,0.046218,0.047431
+Nested CV,e,ann,0.05042,0.047431
+Nested CV,e,ann,0.054622,0.047431
+Nested CV,e,ann,0.058824,0.047431
+Nested CV,e,ann,0.058824,0.051383
+Nested CV,e,ann,0.058824,0.055336
+Nested CV,e,ann,0.058824,0.059289
+Nested CV,e,ann,0.058824,0.063241
+Nested CV,e,ann,0.058824,0.067194
+Nested CV,e,ann,0.063025,0.067194
+Nested CV,e,ann,0.063025,0.071146
+Nested CV,e,ann,0.063025,0.075099
+Nested CV,e,ann,0.063025,0.079051
+Nested CV,e,ann,0.067227,0.079051
+Nested CV,e,ann,0.071429,0.079051
+Nested CV,e,ann,0.071429,0.083004
+Nested CV,e,ann,0.07563,0.083004
+Nested CV,e,ann,0.07563,0.086957
+Nested CV,e,ann,0.07563,0.090909
+Nested CV,e,ann,0.07563,0.094862
+Nested CV,e,ann,0.07563,0.098814
+Nested CV,e,ann,0.07563,0.102767
+Nested CV,e,ann,0.07563,0.106719
+Nested CV,e,ann,0.07563,0.110672
+Nested CV,e,ann,0.07563,0.114625
+Nested CV,e,ann,0.079832,0.114625
+Nested CV,e,ann,0.079832,0.118577
+Nested CV,e,ann,0.079832,0.12253
+Nested CV,e,ann,0.084034,0.12253
+Nested CV,e,ann,0.084034,0.126482
+Nested CV,e,ann,0.084034,0.130435
+Nested CV,e,ann,0.088235,0.130435
+Nested CV,e,ann,0.092437,0.130435
+Nested CV,e,ann,0.092437,0.134387
+Nested CV,e,ann,0.092437,0.13834
+Nested CV,e,ann,0.092437,0.142292
+Nested CV,e,ann,0.096639,0.142292
+Nested CV,e,ann,0.096639,0.146245
+Nested CV,e,ann,0.096639,0.150198
+Nested CV,e,ann,0.096639,0.15415
+Nested CV,e,ann,0.096639,0.158103
+Nested CV,e,ann,0.096639,0.162055
+Nested CV,e,ann,0.096639,0.166008
+Nested CV,e,ann,0.096639,0.16996
+Nested CV,e,ann,0.096639,0.173913
+Nested CV,e,ann,0.096639,0.177866
+Nested CV,e,ann,0.096639,0.181818
+Nested CV,e,ann,0.096639,0.185771
+Nested CV,e,ann,0.10084,0.185771
+Nested CV,e,ann,0.10084,0.189723
+Nested CV,e,ann,0.10084,0.193676
+Nested CV,e,ann,0.10084,0.197628
+Nested CV,e,ann,0.10084,0.201581
+Nested CV,e,ann,0.10084,0.205534
+Nested CV,e,ann,0.10084,0.209486
+Nested CV,e,ann,0.10084,0.213439
+Nested CV,e,ann,0.105042,0.213439
+Nested CV,e,ann,0.105042,0.217391
+Nested CV,e,ann,0.105042,0.221344
+Nested CV,e,ann,0.109244,0.221344
+Nested CV,e,ann,0.113445,0.221344
+Nested CV,e,ann,0.113445,0.225296
+Nested CV,e,ann,0.113445,0.229249
+Nested CV,e,ann,0.113445,0.233202
+Nested CV,e,ann,0.113445,0.237154
+Nested CV,e,ann,0.113445,0.241107
+Nested CV,e,ann,0.113445,0.245059
+Nested CV,e,ann,0.117647,0.245059
+Nested CV,e,ann,0.117647,0.249012
+Nested CV,e,ann,0.117647,0.252964
+Nested CV,e,ann,0.117647,0.256917
+Nested CV,e,ann,0.117647,0.26087
+Nested CV,e,ann,0.117647,0.264822
+Nested CV,e,ann,0.117647,0.268775
+Nested CV,e,ann,0.117647,0.272727
+Nested CV,e,ann,0.117647,0.27668
+Nested CV,e,ann,0.117647,0.280632
+Nested CV,e,ann,0.117647,0.284585
+Nested CV,e,ann,0.121849,0.284585
+Nested CV,e,ann,0.121849,0.288538
+Nested CV,e,ann,0.121849,0.29249
+Nested CV,e,ann,0.121849,0.296443
+Nested CV,e,ann,0.12605,0.296443
+Nested CV,e,ann,0.12605,0.300395
+Nested CV,e,ann,0.12605,0.304348
+Nested CV,e,ann,0.130252,0.304348
+Nested CV,e,ann,0.134454,0.304348
+Nested CV,e,ann,0.134454,0.3083
+Nested CV,e,ann,0.134454,0.312253
+Nested CV,e,ann,0.138655,0.312253
+Nested CV,e,ann,0.138655,0.316206
+Nested CV,e,ann,0.138655,0.320158
+Nested CV,e,ann,0.142857,0.320158
+Nested CV,e,ann,0.142857,0.324111
+Nested CV,e,ann,0.147059,0.324111
+Nested CV,e,ann,0.151261,0.324111
+Nested CV,e,ann,0.151261,0.328063
+Nested CV,e,ann,0.151261,0.332016
+Nested CV,e,ann,0.155462,0.332016
+Nested CV,e,ann,0.155462,0.335968
+Nested CV,e,ann,0.155462,0.339921
+Nested CV,e,ann,0.155462,0.343874
+Nested CV,e,ann,0.155462,0.347826
+Nested CV,e,ann,0.159664,0.347826
+Nested CV,e,ann,0.159664,0.351779
+Nested CV,e,ann,0.159664,0.355731
+Nested CV,e,ann,0.159664,0.359684
+Nested CV,e,ann,0.159664,0.363636
+Nested CV,e,ann,0.163866,0.363636
+Nested CV,e,ann,0.163866,0.367589
+Nested CV,e,ann,0.163866,0.371542
+Nested CV,e,ann,0.163866,0.375494
+Nested CV,e,ann,0.168067,0.375494
+Nested CV,e,ann,0.168067,0.379447
+Nested CV,e,ann,0.168067,0.383399
+Nested CV,e,ann,0.168067,0.387352
+Nested CV,e,ann,0.168067,0.391304
+Nested CV,e,ann,0.168067,0.395257
+Nested CV,e,ann,0.172269,0.395257
+Nested CV,e,ann,0.172269,0.399209
+Nested CV,e,ann,0.176471,0.399209
+Nested CV,e,ann,0.180672,0.399209
+Nested CV,e,ann,0.184874,0.399209
+Nested CV,e,ann,0.184874,0.403162
+Nested CV,e,ann,0.184874,0.407115
+Nested CV,e,ann,0.184874,0.411067
+Nested CV,e,ann,0.189076,0.411067
+Nested CV,e,ann,0.189076,0.41502
+Nested CV,e,ann,0.193277,0.41502
+Nested CV,e,ann,0.193277,0.418972
+Nested CV,e,ann,0.193277,0.422925
+Nested CV,e,ann,0.193277,0.426877
+Nested CV,e,ann,0.193277,0.43083
+Nested CV,e,ann,0.193277,0.434783
+Nested CV,e,ann,0.193277,0.438735
+Nested CV,e,ann,0.193277,0.442688
+Nested CV,e,ann,0.193277,0.44664
+Nested CV,e,ann,0.193277,0.450593
+Nested CV,e,ann,0.193277,0.454545
+Nested CV,e,ann,0.193277,0.458498
+Nested CV,e,ann,0.193277,0.462451
+Nested CV,e,ann,0.197479,0.462451
+Nested CV,e,ann,0.201681,0.462451
+Nested CV,e,ann,0.205882,0.462451
+Nested CV,e,ann,0.210084,0.462451
+Nested CV,e,ann,0.210084,0.466403
+Nested CV,e,ann,0.214286,0.466403
+Nested CV,e,ann,0.214286,0.470356
+Nested CV,e,ann,0.214286,0.474308
+Nested CV,e,ann,0.214286,0.478261
+Nested CV,e,ann,0.214286,0.482213
+Nested CV,e,ann,0.214286,0.486166
+Nested CV,e,ann,0.218487,0.486166
+Nested CV,e,ann,0.222689,0.486166
+Nested CV,e,ann,0.226891,0.486166
+Nested CV,e,ann,0.226891,0.490119
+Nested CV,e,ann,0.231092,0.490119
+Nested CV,e,ann,0.235294,0.490119
+Nested CV,e,ann,0.235294,0.494071
+Nested CV,e,ann,0.239496,0.494071
+Nested CV,e,ann,0.239496,0.498024
+Nested CV,e,ann,0.239496,0.501976
+Nested CV,e,ann,0.243697,0.501976
+Nested CV,e,ann,0.243697,0.505929
+Nested CV,e,ann,0.243697,0.509881
+Nested CV,e,ann,0.247899,0.509881
+Nested CV,e,ann,0.247899,0.513834
+Nested CV,e,ann,0.252101,0.513834
+Nested CV,e,ann,0.256303,0.513834
+Nested CV,e,ann,0.256303,0.517787
+Nested CV,e,ann,0.256303,0.521739
+Nested CV,e,ann,0.260504,0.521739
+Nested CV,e,ann,0.260504,0.525692
+Nested CV,e,ann,0.264706,0.525692
+Nested CV,e,ann,0.268908,0.525692
+Nested CV,e,ann,0.268908,0.529644
+Nested CV,e,ann,0.268908,0.533597
+Nested CV,e,ann,0.268908,0.537549
+Nested CV,e,ann,0.273109,0.537549
+Nested CV,e,ann,0.273109,0.541502
+Nested CV,e,ann,0.273109,0.545455
+Nested CV,e,ann,0.273109,0.549407
+Nested CV,e,ann,0.277311,0.549407
+Nested CV,e,ann,0.277311,0.55336
+Nested CV,e,ann,0.281513,0.55336
+Nested CV,e,ann,0.285714,0.55336
+Nested CV,e,ann,0.285714,0.557312
+Nested CV,e,ann,0.285714,0.561265
+Nested CV,e,ann,0.285714,0.565217
+Nested CV,e,ann,0.285714,0.56917
+Nested CV,e,ann,0.285714,0.573123
+Nested CV,e,ann,0.285714,0.577075
+Nested CV,e,ann,0.285714,0.581028
+Nested CV,e,ann,0.285714,0.58498
+Nested CV,e,ann,0.285714,0.588933
+Nested CV,e,ann,0.285714,0.592885
+Nested CV,e,ann,0.289916,0.592885
+Nested CV,e,ann,0.294118,0.592885
+Nested CV,e,ann,0.298319,0.592885
+Nested CV,e,ann,0.298319,0.596838
+Nested CV,e,ann,0.298319,0.600791
+Nested CV,e,ann,0.302521,0.600791
+Nested CV,e,ann,0.306723,0.600791
+Nested CV,e,ann,0.310924,0.600791
+Nested CV,e,ann,0.315126,0.600791
+Nested CV,e,ann,0.315126,0.604743
+Nested CV,e,ann,0.315126,0.608696
+Nested CV,e,ann,0.315126,0.612648
+Nested CV,e,ann,0.319328,0.612648
+Nested CV,e,ann,0.323529,0.612648
+Nested CV,e,ann,0.323529,0.616601
+Nested CV,e,ann,0.327731,0.616601
+Nested CV,e,ann,0.331933,0.616601
+Nested CV,e,ann,0.331933,0.620553
+Nested CV,e,ann,0.331933,0.624506
+Nested CV,e,ann,0.336134,0.624506
+Nested CV,e,ann,0.336134,0.628458
+Nested CV,e,ann,0.336134,0.632411
+Nested CV,e,ann,0.340336,0.632411
+Nested CV,e,ann,0.344538,0.632411
+Nested CV,e,ann,0.344538,0.636364
+Nested CV,e,ann,0.344538,0.640316
+Nested CV,e,ann,0.344538,0.644269
+Nested CV,e,ann,0.344538,0.648221
+Nested CV,e,ann,0.348739,0.648221
+Nested CV,e,ann,0.352941,0.648221
+Nested CV,e,ann,0.352941,0.652174
+Nested CV,e,ann,0.352941,0.656126
+Nested CV,e,ann,0.352941,0.660079
+Nested CV,e,ann,0.357143,0.660079
+Nested CV,e,ann,0.357143,0.664032
+Nested CV,e,ann,0.361345,0.664032
+Nested CV,e,ann,0.365546,0.664032
+Nested CV,e,ann,0.369748,0.664032
+Nested CV,e,ann,0.37395,0.664032
+Nested CV,e,ann,0.378151,0.664032
+Nested CV,e,ann,0.382353,0.664032
+Nested CV,e,ann,0.382353,0.667984
+Nested CV,e,ann,0.382353,0.671937
+Nested CV,e,ann,0.382353,0.675889
+Nested CV,e,ann,0.386555,0.675889
+Nested CV,e,ann,0.386555,0.679842
+Nested CV,e,ann,0.390756,0.679842
+Nested CV,e,ann,0.394958,0.679842
+Nested CV,e,ann,0.394958,0.683794
+Nested CV,e,ann,0.394958,0.687747
+Nested CV,e,ann,0.39916,0.687747
+Nested CV,e,ann,0.39916,0.6917
+Nested CV,e,ann,0.403361,0.6917
+Nested CV,e,ann,0.403361,0.695652
+Nested CV,e,ann,0.403361,0.699605
+Nested CV,e,ann,0.407563,0.699605
+Nested CV,e,ann,0.411765,0.699605
+Nested CV,e,ann,0.411765,0.703557
+Nested CV,e,ann,0.411765,0.70751
+Nested CV,e,ann,0.415966,0.70751
+Nested CV,e,ann,0.415966,0.711462
+Nested CV,e,ann,0.420168,0.711462
+Nested CV,e,ann,0.42437,0.711462
+Nested CV,e,ann,0.428571,0.711462
+Nested CV,e,ann,0.428571,0.715415
+Nested CV,e,ann,0.428571,0.719368
+Nested CV,e,ann,0.432773,0.719368
+Nested CV,e,ann,0.436975,0.719368
+Nested CV,e,ann,0.441176,0.719368
+Nested CV,e,ann,0.445378,0.719368
+Nested CV,e,ann,0.445378,0.72332
+Nested CV,e,ann,0.445378,0.727273
+Nested CV,e,ann,0.445378,0.731225
+Nested CV,e,ann,0.44958,0.731225
+Nested CV,e,ann,0.453782,0.731225
+Nested CV,e,ann,0.457983,0.731225
+Nested CV,e,ann,0.462185,0.731225
+Nested CV,e,ann,0.462185,0.735178
+Nested CV,e,ann,0.466387,0.735178
+Nested CV,e,ann,0.470588,0.735178
+Nested CV,e,ann,0.470588,0.73913
+Nested CV,e,ann,0.47479,0.73913
+Nested CV,e,ann,0.478992,0.73913
+Nested CV,e,ann,0.478992,0.743083
+Nested CV,e,ann,0.478992,0.747036
+Nested CV,e,ann,0.483193,0.747036
+Nested CV,e,ann,0.483193,0.750988
+Nested CV,e,ann,0.483193,0.754941
+Nested CV,e,ann,0.483193,0.758893
+Nested CV,e,ann,0.487395,0.758893
+Nested CV,e,ann,0.491597,0.758893
+Nested CV,e,ann,0.495798,0.758893
+Nested CV,e,ann,0.5,0.758893
+Nested CV,e,ann,0.5,0.762846
+Nested CV,e,ann,0.504202,0.762846
+Nested CV,e,ann,0.504202,0.766798
+Nested CV,e,ann,0.504202,0.770751
+Nested CV,e,ann,0.504202,0.774704
+Nested CV,e,ann,0.504202,0.778656
+Nested CV,e,ann,0.504202,0.782609
+Nested CV,e,ann,0.504202,0.786561
+Nested CV,e,ann,0.508403,0.786561
+Nested CV,e,ann,0.508403,0.790514
+Nested CV,e,ann,0.512605,0.790514
+Nested CV,e,ann,0.512605,0.794466
+Nested CV,e,ann,0.512605,0.798419
+Nested CV,e,ann,0.516807,0.798419
+Nested CV,e,ann,0.521008,0.798419
+Nested CV,e,ann,0.521008,0.802372
+Nested CV,e,ann,0.52521,0.802372
+Nested CV,e,ann,0.52521,0.806324
+Nested CV,e,ann,0.52521,0.810277
+Nested CV,e,ann,0.52521,0.814229
+Nested CV,e,ann,0.529412,0.814229
+Nested CV,e,ann,0.533613,0.814229
+Nested CV,e,ann,0.537815,0.814229
+Nested CV,e,ann,0.542017,0.814229
+Nested CV,e,ann,0.542017,0.818182
+Nested CV,e,ann,0.542017,0.822134
+Nested CV,e,ann,0.542017,0.826087
+Nested CV,e,ann,0.542017,0.83004
+Nested CV,e,ann,0.546218,0.83004
+Nested CV,e,ann,0.55042,0.83004
+Nested CV,e,ann,0.554622,0.83004
+Nested CV,e,ann,0.558824,0.83004
+Nested CV,e,ann,0.558824,0.833992
+Nested CV,e,ann,0.563025,0.833992
+Nested CV,e,ann,0.567227,0.833992
+Nested CV,e,ann,0.567227,0.837945
+Nested CV,e,ann,0.567227,0.841897
+Nested CV,e,ann,0.571429,0.841897
+Nested CV,e,ann,0.571429,0.84585
+Nested CV,e,ann,0.57563,0.84585
+Nested CV,e,ann,0.579832,0.84585
+Nested CV,e,ann,0.584034,0.84585
+Nested CV,e,ann,0.588235,0.84585
+Nested CV,e,ann,0.588235,0.849802
+Nested CV,e,ann,0.592437,0.849802
+Nested CV,e,ann,0.596639,0.849802
+Nested CV,e,ann,0.60084,0.849802
+Nested CV,e,ann,0.605042,0.849802
+Nested CV,e,ann,0.609244,0.849802
+Nested CV,e,ann,0.613445,0.849802
+Nested CV,e,ann,0.613445,0.853755
+Nested CV,e,ann,0.617647,0.853755
+Nested CV,e,ann,0.617647,0.857708
+Nested CV,e,ann,0.621849,0.857708
+Nested CV,e,ann,0.62605,0.857708
+Nested CV,e,ann,0.62605,0.86166
+Nested CV,e,ann,0.630252,0.86166
+Nested CV,e,ann,0.634454,0.86166
+Nested CV,e,ann,0.634454,0.865613
+Nested CV,e,ann,0.638655,0.865613
+Nested CV,e,ann,0.638655,0.869565
+Nested CV,e,ann,0.638655,0.873518
+Nested CV,e,ann,0.642857,0.873518
+Nested CV,e,ann,0.642857,0.87747
+Nested CV,e,ann,0.647059,0.87747
+Nested CV,e,ann,0.647059,0.881423
+Nested CV,e,ann,0.651261,0.881423
+Nested CV,e,ann,0.651261,0.885375
+Nested CV,e,ann,0.655462,0.885375
+Nested CV,e,ann,0.659664,0.885375
+Nested CV,e,ann,0.663866,0.885375
+Nested CV,e,ann,0.668067,0.885375
+Nested CV,e,ann,0.668067,0.889328
+Nested CV,e,ann,0.672269,0.889328
+Nested CV,e,ann,0.676471,0.889328
+Nested CV,e,ann,0.676471,0.893281
+Nested CV,e,ann,0.680672,0.893281
+Nested CV,e,ann,0.680672,0.897233
+Nested CV,e,ann,0.680672,0.901186
+Nested CV,e,ann,0.680672,0.905138
+Nested CV,e,ann,0.684874,0.905138
+Nested CV,e,ann,0.689076,0.905138
+Nested CV,e,ann,0.693277,0.905138
+Nested CV,e,ann,0.697479,0.905138
+Nested CV,e,ann,0.701681,0.905138
+Nested CV,e,ann,0.705882,0.905138
+Nested CV,e,ann,0.710084,0.905138
+Nested CV,e,ann,0.710084,0.909091
+Nested CV,e,ann,0.714286,0.909091
+Nested CV,e,ann,0.718487,0.909091
+Nested CV,e,ann,0.722689,0.909091
+Nested CV,e,ann,0.726891,0.909091
+Nested CV,e,ann,0.731092,0.909091
+Nested CV,e,ann,0.735294,0.909091
+Nested CV,e,ann,0.735294,0.913043
+Nested CV,e,ann,0.735294,0.916996
+Nested CV,e,ann,0.739496,0.916996
+Nested CV,e,ann,0.743697,0.916996
+Nested CV,e,ann,0.743697,0.920949
+Nested CV,e,ann,0.743697,0.924901
+Nested CV,e,ann,0.747899,0.924901
+Nested CV,e,ann,0.747899,0.928854
+Nested CV,e,ann,0.752101,0.928854
+Nested CV,e,ann,0.756303,0.928854
+Nested CV,e,ann,0.756303,0.932806
+Nested CV,e,ann,0.760504,0.932806
+Nested CV,e,ann,0.760504,0.936759
+Nested CV,e,ann,0.764706,0.936759
+Nested CV,e,ann,0.764706,0.940711
+Nested CV,e,ann,0.768908,0.940711
+Nested CV,e,ann,0.768908,0.944664
+Nested CV,e,ann,0.773109,0.944664
+Nested CV,e,ann,0.777311,0.944664
+Nested CV,e,ann,0.777311,0.948617
+Nested CV,e,ann,0.781513,0.948617
+Nested CV,e,ann,0.785714,0.948617
+Nested CV,e,ann,0.785714,0.952569
+Nested CV,e,ann,0.789916,0.952569
+Nested CV,e,ann,0.794118,0.952569
+Nested CV,e,ann,0.798319,0.952569
+Nested CV,e,ann,0.802521,0.952569
+Nested CV,e,ann,0.806723,0.952569
+Nested CV,e,ann,0.810924,0.952569
+Nested CV,e,ann,0.815126,0.952569
+Nested CV,e,ann,0.819328,0.952569
+Nested CV,e,ann,0.819328,0.956522
+Nested CV,e,ann,0.823529,0.956522
+Nested CV,e,ann,0.827731,0.956522
+Nested CV,e,ann,0.831933,0.956522
+Nested CV,e,ann,0.836134,0.956522
+Nested CV,e,ann,0.840336,0.956522
+Nested CV,e,ann,0.844538,0.956522
+Nested CV,e,ann,0.848739,0.956522
+Nested CV,e,ann,0.852941,0.956522
+Nested CV,e,ann,0.857143,0.956522
+Nested CV,e,ann,0.857143,0.960474
+Nested CV,e,ann,0.861345,0.960474
+Nested CV,e,ann,0.861345,0.964427
+Nested CV,e,ann,0.865546,0.964427
+Nested CV,e,ann,0.865546,0.968379
+Nested CV,e,ann,0.869748,0.968379
+Nested CV,e,ann,0.87395,0.968379
+Nested CV,e,ann,0.878151,0.968379
+Nested CV,e,ann,0.882353,0.968379
+Nested CV,e,ann,0.886555,0.968379
+Nested CV,e,ann,0.890756,0.968379
+Nested CV,e,ann,0.894958,0.968379
+Nested CV,e,ann,0.89916,0.968379
+Nested CV,e,ann,0.903361,0.968379
+Nested CV,e,ann,0.907563,0.968379
+Nested CV,e,ann,0.907563,0.972332
+Nested CV,e,ann,0.911765,0.972332
+Nested CV,e,ann,0.911765,0.976285
+Nested CV,e,ann,0.911765,0.980237
+Nested CV,e,ann,0.915966,0.980237
+Nested CV,e,ann,0.920168,0.980237
+Nested CV,e,ann,0.92437,0.980237
+Nested CV,e,ann,0.928571,0.980237
+Nested CV,e,ann,0.932773,0.980237
+Nested CV,e,ann,0.936975,0.980237
+Nested CV,e,ann,0.941176,0.980237
+Nested CV,e,ann,0.945378,0.980237
+Nested CV,e,ann,0.94958,0.980237
+Nested CV,e,ann,0.953782,0.980237
+Nested CV,e,ann,0.957983,0.980237
+Nested CV,e,ann,0.962185,0.980237
+Nested CV,e,ann,0.966387,0.980237
+Nested CV,e,ann,0.970588,0.980237
+Nested CV,e,ann,0.970588,0.98419
+Nested CV,e,ann,0.97479,0.98419
+Nested CV,e,ann,0.978992,0.98419
+Nested CV,e,ann,0.978992,0.988142
+Nested CV,e,ann,0.983193,0.988142
+Nested CV,e,ann,0.987395,0.988142
+Nested CV,e,ann,0.987395,0.992095
+Nested CV,e,ann,0.991597,0.992095
+Nested CV,e,ann,0.991597,0.996047
+Nested CV,e,ann,0.991597,1
+Nested CV,e,ann,0.995798,1
+Nested CV,e,ann,1,1
+Nested CV,e,knn,0,0
+Nested CV,e,knn,0,0.003953
+Nested CV,e,knn,0.004202,0.003953
+Nested CV,e,knn,0.004202,0.007905
+Nested CV,e,knn,0.004202,0.011858
+Nested CV,e,knn,0.004202,0.01581
+Nested CV,e,knn,0.004202,0.019763
+Nested CV,e,knn,0.004202,0.023715
+Nested CV,e,knn,0.004202,0.027668
+Nested CV,e,knn,0.004202,0.031621
+Nested CV,e,knn,0.004202,0.035573
+Nested CV,e,knn,0.008403,0.035573
+Nested CV,e,knn,0.008403,0.039526
+Nested CV,e,knn,0.008403,0.043478
+Nested CV,e,knn,0.008403,0.047431
+Nested CV,e,knn,0.012605,0.047431
+Nested CV,e,knn,0.012605,0.051383
+Nested CV,e,knn,0.016807,0.051383
+Nested CV,e,knn,0.021008,0.051383
+Nested CV,e,knn,0.02521,0.051383
+Nested CV,e,knn,0.029412,0.051383
+Nested CV,e,knn,0.029412,0.055336
+Nested CV,e,knn,0.029412,0.059289
+Nested CV,e,knn,0.033613,0.059289
+Nested CV,e,knn,0.037815,0.059289
+Nested CV,e,knn,0.042017,0.059289
+Nested CV,e,knn,0.042017,0.063241
+Nested CV,e,knn,0.042017,0.067194
+Nested CV,e,knn,0.042017,0.071146
+Nested CV,e,knn,0.042017,0.075099
+Nested CV,e,knn,0.042017,0.079051
+Nested CV,e,knn,0.042017,0.083004
+Nested CV,e,knn,0.042017,0.086957
+Nested CV,e,knn,0.042017,0.090909
+Nested CV,e,knn,0.042017,0.094862
+Nested CV,e,knn,0.042017,0.098814
+Nested CV,e,knn,0.042017,0.102767
+Nested CV,e,knn,0.042017,0.106719
+Nested CV,e,knn,0.042017,0.110672
+Nested CV,e,knn,0.046218,0.110672
+Nested CV,e,knn,0.046218,0.114625
+Nested CV,e,knn,0.046218,0.118577
+Nested CV,e,knn,0.046218,0.12253
+Nested CV,e,knn,0.046218,0.126482
+Nested CV,e,knn,0.05042,0.126482
+Nested CV,e,knn,0.05042,0.130435
+Nested CV,e,knn,0.054622,0.130435
+Nested CV,e,knn,0.054622,0.134387
+Nested CV,e,knn,0.054622,0.13834
+Nested CV,e,knn,0.054622,0.142292
+Nested CV,e,knn,0.054622,0.146245
+Nested CV,e,knn,0.058824,0.146245
+Nested CV,e,knn,0.063025,0.146245
+Nested CV,e,knn,0.063025,0.150198
+Nested CV,e,knn,0.067227,0.150198
+Nested CV,e,knn,0.071429,0.150198
+Nested CV,e,knn,0.071429,0.15415
+Nested CV,e,knn,0.071429,0.158103
+Nested CV,e,knn,0.07563,0.158103
+Nested CV,e,knn,0.07563,0.162055
+Nested CV,e,knn,0.07563,0.166008
+Nested CV,e,knn,0.07563,0.16996
+Nested CV,e,knn,0.07563,0.173913
+Nested CV,e,knn,0.07563,0.177866
+Nested CV,e,knn,0.079832,0.177866
+Nested CV,e,knn,0.084034,0.177866
+Nested CV,e,knn,0.088235,0.177866
+Nested CV,e,knn,0.088235,0.181818
+Nested CV,e,knn,0.088235,0.185771
+Nested CV,e,knn,0.088235,0.189723
+Nested CV,e,knn,0.092437,0.189723
+Nested CV,e,knn,0.092437,0.193676
+Nested CV,e,knn,0.092437,0.197628
+Nested CV,e,knn,0.092437,0.201581
+Nested CV,e,knn,0.092437,0.205534
+Nested CV,e,knn,0.096639,0.205534
+Nested CV,e,knn,0.10084,0.205534
+Nested CV,e,knn,0.10084,0.209486
+Nested CV,e,knn,0.10084,0.213439
+Nested CV,e,knn,0.10084,0.217391
+Nested CV,e,knn,0.10084,0.221344
+Nested CV,e,knn,0.10084,0.225296
+Nested CV,e,knn,0.10084,0.229249
+Nested CV,e,knn,0.10084,0.233202
+Nested CV,e,knn,0.10084,0.237154
+Nested CV,e,knn,0.10084,0.241107
+Nested CV,e,knn,0.10084,0.245059
+Nested CV,e,knn,0.10084,0.249012
+Nested CV,e,knn,0.10084,0.252964
+Nested CV,e,knn,0.105042,0.252964
+Nested CV,e,knn,0.105042,0.256917
+Nested CV,e,knn,0.105042,0.26087
+Nested CV,e,knn,0.105042,0.264822
+Nested CV,e,knn,0.109244,0.264822
+Nested CV,e,knn,0.113445,0.264822
+Nested CV,e,knn,0.113445,0.268775
+Nested CV,e,knn,0.117647,0.268775
+Nested CV,e,knn,0.117647,0.272727
+Nested CV,e,knn,0.121849,0.272727
+Nested CV,e,knn,0.121849,0.27668
+Nested CV,e,knn,0.121849,0.280632
+Nested CV,e,knn,0.12605,0.280632
+Nested CV,e,knn,0.12605,0.284585
+Nested CV,e,knn,0.12605,0.288538
+Nested CV,e,knn,0.12605,0.29249
+Nested CV,e,knn,0.130252,0.29249
+Nested CV,e,knn,0.134454,0.29249
+Nested CV,e,knn,0.138655,0.29249
+Nested CV,e,knn,0.138655,0.296443
+Nested CV,e,knn,0.142857,0.296443
+Nested CV,e,knn,0.142857,0.300395
+Nested CV,e,knn,0.142857,0.304348
+Nested CV,e,knn,0.147059,0.304348
+Nested CV,e,knn,0.147059,0.3083
+Nested CV,e,knn,0.151261,0.3083
+Nested CV,e,knn,0.155462,0.3083
+Nested CV,e,knn,0.159664,0.3083
+Nested CV,e,knn,0.163866,0.3083
+Nested CV,e,knn,0.168067,0.3083
+Nested CV,e,knn,0.168067,0.312253
+Nested CV,e,knn,0.168067,0.320158
+Nested CV,e,knn,0.168067,0.324111
+Nested CV,e,knn,0.168067,0.328063
+Nested CV,e,knn,0.168067,0.332016
+Nested CV,e,knn,0.168067,0.335968
+Nested CV,e,knn,0.172269,0.335968
+Nested CV,e,knn,0.172269,0.339921
+Nested CV,e,knn,0.172269,0.343874
+Nested CV,e,knn,0.172269,0.347826
+Nested CV,e,knn,0.172269,0.351779
+Nested CV,e,knn,0.172269,0.355731
+Nested CV,e,knn,0.176471,0.355731
+Nested CV,e,knn,0.176471,0.359684
+Nested CV,e,knn,0.176471,0.363636
+Nested CV,e,knn,0.180672,0.363636
+Nested CV,e,knn,0.180672,0.367589
+Nested CV,e,knn,0.180672,0.371542
+Nested CV,e,knn,0.184874,0.371542
+Nested CV,e,knn,0.184874,0.375494
+Nested CV,e,knn,0.184874,0.379447
+Nested CV,e,knn,0.184874,0.383399
+Nested CV,e,knn,0.184874,0.387352
+Nested CV,e,knn,0.189076,0.387352
+Nested CV,e,knn,0.193277,0.387352
+Nested CV,e,knn,0.193277,0.391304
+Nested CV,e,knn,0.193277,0.395257
+Nested CV,e,knn,0.193277,0.399209
+Nested CV,e,knn,0.193277,0.403162
+Nested CV,e,knn,0.193277,0.407115
+Nested CV,e,knn,0.193277,0.411067
+Nested CV,e,knn,0.193277,0.41502
+Nested CV,e,knn,0.193277,0.422925
+Nested CV,e,knn,0.193277,0.426877
+Nested CV,e,knn,0.193277,0.43083
+Nested CV,e,knn,0.197479,0.43083
+Nested CV,e,knn,0.201681,0.43083
+Nested CV,e,knn,0.205882,0.43083
+Nested CV,e,knn,0.205882,0.434783
+Nested CV,e,knn,0.205882,0.438735
+Nested CV,e,knn,0.205882,0.442688
+Nested CV,e,knn,0.205882,0.44664
+Nested CV,e,knn,0.210084,0.44664
+Nested CV,e,knn,0.210084,0.450593
+Nested CV,e,knn,0.210084,0.454545
+Nested CV,e,knn,0.210084,0.458498
+Nested CV,e,knn,0.210084,0.462451
+Nested CV,e,knn,0.210084,0.466403
+Nested CV,e,knn,0.210084,0.470356
+Nested CV,e,knn,0.210084,0.474308
+Nested CV,e,knn,0.210084,0.478261
+Nested CV,e,knn,0.214286,0.478261
+Nested CV,e,knn,0.218487,0.478261
+Nested CV,e,knn,0.222689,0.478261
+Nested CV,e,knn,0.222689,0.482213
+Nested CV,e,knn,0.222689,0.486166
+Nested CV,e,knn,0.222689,0.490119
+Nested CV,e,knn,0.226891,0.490119
+Nested CV,e,knn,0.231092,0.490119
+Nested CV,e,knn,0.235294,0.490119
+Nested CV,e,knn,0.239496,0.490119
+Nested CV,e,knn,0.243697,0.490119
+Nested CV,e,knn,0.243697,0.494071
+Nested CV,e,knn,0.247899,0.494071
+Nested CV,e,knn,0.247899,0.498024
+Nested CV,e,knn,0.247899,0.501976
+Nested CV,e,knn,0.247899,0.505929
+Nested CV,e,knn,0.247899,0.509881
+Nested CV,e,knn,0.247899,0.513834
+Nested CV,e,knn,0.247899,0.517787
+Nested CV,e,knn,0.252101,0.517787
+Nested CV,e,knn,0.252101,0.521739
+Nested CV,e,knn,0.252101,0.525692
+Nested CV,e,knn,0.256303,0.525692
+Nested CV,e,knn,0.256303,0.529644
+Nested CV,e,knn,0.256303,0.533597
+Nested CV,e,knn,0.260504,0.533597
+Nested CV,e,knn,0.260504,0.537549
+Nested CV,e,knn,0.260504,0.541502
+Nested CV,e,knn,0.264706,0.541502
+Nested CV,e,knn,0.264706,0.545455
+Nested CV,e,knn,0.264706,0.549407
+Nested CV,e,knn,0.268908,0.549407
+Nested CV,e,knn,0.268908,0.55336
+Nested CV,e,knn,0.268908,0.557312
+Nested CV,e,knn,0.268908,0.561265
+Nested CV,e,knn,0.273109,0.561265
+Nested CV,e,knn,0.277311,0.561265
+Nested CV,e,knn,0.281513,0.561265
+Nested CV,e,knn,0.281513,0.565217
+Nested CV,e,knn,0.281513,0.56917
+Nested CV,e,knn,0.285714,0.56917
+Nested CV,e,knn,0.289916,0.56917
+Nested CV,e,knn,0.289916,0.573123
+Nested CV,e,knn,0.294118,0.573123
+Nested CV,e,knn,0.294118,0.577075
+Nested CV,e,knn,0.298319,0.577075
+Nested CV,e,knn,0.298319,0.581028
+Nested CV,e,knn,0.302521,0.581028
+Nested CV,e,knn,0.302521,0.58498
+Nested CV,e,knn,0.306723,0.58498
+Nested CV,e,knn,0.310924,0.58498
+Nested CV,e,knn,0.310924,0.588933
+Nested CV,e,knn,0.315126,0.588933
+Nested CV,e,knn,0.319328,0.588933
+Nested CV,e,knn,0.319328,0.592885
+Nested CV,e,knn,0.323529,0.592885
+Nested CV,e,knn,0.323529,0.596838
+Nested CV,e,knn,0.327731,0.596838
+Nested CV,e,knn,0.327731,0.600791
+Nested CV,e,knn,0.327731,0.604743
+Nested CV,e,knn,0.331933,0.604743
+Nested CV,e,knn,0.331933,0.608696
+Nested CV,e,knn,0.336134,0.608696
+Nested CV,e,knn,0.340336,0.608696
+Nested CV,e,knn,0.340336,0.612648
+Nested CV,e,knn,0.340336,0.616601
+Nested CV,e,knn,0.340336,0.620553
+Nested CV,e,knn,0.340336,0.624506
+Nested CV,e,knn,0.344538,0.624506
+Nested CV,e,knn,0.344538,0.628458
+Nested CV,e,knn,0.348739,0.628458
+Nested CV,e,knn,0.352941,0.628458
+Nested CV,e,knn,0.357143,0.628458
+Nested CV,e,knn,0.361345,0.628458
+Nested CV,e,knn,0.361345,0.632411
+Nested CV,e,knn,0.361345,0.636364
+Nested CV,e,knn,0.361345,0.640316
+Nested CV,e,knn,0.361345,0.644269
+Nested CV,e,knn,0.361345,0.648221
+Nested CV,e,knn,0.361345,0.652174
+Nested CV,e,knn,0.365546,0.652174
+Nested CV,e,knn,0.365546,0.656126
+Nested CV,e,knn,0.365546,0.660079
+Nested CV,e,knn,0.369748,0.660079
+Nested CV,e,knn,0.369748,0.664032
+Nested CV,e,knn,0.369748,0.667984
+Nested CV,e,knn,0.369748,0.671937
+Nested CV,e,knn,0.369748,0.675889
+Nested CV,e,knn,0.37395,0.675889
+Nested CV,e,knn,0.378151,0.675889
+Nested CV,e,knn,0.378151,0.679842
+Nested CV,e,knn,0.382353,0.679842
+Nested CV,e,knn,0.386555,0.679842
+Nested CV,e,knn,0.390756,0.679842
+Nested CV,e,knn,0.394958,0.679842
+Nested CV,e,knn,0.394958,0.683794
+Nested CV,e,knn,0.394958,0.687747
+Nested CV,e,knn,0.394958,0.6917
+Nested CV,e,knn,0.39916,0.6917
+Nested CV,e,knn,0.403361,0.6917
+Nested CV,e,knn,0.403361,0.695652
+Nested CV,e,knn,0.407563,0.695652
+Nested CV,e,knn,0.407563,0.699605
+Nested CV,e,knn,0.411765,0.699605
+Nested CV,e,knn,0.411765,0.703557
+Nested CV,e,knn,0.415966,0.703557
+Nested CV,e,knn,0.420168,0.703557
+Nested CV,e,knn,0.420168,0.70751
+Nested CV,e,knn,0.420168,0.711462
+Nested CV,e,knn,0.420168,0.715415
+Nested CV,e,knn,0.420168,0.719368
+Nested CV,e,knn,0.420168,0.72332
+Nested CV,e,knn,0.420168,0.727273
+Nested CV,e,knn,0.42437,0.727273
+Nested CV,e,knn,0.428571,0.727273
+Nested CV,e,knn,0.428571,0.731225
+Nested CV,e,knn,0.432773,0.731225
+Nested CV,e,knn,0.432773,0.735178
+Nested CV,e,knn,0.436975,0.735178
+Nested CV,e,knn,0.436975,0.73913
+Nested CV,e,knn,0.441176,0.73913
+Nested CV,e,knn,0.441176,0.743083
+Nested CV,e,knn,0.445378,0.743083
+Nested CV,e,knn,0.445378,0.747036
+Nested CV,e,knn,0.44958,0.747036
+Nested CV,e,knn,0.44958,0.750988
+Nested CV,e,knn,0.453782,0.750988
+Nested CV,e,knn,0.453782,0.754941
+Nested CV,e,knn,0.457983,0.754941
+Nested CV,e,knn,0.457983,0.758893
+Nested CV,e,knn,0.457983,0.762846
+Nested CV,e,knn,0.462185,0.762846
+Nested CV,e,knn,0.462185,0.766798
+Nested CV,e,knn,0.462185,0.770751
+Nested CV,e,knn,0.466387,0.770751
+Nested CV,e,knn,0.470588,0.770751
+Nested CV,e,knn,0.470588,0.774704
+Nested CV,e,knn,0.47479,0.774704
+Nested CV,e,knn,0.478992,0.774704
+Nested CV,e,knn,0.483193,0.774704
+Nested CV,e,knn,0.487395,0.774704
+Nested CV,e,knn,0.491597,0.774704
+Nested CV,e,knn,0.495798,0.774704
+Nested CV,e,knn,0.5,0.774704
+Nested CV,e,knn,0.5,0.778656
+Nested CV,e,knn,0.504202,0.778656
+Nested CV,e,knn,0.504202,0.782609
+Nested CV,e,knn,0.508403,0.782609
+Nested CV,e,knn,0.512605,0.782609
+Nested CV,e,knn,0.516807,0.782609
+Nested CV,e,knn,0.516807,0.786561
+Nested CV,e,knn,0.521008,0.786561
+Nested CV,e,knn,0.521008,0.790514
+Nested CV,e,knn,0.52521,0.790514
+Nested CV,e,knn,0.529412,0.790514
+Nested CV,e,knn,0.533613,0.790514
+Nested CV,e,knn,0.533613,0.794466
+Nested CV,e,knn,0.537815,0.794466
+Nested CV,e,knn,0.542017,0.794466
+Nested CV,e,knn,0.546218,0.794466
+Nested CV,e,knn,0.55042,0.794466
+Nested CV,e,knn,0.554622,0.794466
+Nested CV,e,knn,0.554622,0.798419
+Nested CV,e,knn,0.554622,0.802372
+Nested CV,e,knn,0.558824,0.802372
+Nested CV,e,knn,0.558824,0.806324
+Nested CV,e,knn,0.558824,0.810277
+Nested CV,e,knn,0.563025,0.810277
+Nested CV,e,knn,0.567227,0.810277
+Nested CV,e,knn,0.567227,0.814229
+Nested CV,e,knn,0.567227,0.818182
+Nested CV,e,knn,0.571429,0.818182
+Nested CV,e,knn,0.57563,0.818182
+Nested CV,e,knn,0.579832,0.818182
+Nested CV,e,knn,0.579832,0.822134
+Nested CV,e,knn,0.584034,0.822134
+Nested CV,e,knn,0.584034,0.826087
+Nested CV,e,knn,0.588235,0.826087
+Nested CV,e,knn,0.592437,0.826087
+Nested CV,e,knn,0.596639,0.826087
+Nested CV,e,knn,0.60084,0.826087
+Nested CV,e,knn,0.605042,0.826087
+Nested CV,e,knn,0.609244,0.826087
+Nested CV,e,knn,0.613445,0.826087
+Nested CV,e,knn,0.617647,0.826087
+Nested CV,e,knn,0.621849,0.826087
+Nested CV,e,knn,0.621849,0.83004
+Nested CV,e,knn,0.621849,0.833992
+Nested CV,e,knn,0.62605,0.833992
+Nested CV,e,knn,0.630252,0.833992
+Nested CV,e,knn,0.634454,0.833992
+Nested CV,e,knn,0.638655,0.833992
+Nested CV,e,knn,0.638655,0.837945
+Nested CV,e,knn,0.638655,0.841897
+Nested CV,e,knn,0.642857,0.841897
+Nested CV,e,knn,0.642857,0.84585
+Nested CV,e,knn,0.642857,0.849802
+Nested CV,e,knn,0.647059,0.849802
+Nested CV,e,knn,0.647059,0.853755
+Nested CV,e,knn,0.651261,0.853755
+Nested CV,e,knn,0.655462,0.853755
+Nested CV,e,knn,0.655462,0.857708
+Nested CV,e,knn,0.655462,0.86166
+Nested CV,e,knn,0.655462,0.865613
+Nested CV,e,knn,0.655462,0.869565
+Nested CV,e,knn,0.659664,0.869565
+Nested CV,e,knn,0.663866,0.869565
+Nested CV,e,knn,0.668067,0.869565
+Nested CV,e,knn,0.672269,0.869565
+Nested CV,e,knn,0.672269,0.873518
+Nested CV,e,knn,0.672269,0.87747
+Nested CV,e,knn,0.676471,0.87747
+Nested CV,e,knn,0.680672,0.87747
+Nested CV,e,knn,0.684874,0.87747
+Nested CV,e,knn,0.689076,0.87747
+Nested CV,e,knn,0.693277,0.87747
+Nested CV,e,knn,0.697479,0.87747
+Nested CV,e,knn,0.701681,0.87747
+Nested CV,e,knn,0.705882,0.87747
+Nested CV,e,knn,0.710084,0.87747
+Nested CV,e,knn,0.710084,0.881423
+Nested CV,e,knn,0.714286,0.881423
+Nested CV,e,knn,0.718487,0.881423
+Nested CV,e,knn,0.722689,0.881423
+Nested CV,e,knn,0.722689,0.885375
+Nested CV,e,knn,0.726891,0.885375
+Nested CV,e,knn,0.731092,0.885375
+Nested CV,e,knn,0.731092,0.889328
+Nested CV,e,knn,0.735294,0.889328
+Nested CV,e,knn,0.739496,0.889328
+Nested CV,e,knn,0.743697,0.889328
+Nested CV,e,knn,0.747899,0.889328
+Nested CV,e,knn,0.747899,0.893281
+Nested CV,e,knn,0.752101,0.893281
+Nested CV,e,knn,0.756303,0.893281
+Nested CV,e,knn,0.756303,0.897233
+Nested CV,e,knn,0.760504,0.897233
+Nested CV,e,knn,0.764706,0.897233
+Nested CV,e,knn,0.768908,0.897233
+Nested CV,e,knn,0.768908,0.901186
+Nested CV,e,knn,0.773109,0.901186
+Nested CV,e,knn,0.773109,0.905138
+Nested CV,e,knn,0.773109,0.909091
+Nested CV,e,knn,0.777311,0.909091
+Nested CV,e,knn,0.777311,0.913043
+Nested CV,e,knn,0.781513,0.913043
+Nested CV,e,knn,0.785714,0.913043
+Nested CV,e,knn,0.789916,0.913043
+Nested CV,e,knn,0.794118,0.913043
+Nested CV,e,knn,0.798319,0.913043
+Nested CV,e,knn,0.798319,0.916996
+Nested CV,e,knn,0.798319,0.920949
+Nested CV,e,knn,0.802521,0.920949
+Nested CV,e,knn,0.806723,0.920949
+Nested CV,e,knn,0.810924,0.920949
+Nested CV,e,knn,0.810924,0.924901
+Nested CV,e,knn,0.810924,0.928854
+Nested CV,e,knn,0.810924,0.932806
+Nested CV,e,knn,0.810924,0.936759
+Nested CV,e,knn,0.810924,0.940711
+Nested CV,e,knn,0.815126,0.940711
+Nested CV,e,knn,0.815126,0.944664
+Nested CV,e,knn,0.815126,0.948617
+Nested CV,e,knn,0.815126,0.952569
+Nested CV,e,knn,0.819328,0.952569
+Nested CV,e,knn,0.823529,0.952569
+Nested CV,e,knn,0.823529,0.956522
+Nested CV,e,knn,0.827731,0.956522
+Nested CV,e,knn,0.831933,0.956522
+Nested CV,e,knn,0.836134,0.956522
+Nested CV,e,knn,0.840336,0.956522
+Nested CV,e,knn,0.840336,0.960474
+Nested CV,e,knn,0.844538,0.960474
+Nested CV,e,knn,0.848739,0.960474
+Nested CV,e,knn,0.852941,0.960474
+Nested CV,e,knn,0.852941,0.964427
+Nested CV,e,knn,0.852941,0.968379
+Nested CV,e,knn,0.852941,0.972332
+Nested CV,e,knn,0.857143,0.972332
+Nested CV,e,knn,0.861345,0.972332
+Nested CV,e,knn,0.865546,0.972332
+Nested CV,e,knn,0.865546,0.976285
+Nested CV,e,knn,0.869748,0.976285
+Nested CV,e,knn,0.869748,0.980237
+Nested CV,e,knn,0.87395,0.980237
+Nested CV,e,knn,0.878151,0.980237
+Nested CV,e,knn,0.882353,0.980237
+Nested CV,e,knn,0.886555,0.980237
+Nested CV,e,knn,0.890756,0.980237
+Nested CV,e,knn,0.890756,0.98419
+Nested CV,e,knn,0.894958,0.98419
+Nested CV,e,knn,0.89916,0.98419
+Nested CV,e,knn,0.903361,0.98419
+Nested CV,e,knn,0.903361,0.988142
+Nested CV,e,knn,0.907563,0.988142
+Nested CV,e,knn,0.911765,0.988142
+Nested CV,e,knn,0.915966,0.988142
+Nested CV,e,knn,0.920168,0.988142
+Nested CV,e,knn,0.92437,0.988142
+Nested CV,e,knn,0.928571,0.988142
+Nested CV,e,knn,0.932773,0.988142
+Nested CV,e,knn,0.936975,0.988142
+Nested CV,e,knn,0.941176,0.988142
+Nested CV,e,knn,0.945378,0.988142
+Nested CV,e,knn,0.94958,0.988142
+Nested CV,e,knn,0.953782,0.988142
+Nested CV,e,knn,0.957983,0.988142
+Nested CV,e,knn,0.962185,0.988142
+Nested CV,e,knn,0.966387,0.988142
+Nested CV,e,knn,0.970588,0.988142
+Nested CV,e,knn,0.97479,0.988142
+Nested CV,e,knn,0.97479,0.992095
+Nested CV,e,knn,0.978992,0.992095
+Nested CV,e,knn,0.983193,0.992095
+Nested CV,e,knn,0.987395,0.992095
+Nested CV,e,knn,0.991597,0.992095
+Nested CV,e,knn,0.995798,0.992095
+Nested CV,e,knn,1,0.992095
+Nested CV,e,knn,1,0.996047
+Nested CV,e,knn,1,1
+Nested CV,e,logreg,0,0
+Nested CV,e,logreg,0,0.003953
+Nested CV,e,logreg,0.004202,0.003953
+Nested CV,e,logreg,0.008403,0.003953
+Nested CV,e,logreg,0.008403,0.007905
+Nested CV,e,logreg,0.012605,0.007905
+Nested CV,e,logreg,0.016807,0.007905
+Nested CV,e,logreg,0.021008,0.007905
+Nested CV,e,logreg,0.021008,0.011858
+Nested CV,e,logreg,0.02521,0.011858
+Nested CV,e,logreg,0.02521,0.01581
+Nested CV,e,logreg,0.02521,0.019763
+Nested CV,e,logreg,0.02521,0.023715
+Nested CV,e,logreg,0.029412,0.023715
+Nested CV,e,logreg,0.029412,0.027668
+Nested CV,e,logreg,0.033613,0.027668
+Nested CV,e,logreg,0.033613,0.031621
+Nested CV,e,logreg,0.033613,0.035573
+Nested CV,e,logreg,0.033613,0.039526
+Nested CV,e,logreg,0.033613,0.043478
+Nested CV,e,logreg,0.037815,0.043478
+Nested CV,e,logreg,0.037815,0.047431
+Nested CV,e,logreg,0.037815,0.051383
+Nested CV,e,logreg,0.037815,0.055336
+Nested CV,e,logreg,0.037815,0.059289
+Nested CV,e,logreg,0.037815,0.063241
+Nested CV,e,logreg,0.042017,0.063241
+Nested CV,e,logreg,0.042017,0.067194
+Nested CV,e,logreg,0.046218,0.067194
+Nested CV,e,logreg,0.05042,0.067194
+Nested CV,e,logreg,0.05042,0.071146
+Nested CV,e,logreg,0.054622,0.071146
+Nested CV,e,logreg,0.054622,0.075099
+Nested CV,e,logreg,0.054622,0.079051
+Nested CV,e,logreg,0.058824,0.079051
+Nested CV,e,logreg,0.063025,0.079051
+Nested CV,e,logreg,0.063025,0.083004
+Nested CV,e,logreg,0.063025,0.086957
+Nested CV,e,logreg,0.067227,0.086957
+Nested CV,e,logreg,0.067227,0.090909
+Nested CV,e,logreg,0.071429,0.090909
+Nested CV,e,logreg,0.07563,0.090909
+Nested CV,e,logreg,0.07563,0.094862
+Nested CV,e,logreg,0.079832,0.094862
+Nested CV,e,logreg,0.079832,0.098814
+Nested CV,e,logreg,0.079832,0.102767
+Nested CV,e,logreg,0.079832,0.106719
+Nested CV,e,logreg,0.084034,0.106719
+Nested CV,e,logreg,0.084034,0.110672
+Nested CV,e,logreg,0.088235,0.110672
+Nested CV,e,logreg,0.088235,0.114625
+Nested CV,e,logreg,0.088235,0.118577
+Nested CV,e,logreg,0.088235,0.12253
+Nested CV,e,logreg,0.088235,0.126482
+Nested CV,e,logreg,0.088235,0.130435
+Nested CV,e,logreg,0.088235,0.134387
+Nested CV,e,logreg,0.092437,0.134387
+Nested CV,e,logreg,0.092437,0.13834
+Nested CV,e,logreg,0.092437,0.142292
+Nested CV,e,logreg,0.092437,0.146245
+Nested CV,e,logreg,0.092437,0.150198
+Nested CV,e,logreg,0.092437,0.15415
+Nested CV,e,logreg,0.092437,0.158103
+Nested CV,e,logreg,0.096639,0.158103
+Nested CV,e,logreg,0.096639,0.162055
+Nested CV,e,logreg,0.096639,0.166008
+Nested CV,e,logreg,0.096639,0.16996
+Nested CV,e,logreg,0.096639,0.173913
+Nested CV,e,logreg,0.096639,0.177866
+Nested CV,e,logreg,0.096639,0.181818
+Nested CV,e,logreg,0.096639,0.185771
+Nested CV,e,logreg,0.096639,0.189723
+Nested CV,e,logreg,0.096639,0.193676
+Nested CV,e,logreg,0.10084,0.193676
+Nested CV,e,logreg,0.105042,0.193676
+Nested CV,e,logreg,0.109244,0.193676
+Nested CV,e,logreg,0.109244,0.197628
+Nested CV,e,logreg,0.113445,0.197628
+Nested CV,e,logreg,0.113445,0.201581
+Nested CV,e,logreg,0.113445,0.205534
+Nested CV,e,logreg,0.113445,0.209486
+Nested CV,e,logreg,0.113445,0.213439
+Nested CV,e,logreg,0.113445,0.217391
+Nested CV,e,logreg,0.113445,0.221344
+Nested CV,e,logreg,0.113445,0.225296
+Nested CV,e,logreg,0.117647,0.225296
+Nested CV,e,logreg,0.117647,0.229249
+Nested CV,e,logreg,0.117647,0.233202
+Nested CV,e,logreg,0.117647,0.237154
+Nested CV,e,logreg,0.117647,0.241107
+Nested CV,e,logreg,0.117647,0.245059
+Nested CV,e,logreg,0.117647,0.249012
+Nested CV,e,logreg,0.117647,0.252964
+Nested CV,e,logreg,0.117647,0.256917
+Nested CV,e,logreg,0.117647,0.26087
+Nested CV,e,logreg,0.117647,0.264822
+Nested CV,e,logreg,0.117647,0.268775
+Nested CV,e,logreg,0.117647,0.272727
+Nested CV,e,logreg,0.117647,0.27668
+Nested CV,e,logreg,0.117647,0.280632
+Nested CV,e,logreg,0.117647,0.284585
+Nested CV,e,logreg,0.121849,0.284585
+Nested CV,e,logreg,0.12605,0.284585
+Nested CV,e,logreg,0.12605,0.288538
+Nested CV,e,logreg,0.12605,0.29249
+Nested CV,e,logreg,0.130252,0.29249
+Nested CV,e,logreg,0.134454,0.29249
+Nested CV,e,logreg,0.134454,0.296443
+Nested CV,e,logreg,0.134454,0.300395
+Nested CV,e,logreg,0.138655,0.300395
+Nested CV,e,logreg,0.138655,0.304348
+Nested CV,e,logreg,0.142857,0.304348
+Nested CV,e,logreg,0.142857,0.3083
+Nested CV,e,logreg,0.142857,0.312253
+Nested CV,e,logreg,0.147059,0.312253
+Nested CV,e,logreg,0.147059,0.316206
+Nested CV,e,logreg,0.147059,0.320158
+Nested CV,e,logreg,0.147059,0.324111
+Nested CV,e,logreg,0.147059,0.328063
+Nested CV,e,logreg,0.147059,0.332016
+Nested CV,e,logreg,0.147059,0.335968
+Nested CV,e,logreg,0.147059,0.339921
+Nested CV,e,logreg,0.151261,0.339921
+Nested CV,e,logreg,0.151261,0.343874
+Nested CV,e,logreg,0.151261,0.347826
+Nested CV,e,logreg,0.155462,0.347826
+Nested CV,e,logreg,0.155462,0.351779
+Nested CV,e,logreg,0.155462,0.355731
+Nested CV,e,logreg,0.159664,0.355731
+Nested CV,e,logreg,0.159664,0.359684
+Nested CV,e,logreg,0.159664,0.363636
+Nested CV,e,logreg,0.159664,0.367589
+Nested CV,e,logreg,0.159664,0.371542
+Nested CV,e,logreg,0.159664,0.375494
+Nested CV,e,logreg,0.163866,0.375494
+Nested CV,e,logreg,0.163866,0.379447
+Nested CV,e,logreg,0.163866,0.383399
+Nested CV,e,logreg,0.163866,0.387352
+Nested CV,e,logreg,0.163866,0.391304
+Nested CV,e,logreg,0.163866,0.395257
+Nested CV,e,logreg,0.163866,0.399209
+Nested CV,e,logreg,0.163866,0.403162
+Nested CV,e,logreg,0.163866,0.407115
+Nested CV,e,logreg,0.168067,0.407115
+Nested CV,e,logreg,0.172269,0.407115
+Nested CV,e,logreg,0.172269,0.411067
+Nested CV,e,logreg,0.176471,0.411067
+Nested CV,e,logreg,0.176471,0.41502
+Nested CV,e,logreg,0.176471,0.418972
+Nested CV,e,logreg,0.176471,0.422925
+Nested CV,e,logreg,0.176471,0.426877
+Nested CV,e,logreg,0.176471,0.43083
+Nested CV,e,logreg,0.176471,0.434783
+Nested CV,e,logreg,0.180672,0.434783
+Nested CV,e,logreg,0.184874,0.434783
+Nested CV,e,logreg,0.184874,0.438735
+Nested CV,e,logreg,0.184874,0.442688
+Nested CV,e,logreg,0.184874,0.44664
+Nested CV,e,logreg,0.184874,0.450593
+Nested CV,e,logreg,0.189076,0.450593
+Nested CV,e,logreg,0.189076,0.454545
+Nested CV,e,logreg,0.193277,0.454545
+Nested CV,e,logreg,0.193277,0.458498
+Nested CV,e,logreg,0.197479,0.458498
+Nested CV,e,logreg,0.197479,0.462451
+Nested CV,e,logreg,0.201681,0.462451
+Nested CV,e,logreg,0.205882,0.462451
+Nested CV,e,logreg,0.210084,0.462451
+Nested CV,e,logreg,0.210084,0.466403
+Nested CV,e,logreg,0.210084,0.470356
+Nested CV,e,logreg,0.214286,0.470356
+Nested CV,e,logreg,0.214286,0.474308
+Nested CV,e,logreg,0.218487,0.474308
+Nested CV,e,logreg,0.222689,0.474308
+Nested CV,e,logreg,0.222689,0.478261
+Nested CV,e,logreg,0.226891,0.478261
+Nested CV,e,logreg,0.226891,0.482213
+Nested CV,e,logreg,0.226891,0.486166
+Nested CV,e,logreg,0.226891,0.490119
+Nested CV,e,logreg,0.226891,0.494071
+Nested CV,e,logreg,0.226891,0.498024
+Nested CV,e,logreg,0.226891,0.501976
+Nested CV,e,logreg,0.226891,0.505929
+Nested CV,e,logreg,0.231092,0.505929
+Nested CV,e,logreg,0.235294,0.505929
+Nested CV,e,logreg,0.235294,0.509881
+Nested CV,e,logreg,0.235294,0.513834
+Nested CV,e,logreg,0.239496,0.513834
+Nested CV,e,logreg,0.243697,0.513834
+Nested CV,e,logreg,0.243697,0.517787
+Nested CV,e,logreg,0.243697,0.521739
+Nested CV,e,logreg,0.247899,0.521739
+Nested CV,e,logreg,0.247899,0.525692
+Nested CV,e,logreg,0.247899,0.529644
+Nested CV,e,logreg,0.247899,0.533597
+Nested CV,e,logreg,0.247899,0.537549
+Nested CV,e,logreg,0.247899,0.541502
+Nested CV,e,logreg,0.252101,0.541502
+Nested CV,e,logreg,0.256303,0.541502
+Nested CV,e,logreg,0.256303,0.545455
+Nested CV,e,logreg,0.256303,0.549407
+Nested CV,e,logreg,0.260504,0.549407
+Nested CV,e,logreg,0.264706,0.549407
+Nested CV,e,logreg,0.268908,0.549407
+Nested CV,e,logreg,0.268908,0.55336
+Nested CV,e,logreg,0.273109,0.55336
+Nested CV,e,logreg,0.273109,0.557312
+Nested CV,e,logreg,0.273109,0.561265
+Nested CV,e,logreg,0.273109,0.565217
+Nested CV,e,logreg,0.273109,0.56917
+Nested CV,e,logreg,0.277311,0.56917
+Nested CV,e,logreg,0.277311,0.573123
+Nested CV,e,logreg,0.277311,0.577075
+Nested CV,e,logreg,0.277311,0.581028
+Nested CV,e,logreg,0.277311,0.58498
+Nested CV,e,logreg,0.277311,0.588933
+Nested CV,e,logreg,0.281513,0.588933
+Nested CV,e,logreg,0.281513,0.592885
+Nested CV,e,logreg,0.285714,0.592885
+Nested CV,e,logreg,0.285714,0.596838
+Nested CV,e,logreg,0.285714,0.600791
+Nested CV,e,logreg,0.285714,0.604743
+Nested CV,e,logreg,0.285714,0.608696
+Nested CV,e,logreg,0.285714,0.612648
+Nested CV,e,logreg,0.285714,0.616601
+Nested CV,e,logreg,0.289916,0.616601
+Nested CV,e,logreg,0.294118,0.616601
+Nested CV,e,logreg,0.294118,0.620553
+Nested CV,e,logreg,0.298319,0.620553
+Nested CV,e,logreg,0.302521,0.620553
+Nested CV,e,logreg,0.302521,0.624506
+Nested CV,e,logreg,0.302521,0.628458
+Nested CV,e,logreg,0.306723,0.628458
+Nested CV,e,logreg,0.310924,0.628458
+Nested CV,e,logreg,0.315126,0.628458
+Nested CV,e,logreg,0.315126,0.632411
+Nested CV,e,logreg,0.315126,0.636364
+Nested CV,e,logreg,0.319328,0.636364
+Nested CV,e,logreg,0.319328,0.640316
+Nested CV,e,logreg,0.323529,0.640316
+Nested CV,e,logreg,0.323529,0.644269
+Nested CV,e,logreg,0.323529,0.648221
+Nested CV,e,logreg,0.323529,0.652174
+Nested CV,e,logreg,0.327731,0.652174
+Nested CV,e,logreg,0.331933,0.652174
+Nested CV,e,logreg,0.331933,0.656126
+Nested CV,e,logreg,0.336134,0.656126
+Nested CV,e,logreg,0.340336,0.656126
+Nested CV,e,logreg,0.344538,0.656126
+Nested CV,e,logreg,0.344538,0.660079
+Nested CV,e,logreg,0.348739,0.660079
+Nested CV,e,logreg,0.352941,0.660079
+Nested CV,e,logreg,0.352941,0.664032
+Nested CV,e,logreg,0.357143,0.664032
+Nested CV,e,logreg,0.361345,0.664032
+Nested CV,e,logreg,0.361345,0.667984
+Nested CV,e,logreg,0.361345,0.671937
+Nested CV,e,logreg,0.361345,0.675889
+Nested CV,e,logreg,0.365546,0.675889
+Nested CV,e,logreg,0.365546,0.679842
+Nested CV,e,logreg,0.369748,0.679842
+Nested CV,e,logreg,0.37395,0.679842
+Nested CV,e,logreg,0.378151,0.679842
+Nested CV,e,logreg,0.378151,0.683794
+Nested CV,e,logreg,0.378151,0.687747
+Nested CV,e,logreg,0.378151,0.6917
+Nested CV,e,logreg,0.378151,0.695652
+Nested CV,e,logreg,0.378151,0.699605
+Nested CV,e,logreg,0.382353,0.699605
+Nested CV,e,logreg,0.382353,0.703557
+Nested CV,e,logreg,0.382353,0.70751
+Nested CV,e,logreg,0.386555,0.70751
+Nested CV,e,logreg,0.390756,0.70751
+Nested CV,e,logreg,0.390756,0.711462
+Nested CV,e,logreg,0.394958,0.711462
+Nested CV,e,logreg,0.39916,0.711462
+Nested CV,e,logreg,0.403361,0.711462
+Nested CV,e,logreg,0.403361,0.715415
+Nested CV,e,logreg,0.403361,0.719368
+Nested CV,e,logreg,0.407563,0.719368
+Nested CV,e,logreg,0.407563,0.72332
+Nested CV,e,logreg,0.411765,0.72332
+Nested CV,e,logreg,0.411765,0.727273
+Nested CV,e,logreg,0.415966,0.727273
+Nested CV,e,logreg,0.415966,0.731225
+Nested CV,e,logreg,0.420168,0.731225
+Nested CV,e,logreg,0.42437,0.731225
+Nested CV,e,logreg,0.428571,0.731225
+Nested CV,e,logreg,0.432773,0.731225
+Nested CV,e,logreg,0.436975,0.731225
+Nested CV,e,logreg,0.441176,0.731225
+Nested CV,e,logreg,0.445378,0.731225
+Nested CV,e,logreg,0.445378,0.735178
+Nested CV,e,logreg,0.44958,0.735178
+Nested CV,e,logreg,0.453782,0.735178
+Nested CV,e,logreg,0.453782,0.73913
+Nested CV,e,logreg,0.457983,0.73913
+Nested CV,e,logreg,0.457983,0.743083
+Nested CV,e,logreg,0.457983,0.747036
+Nested CV,e,logreg,0.457983,0.750988
+Nested CV,e,logreg,0.462185,0.750988
+Nested CV,e,logreg,0.462185,0.754941
+Nested CV,e,logreg,0.462185,0.758893
+Nested CV,e,logreg,0.466387,0.758893
+Nested CV,e,logreg,0.466387,0.762846
+Nested CV,e,logreg,0.470588,0.762846
+Nested CV,e,logreg,0.470588,0.766798
+Nested CV,e,logreg,0.470588,0.770751
+Nested CV,e,logreg,0.470588,0.774704
+Nested CV,e,logreg,0.47479,0.774704
+Nested CV,e,logreg,0.478992,0.774704
+Nested CV,e,logreg,0.483193,0.774704
+Nested CV,e,logreg,0.487395,0.774704
+Nested CV,e,logreg,0.487395,0.778656
+Nested CV,e,logreg,0.491597,0.778656
+Nested CV,e,logreg,0.491597,0.782609
+Nested CV,e,logreg,0.491597,0.786561
+Nested CV,e,logreg,0.495798,0.786561
+Nested CV,e,logreg,0.5,0.786561
+Nested CV,e,logreg,0.504202,0.786561
+Nested CV,e,logreg,0.508403,0.786561
+Nested CV,e,logreg,0.508403,0.790514
+Nested CV,e,logreg,0.512605,0.790514
+Nested CV,e,logreg,0.516807,0.790514
+Nested CV,e,logreg,0.516807,0.794466
+Nested CV,e,logreg,0.516807,0.798419
+Nested CV,e,logreg,0.516807,0.802372
+Nested CV,e,logreg,0.521008,0.802372
+Nested CV,e,logreg,0.52521,0.802372
+Nested CV,e,logreg,0.529412,0.802372
+Nested CV,e,logreg,0.533613,0.802372
+Nested CV,e,logreg,0.533613,0.806324
+Nested CV,e,logreg,0.537815,0.806324
+Nested CV,e,logreg,0.537815,0.810277
+Nested CV,e,logreg,0.542017,0.810277
+Nested CV,e,logreg,0.542017,0.814229
+Nested CV,e,logreg,0.546218,0.814229
+Nested CV,e,logreg,0.546218,0.818182
+Nested CV,e,logreg,0.55042,0.818182
+Nested CV,e,logreg,0.55042,0.822134
+Nested CV,e,logreg,0.554622,0.822134
+Nested CV,e,logreg,0.558824,0.822134
+Nested CV,e,logreg,0.558824,0.826087
+Nested CV,e,logreg,0.563025,0.826087
+Nested CV,e,logreg,0.567227,0.826087
+Nested CV,e,logreg,0.567227,0.83004
+Nested CV,e,logreg,0.567227,0.833992
+Nested CV,e,logreg,0.567227,0.837945
+Nested CV,e,logreg,0.571429,0.837945
+Nested CV,e,logreg,0.57563,0.837945
+Nested CV,e,logreg,0.579832,0.837945
+Nested CV,e,logreg,0.579832,0.841897
+Nested CV,e,logreg,0.584034,0.841897
+Nested CV,e,logreg,0.584034,0.84585
+Nested CV,e,logreg,0.584034,0.849802
+Nested CV,e,logreg,0.588235,0.849802
+Nested CV,e,logreg,0.592437,0.849802
+Nested CV,e,logreg,0.592437,0.853755
+Nested CV,e,logreg,0.592437,0.857708
+Nested CV,e,logreg,0.596639,0.857708
+Nested CV,e,logreg,0.60084,0.857708
+Nested CV,e,logreg,0.605042,0.857708
+Nested CV,e,logreg,0.609244,0.857708
+Nested CV,e,logreg,0.609244,0.86166
+Nested CV,e,logreg,0.613445,0.86166
+Nested CV,e,logreg,0.617647,0.86166
+Nested CV,e,logreg,0.617647,0.865613
+Nested CV,e,logreg,0.621849,0.865613
+Nested CV,e,logreg,0.62605,0.865613
+Nested CV,e,logreg,0.630252,0.865613
+Nested CV,e,logreg,0.630252,0.869565
+Nested CV,e,logreg,0.634454,0.869565
+Nested CV,e,logreg,0.638655,0.869565
+Nested CV,e,logreg,0.642857,0.869565
+Nested CV,e,logreg,0.642857,0.873518
+Nested CV,e,logreg,0.647059,0.873518
+Nested CV,e,logreg,0.651261,0.873518
+Nested CV,e,logreg,0.655462,0.873518
+Nested CV,e,logreg,0.659664,0.873518
+Nested CV,e,logreg,0.663866,0.873518
+Nested CV,e,logreg,0.663866,0.87747
+Nested CV,e,logreg,0.668067,0.87747
+Nested CV,e,logreg,0.672269,0.87747
+Nested CV,e,logreg,0.676471,0.87747
+Nested CV,e,logreg,0.680672,0.87747
+Nested CV,e,logreg,0.684874,0.87747
+Nested CV,e,logreg,0.684874,0.881423
+Nested CV,e,logreg,0.684874,0.885375
+Nested CV,e,logreg,0.689076,0.885375
+Nested CV,e,logreg,0.693277,0.885375
+Nested CV,e,logreg,0.697479,0.885375
+Nested CV,e,logreg,0.701681,0.885375
+Nested CV,e,logreg,0.701681,0.889328
+Nested CV,e,logreg,0.705882,0.889328
+Nested CV,e,logreg,0.710084,0.889328
+Nested CV,e,logreg,0.714286,0.889328
+Nested CV,e,logreg,0.714286,0.893281
+Nested CV,e,logreg,0.718487,0.893281
+Nested CV,e,logreg,0.718487,0.897233
+Nested CV,e,logreg,0.722689,0.897233
+Nested CV,e,logreg,0.726891,0.897233
+Nested CV,e,logreg,0.731092,0.897233
+Nested CV,e,logreg,0.731092,0.901186
+Nested CV,e,logreg,0.735294,0.901186
+Nested CV,e,logreg,0.735294,0.905138
+Nested CV,e,logreg,0.739496,0.905138
+Nested CV,e,logreg,0.743697,0.905138
+Nested CV,e,logreg,0.747899,0.905138
+Nested CV,e,logreg,0.752101,0.905138
+Nested CV,e,logreg,0.756303,0.905138
+Nested CV,e,logreg,0.756303,0.909091
+Nested CV,e,logreg,0.756303,0.913043
+Nested CV,e,logreg,0.760504,0.913043
+Nested CV,e,logreg,0.764706,0.913043
+Nested CV,e,logreg,0.768908,0.913043
+Nested CV,e,logreg,0.768908,0.916996
+Nested CV,e,logreg,0.768908,0.920949
+Nested CV,e,logreg,0.773109,0.920949
+Nested CV,e,logreg,0.777311,0.920949
+Nested CV,e,logreg,0.777311,0.924901
+Nested CV,e,logreg,0.781513,0.924901
+Nested CV,e,logreg,0.785714,0.924901
+Nested CV,e,logreg,0.789916,0.924901
+Nested CV,e,logreg,0.789916,0.928854
+Nested CV,e,logreg,0.789916,0.932806
+Nested CV,e,logreg,0.789916,0.936759
+Nested CV,e,logreg,0.794118,0.936759
+Nested CV,e,logreg,0.798319,0.936759
+Nested CV,e,logreg,0.802521,0.936759
+Nested CV,e,logreg,0.806723,0.936759
+Nested CV,e,logreg,0.810924,0.936759
+Nested CV,e,logreg,0.815126,0.936759
+Nested CV,e,logreg,0.819328,0.936759
+Nested CV,e,logreg,0.819328,0.940711
+Nested CV,e,logreg,0.819328,0.944664
+Nested CV,e,logreg,0.819328,0.948617
+Nested CV,e,logreg,0.823529,0.948617
+Nested CV,e,logreg,0.827731,0.948617
+Nested CV,e,logreg,0.831933,0.948617
+Nested CV,e,logreg,0.836134,0.948617
+Nested CV,e,logreg,0.840336,0.948617
+Nested CV,e,logreg,0.844538,0.948617
+Nested CV,e,logreg,0.844538,0.952569
+Nested CV,e,logreg,0.848739,0.952569
+Nested CV,e,logreg,0.852941,0.952569
+Nested CV,e,logreg,0.852941,0.956522
+Nested CV,e,logreg,0.857143,0.956522
+Nested CV,e,logreg,0.861345,0.956522
+Nested CV,e,logreg,0.865546,0.956522
+Nested CV,e,logreg,0.869748,0.956522
+Nested CV,e,logreg,0.87395,0.956522
+Nested CV,e,logreg,0.878151,0.956522
+Nested CV,e,logreg,0.878151,0.960474
+Nested CV,e,logreg,0.878151,0.964427
+Nested CV,e,logreg,0.878151,0.968379
+Nested CV,e,logreg,0.882353,0.968379
+Nested CV,e,logreg,0.882353,0.972332
+Nested CV,e,logreg,0.886555,0.972332
+Nested CV,e,logreg,0.886555,0.976285
+Nested CV,e,logreg,0.890756,0.976285
+Nested CV,e,logreg,0.894958,0.976285
+Nested CV,e,logreg,0.89916,0.976285
+Nested CV,e,logreg,0.903361,0.976285
+Nested CV,e,logreg,0.903361,0.980237
+Nested CV,e,logreg,0.907563,0.980237
+Nested CV,e,logreg,0.911765,0.980237
+Nested CV,e,logreg,0.915966,0.980237
+Nested CV,e,logreg,0.920168,0.980237
+Nested CV,e,logreg,0.92437,0.980237
+Nested CV,e,logreg,0.928571,0.980237
+Nested CV,e,logreg,0.932773,0.980237
+Nested CV,e,logreg,0.936975,0.980237
+Nested CV,e,logreg,0.941176,0.980237
+Nested CV,e,logreg,0.945378,0.980237
+Nested CV,e,logreg,0.94958,0.980237
+Nested CV,e,logreg,0.953782,0.980237
+Nested CV,e,logreg,0.957983,0.980237
+Nested CV,e,logreg,0.957983,0.98419
+Nested CV,e,logreg,0.962185,0.98419
+Nested CV,e,logreg,0.966387,0.98419
+Nested CV,e,logreg,0.970588,0.98419
+Nested CV,e,logreg,0.970588,0.988142
+Nested CV,e,logreg,0.97479,0.988142
+Nested CV,e,logreg,0.978992,0.988142
+Nested CV,e,logreg,0.983193,0.988142
+Nested CV,e,logreg,0.987395,0.988142
+Nested CV,e,logreg,0.991597,0.988142
+Nested CV,e,logreg,0.991597,0.992095
+Nested CV,e,logreg,0.991597,0.996047
+Nested CV,e,logreg,0.995798,0.996047
+Nested CV,e,logreg,1,0.996047
+Nested CV,e,logreg,1,1
+Internal test,f,rf,0,0
+Internal test,f,rf,0,0.013333
+Internal test,f,rf,0.014085,0.013333
+Internal test,f,rf,0.028169,0.026667
+Internal test,f,rf,0.042254,0.026667
+Internal test,f,rf,0.056338,0.026667
+Internal test,f,rf,0.056338,0.04
+Internal test,f,rf,0.056338,0.053333
+Internal test,f,rf,0.056338,0.066667
+Internal test,f,rf,0.056338,0.093333
+Internal test,f,rf,0.056338,0.106667
+Internal test,f,rf,0.056338,0.12
+Internal test,f,rf,0.070423,0.133333
+Internal test,f,rf,0.070423,0.146667
+Internal test,f,rf,0.070423,0.173333
+Internal test,f,rf,0.070423,0.186667
+Internal test,f,rf,0.084507,0.186667
+Internal test,f,rf,0.084507,0.2
+Internal test,f,rf,0.098592,0.2
+Internal test,f,rf,0.112676,0.2
+Internal test,f,rf,0.112676,0.213333
+Internal test,f,rf,0.112676,0.226667
+Internal test,f,rf,0.112676,0.24
+Internal test,f,rf,0.112676,0.253333
+Internal test,f,rf,0.112676,0.266667
+Internal test,f,rf,0.112676,0.28
+Internal test,f,rf,0.126761,0.28
+Internal test,f,rf,0.140845,0.28
+Internal test,f,rf,0.15493,0.28
+Internal test,f,rf,0.15493,0.293333
+Internal test,f,rf,0.169014,0.293333
+Internal test,f,rf,0.169014,0.306667
+Internal test,f,rf,0.169014,0.32
+Internal test,f,rf,0.169014,0.333333
+Internal test,f,rf,0.169014,0.346667
+Internal test,f,rf,0.183099,0.346667
+Internal test,f,rf,0.183099,0.36
+Internal test,f,rf,0.211268,0.36
+Internal test,f,rf,0.211268,0.373333
+Internal test,f,rf,0.225352,0.373333
+Internal test,f,rf,0.225352,0.386667
+Internal test,f,rf,0.225352,0.4
+Internal test,f,rf,0.239437,0.4
+Internal test,f,rf,0.253521,0.4
+Internal test,f,rf,0.28169,0.4
+Internal test,f,rf,0.295775,0.4
+Internal test,f,rf,0.295775,0.413333
+Internal test,f,rf,0.309859,0.426667
+Internal test,f,rf,0.323944,0.426667
+Internal test,f,rf,0.338028,0.426667
+Internal test,f,rf,0.366197,0.426667
+Internal test,f,rf,0.366197,0.44
+Internal test,f,rf,0.366197,0.453333
+Internal test,f,rf,0.366197,0.48
+Internal test,f,rf,0.366197,0.493333
+Internal test,f,rf,0.394366,0.493333
+Internal test,f,rf,0.394366,0.506667
+Internal test,f,rf,0.408451,0.506667
+Internal test,f,rf,0.408451,0.52
+Internal test,f,rf,0.422535,0.546667
+Internal test,f,rf,0.43662,0.546667
+Internal test,f,rf,0.450704,0.56
+Internal test,f,rf,0.450704,0.573333
+Internal test,f,rf,0.450704,0.6
+Internal test,f,rf,0.464789,0.613333
+Internal test,f,rf,0.478873,0.613333
+Internal test,f,rf,0.478873,0.626667
+Internal test,f,rf,0.478873,0.653333
+Internal test,f,rf,0.492958,0.653333
+Internal test,f,rf,0.507042,0.653333
+Internal test,f,rf,0.521127,0.653333
+Internal test,f,rf,0.549296,0.653333
+Internal test,f,rf,0.56338,0.653333
+Internal test,f,rf,0.591549,0.653333
+Internal test,f,rf,0.591549,0.666667
+Internal test,f,rf,0.605634,0.666667
+Internal test,f,rf,0.619718,0.666667
+Internal test,f,rf,0.619718,0.68
+Internal test,f,rf,0.619718,0.72
+Internal test,f,rf,0.633803,0.72
+Internal test,f,rf,0.633803,0.733333
+Internal test,f,rf,0.633803,0.76
+Internal test,f,rf,0.647887,0.76
+Internal test,f,rf,0.647887,0.773333
+Internal test,f,rf,0.647887,0.786667
+Internal test,f,rf,0.661972,0.786667
+Internal test,f,rf,0.676056,0.786667
+Internal test,f,rf,0.690141,0.8
+Internal test,f,rf,0.704225,0.8
+Internal test,f,rf,0.704225,0.813333
+Internal test,f,rf,0.71831,0.813333
+Internal test,f,rf,0.71831,0.826667
+Internal test,f,rf,0.71831,0.84
+Internal test,f,rf,0.732394,0.84
+Internal test,f,rf,0.746479,0.84
+Internal test,f,rf,0.746479,0.853333
+Internal test,f,rf,0.760563,0.853333
+Internal test,f,rf,0.760563,0.866667
+Internal test,f,rf,0.760563,0.88
+Internal test,f,rf,0.774648,0.893333
+Internal test,f,rf,0.788732,0.893333
+Internal test,f,rf,0.788732,0.906667
+Internal test,f,rf,0.802817,0.906667
+Internal test,f,rf,0.816901,0.906667
+Internal test,f,rf,0.830986,0.906667
+Internal test,f,rf,0.830986,0.92
+Internal test,f,rf,0.84507,0.92
+Internal test,f,rf,0.859155,0.92
+Internal test,f,rf,0.873239,0.92
+Internal test,f,rf,0.873239,0.933333
+Internal test,f,rf,0.887324,0.933333
+Internal test,f,rf,0.901408,0.933333
+Internal test,f,rf,0.915493,0.933333
+Internal test,f,rf,0.915493,0.946667
+Internal test,f,rf,0.915493,0.96
+Internal test,f,rf,0.915493,0.973333
+Internal test,f,rf,0.943662,0.973333
+Internal test,f,rf,0.957746,0.973333
+Internal test,f,rf,0.971831,0.973333
+Internal test,f,rf,0.971831,0.986667
+Internal test,f,rf,0.971831,1
+Internal test,f,rf,0.985915,1
+Internal test,f,rf,1,1
+Internal test,f,svm,0,0
+Internal test,f,svm,0,0.013333
+Internal test,f,svm,0.014085,0.013333
+Internal test,f,svm,0.014085,0.026667
+Internal test,f,svm,0.028169,0.026667
+Internal test,f,svm,0.028169,0.04
+Internal test,f,svm,0.028169,0.053333
+Internal test,f,svm,0.042254,0.053333
+Internal test,f,svm,0.056338,0.053333
+Internal test,f,svm,0.070423,0.053333
+Internal test,f,svm,0.070423,0.066667
+Internal test,f,svm,0.084507,0.066667
+Internal test,f,svm,0.098592,0.066667
+Internal test,f,svm,0.098592,0.08
+Internal test,f,svm,0.098592,0.093333
+Internal test,f,svm,0.098592,0.106667
+Internal test,f,svm,0.098592,0.12
+Internal test,f,svm,0.098592,0.133333
+Internal test,f,svm,0.112676,0.133333
+Internal test,f,svm,0.126761,0.133333
+Internal test,f,svm,0.126761,0.146667
+Internal test,f,svm,0.126761,0.16
+Internal test,f,svm,0.126761,0.173333
+Internal test,f,svm,0.126761,0.186667
+Internal test,f,svm,0.126761,0.2
+Internal test,f,svm,0.140845,0.2
+Internal test,f,svm,0.140845,0.213333
+Internal test,f,svm,0.140845,0.226667
+Internal test,f,svm,0.140845,0.24
+Internal test,f,svm,0.140845,0.253333
+Internal test,f,svm,0.140845,0.266667
+Internal test,f,svm,0.140845,0.28
+Internal test,f,svm,0.15493,0.28
+Internal test,f,svm,0.15493,0.293333
+Internal test,f,svm,0.15493,0.306667
+Internal test,f,svm,0.15493,0.32
+Internal test,f,svm,0.15493,0.333333
+Internal test,f,svm,0.15493,0.346667
+Internal test,f,svm,0.169014,0.346667
+Internal test,f,svm,0.169014,0.36
+Internal test,f,svm,0.169014,0.373333
+Internal test,f,svm,0.183099,0.373333
+Internal test,f,svm,0.197183,0.373333
+Internal test,f,svm,0.197183,0.386667
+Internal test,f,svm,0.197183,0.4
+Internal test,f,svm,0.211268,0.4
+Internal test,f,svm,0.225352,0.4
+Internal test,f,svm,0.239437,0.4
+Internal test,f,svm,0.239437,0.413333
+Internal test,f,svm,0.253521,0.413333
+Internal test,f,svm,0.253521,0.426667
+Internal test,f,svm,0.267606,0.426667
+Internal test,f,svm,0.28169,0.426667
+Internal test,f,svm,0.295775,0.426667
+Internal test,f,svm,0.295775,0.44
+Internal test,f,svm,0.309859,0.44
+Internal test,f,svm,0.323944,0.44
+Internal test,f,svm,0.338028,0.44
+Internal test,f,svm,0.338028,0.453333
+Internal test,f,svm,0.352113,0.453333
+Internal test,f,svm,0.352113,0.466667
+Internal test,f,svm,0.352113,0.48
+Internal test,f,svm,0.366197,0.48
+Internal test,f,svm,0.380282,0.48
+Internal test,f,svm,0.380282,0.493333
+Internal test,f,svm,0.394366,0.493333
+Internal test,f,svm,0.408451,0.493333
+Internal test,f,svm,0.408451,0.506667
+Internal test,f,svm,0.408451,0.52
+Internal test,f,svm,0.422535,0.52
+Internal test,f,svm,0.422535,0.533333
+Internal test,f,svm,0.43662,0.533333
+Internal test,f,svm,0.450704,0.533333
+Internal test,f,svm,0.450704,0.546667
+Internal test,f,svm,0.450704,0.56
+Internal test,f,svm,0.464789,0.56
+Internal test,f,svm,0.478873,0.56
+Internal test,f,svm,0.478873,0.573333
+Internal test,f,svm,0.478873,0.586667
+Internal test,f,svm,0.492958,0.586667
+Internal test,f,svm,0.492958,0.6
+Internal test,f,svm,0.507042,0.6
+Internal test,f,svm,0.507042,0.613333
+Internal test,f,svm,0.507042,0.626667
+Internal test,f,svm,0.507042,0.64
+Internal test,f,svm,0.507042,0.653333
+Internal test,f,svm,0.507042,0.666667
+Internal test,f,svm,0.521127,0.666667
+Internal test,f,svm,0.521127,0.68
+Internal test,f,svm,0.521127,0.693333
+Internal test,f,svm,0.521127,0.706667
+Internal test,f,svm,0.521127,0.72
+Internal test,f,svm,0.521127,0.733333
+Internal test,f,svm,0.535211,0.733333
+Internal test,f,svm,0.535211,0.746667
+Internal test,f,svm,0.535211,0.76
+Internal test,f,svm,0.535211,0.773333
+Internal test,f,svm,0.535211,0.786667
+Internal test,f,svm,0.549296,0.786667
+Internal test,f,svm,0.549296,0.8
+Internal test,f,svm,0.549296,0.813333
+Internal test,f,svm,0.56338,0.813333
+Internal test,f,svm,0.56338,0.826667
+Internal test,f,svm,0.577465,0.826667
+Internal test,f,svm,0.591549,0.826667
+Internal test,f,svm,0.605634,0.826667
+Internal test,f,svm,0.605634,0.84
+Internal test,f,svm,0.619718,0.84
+Internal test,f,svm,0.633803,0.84
+Internal test,f,svm,0.647887,0.84
+Internal test,f,svm,0.661972,0.84
+Internal test,f,svm,0.676056,0.84
+Internal test,f,svm,0.690141,0.84
+Internal test,f,svm,0.704225,0.84
+Internal test,f,svm,0.704225,0.853333
+Internal test,f,svm,0.71831,0.853333
+Internal test,f,svm,0.732394,0.853333
+Internal test,f,svm,0.732394,0.866667
+Internal test,f,svm,0.746479,0.866667
+Internal test,f,svm,0.760563,0.866667
+Internal test,f,svm,0.774648,0.866667
+Internal test,f,svm,0.774648,0.88
+Internal test,f,svm,0.788732,0.88
+Internal test,f,svm,0.802817,0.88
+Internal test,f,svm,0.802817,0.893333
+Internal test,f,svm,0.816901,0.893333
+Internal test,f,svm,0.830986,0.893333
+Internal test,f,svm,0.830986,0.906667
+Internal test,f,svm,0.830986,0.92
+Internal test,f,svm,0.84507,0.92
+Internal test,f,svm,0.859155,0.92
+Internal test,f,svm,0.873239,0.92
+Internal test,f,svm,0.873239,0.933333
+Internal test,f,svm,0.873239,0.946667
+Internal test,f,svm,0.873239,0.96
+Internal test,f,svm,0.887324,0.96
+Internal test,f,svm,0.901408,0.96
+Internal test,f,svm,0.915493,0.96
+Internal test,f,svm,0.929577,0.96
+Internal test,f,svm,0.929577,0.973333
+Internal test,f,svm,0.943662,0.973333
+Internal test,f,svm,0.957746,0.973333
+Internal test,f,svm,0.971831,0.973333
+Internal test,f,svm,0.971831,0.986667
+Internal test,f,svm,0.985915,0.986667
+Internal test,f,svm,0.985915,1
+Internal test,f,svm,1,1
+Internal test,f,xgboost,0,0
+Internal test,f,xgboost,0.084507,0.146667
+Internal test,f,xgboost,0.084507,0.2
+Internal test,f,xgboost,0.126761,0.24
+Internal test,f,xgboost,0.140845,0.306667
+Internal test,f,xgboost,0.183099,0.32
+Internal test,f,xgboost,0.197183,0.32
+Internal test,f,xgboost,0.253521,0.373333
+Internal test,f,xgboost,0.253521,0.386667
+Internal test,f,xgboost,0.309859,0.4
+Internal test,f,xgboost,0.338028,0.453333
+Internal test,f,xgboost,0.352113,0.466667
+Internal test,f,xgboost,0.352113,0.48
+Internal test,f,xgboost,0.366197,0.48
+Internal test,f,xgboost,0.380282,0.52
+Internal test,f,xgboost,0.380282,0.546667
+Internal test,f,xgboost,0.380282,0.573333
+Internal test,f,xgboost,0.394366,0.573333
+Internal test,f,xgboost,0.394366,0.586667
+Internal test,f,xgboost,0.394366,0.6
+Internal test,f,xgboost,0.408451,0.613333
+Internal test,f,xgboost,0.422535,0.626667
+Internal test,f,xgboost,0.43662,0.626667
+Internal test,f,xgboost,0.43662,0.64
+Internal test,f,xgboost,0.450704,0.64
+Internal test,f,xgboost,0.464789,0.64
+Internal test,f,xgboost,0.478873,0.64
+Internal test,f,xgboost,0.492958,0.64
+Internal test,f,xgboost,0.507042,0.64
+Internal test,f,xgboost,0.521127,0.64
+Internal test,f,xgboost,0.521127,0.653333
+Internal test,f,xgboost,0.521127,0.666667
+Internal test,f,xgboost,0.535211,0.68
+Internal test,f,xgboost,0.535211,0.693333
+Internal test,f,xgboost,0.56338,0.693333
+Internal test,f,xgboost,0.577465,0.693333
+Internal test,f,xgboost,0.591549,0.706667
+Internal test,f,xgboost,0.633803,0.733333
+Internal test,f,xgboost,0.633803,0.746667
+Internal test,f,xgboost,0.661972,0.76
+Internal test,f,xgboost,0.676056,0.76
+Internal test,f,xgboost,0.676056,0.773333
+Internal test,f,xgboost,0.676056,0.786667
+Internal test,f,xgboost,0.690141,0.786667
+Internal test,f,xgboost,0.690141,0.8
+Internal test,f,xgboost,0.704225,0.813333
+Internal test,f,xgboost,0.71831,0.826667
+Internal test,f,xgboost,0.802817,0.92
+Internal test,f,xgboost,0.816901,0.92
+Internal test,f,xgboost,0.816901,0.933333
+Internal test,f,xgboost,0.84507,0.933333
+Internal test,f,xgboost,0.859155,0.933333
+Internal test,f,xgboost,0.915493,0.933333
+Internal test,f,xgboost,0.915493,0.96
+Internal test,f,xgboost,0.929577,0.96
+Internal test,f,xgboost,0.957746,1
+Internal test,f,xgboost,0.971831,1
+Internal test,f,xgboost,1,1
+Internal test,f,ann,0,0
+Internal test,f,ann,0,0.013333
+Internal test,f,ann,0.014085,0.013333
+Internal test,f,ann,0.028169,0.013333
+Internal test,f,ann,0.028169,0.026667
+Internal test,f,ann,0.028169,0.04
+Internal test,f,ann,0.042254,0.04
+Internal test,f,ann,0.056338,0.04
+Internal test,f,ann,0.070423,0.04
+Internal test,f,ann,0.070423,0.053333
+Internal test,f,ann,0.084507,0.053333
+Internal test,f,ann,0.084507,0.066667
+Internal test,f,ann,0.084507,0.08
+Internal test,f,ann,0.084507,0.093333
+Internal test,f,ann,0.084507,0.106667
+Internal test,f,ann,0.098592,0.106667
+Internal test,f,ann,0.098592,0.12
+Internal test,f,ann,0.112676,0.12
+Internal test,f,ann,0.112676,0.133333
+Internal test,f,ann,0.112676,0.146667
+Internal test,f,ann,0.112676,0.16
+Internal test,f,ann,0.112676,0.173333
+Internal test,f,ann,0.112676,0.186667
+Internal test,f,ann,0.112676,0.2
+Internal test,f,ann,0.112676,0.213333
+Internal test,f,ann,0.126761,0.213333
+Internal test,f,ann,0.126761,0.226667
+Internal test,f,ann,0.126761,0.24
+Internal test,f,ann,0.126761,0.253333
+Internal test,f,ann,0.140845,0.253333
+Internal test,f,ann,0.140845,0.266667
+Internal test,f,ann,0.140845,0.28
+Internal test,f,ann,0.140845,0.293333
+Internal test,f,ann,0.15493,0.293333
+Internal test,f,ann,0.15493,0.306667
+Internal test,f,ann,0.15493,0.32
+Internal test,f,ann,0.169014,0.32
+Internal test,f,ann,0.169014,0.333333
+Internal test,f,ann,0.183099,0.333333
+Internal test,f,ann,0.183099,0.346667
+Internal test,f,ann,0.183099,0.36
+Internal test,f,ann,0.197183,0.36
+Internal test,f,ann,0.197183,0.373333
+Internal test,f,ann,0.197183,0.386667
+Internal test,f,ann,0.211268,0.386667
+Internal test,f,ann,0.225352,0.386667
+Internal test,f,ann,0.239437,0.386667
+Internal test,f,ann,0.253521,0.386667
+Internal test,f,ann,0.253521,0.4
+Internal test,f,ann,0.253521,0.413333
+Internal test,f,ann,0.253521,0.426667
+Internal test,f,ann,0.253521,0.44
+Internal test,f,ann,0.267606,0.44
+Internal test,f,ann,0.28169,0.44
+Internal test,f,ann,0.295775,0.44
+Internal test,f,ann,0.309859,0.44
+Internal test,f,ann,0.309859,0.453333
+Internal test,f,ann,0.309859,0.466667
+Internal test,f,ann,0.323944,0.466667
+Internal test,f,ann,0.323944,0.48
+Internal test,f,ann,0.338028,0.48
+Internal test,f,ann,0.352113,0.48
+Internal test,f,ann,0.352113,0.493333
+Internal test,f,ann,0.366197,0.493333
+Internal test,f,ann,0.380282,0.493333
+Internal test,f,ann,0.394366,0.493333
+Internal test,f,ann,0.394366,0.506667
+Internal test,f,ann,0.408451,0.506667
+Internal test,f,ann,0.408451,0.52
+Internal test,f,ann,0.408451,0.533333
+Internal test,f,ann,0.422535,0.533333
+Internal test,f,ann,0.422535,0.546667
+Internal test,f,ann,0.422535,0.56
+Internal test,f,ann,0.43662,0.56
+Internal test,f,ann,0.43662,0.573333
+Internal test,f,ann,0.450704,0.573333
+Internal test,f,ann,0.450704,0.586667
+Internal test,f,ann,0.450704,0.6
+Internal test,f,ann,0.464789,0.6
+Internal test,f,ann,0.478873,0.6
+Internal test,f,ann,0.492958,0.6
+Internal test,f,ann,0.492958,0.613333
+Internal test,f,ann,0.507042,0.613333
+Internal test,f,ann,0.507042,0.626667
+Internal test,f,ann,0.507042,0.64
+Internal test,f,ann,0.507042,0.653333
+Internal test,f,ann,0.507042,0.666667
+Internal test,f,ann,0.507042,0.68
+Internal test,f,ann,0.507042,0.693333
+Internal test,f,ann,0.507042,0.706667
+Internal test,f,ann,0.521127,0.706667
+Internal test,f,ann,0.521127,0.72
+Internal test,f,ann,0.535211,0.72
+Internal test,f,ann,0.549296,0.72
+Internal test,f,ann,0.56338,0.72
+Internal test,f,ann,0.577465,0.72
+Internal test,f,ann,0.577465,0.733333
+Internal test,f,ann,0.577465,0.746667
+Internal test,f,ann,0.577465,0.76
+Internal test,f,ann,0.591549,0.76
+Internal test,f,ann,0.605634,0.76
+Internal test,f,ann,0.619718,0.76
+Internal test,f,ann,0.619718,0.773333
+Internal test,f,ann,0.633803,0.773333
+Internal test,f,ann,0.647887,0.773333
+Internal test,f,ann,0.647887,0.786667
+Internal test,f,ann,0.647887,0.8
+Internal test,f,ann,0.661972,0.8
+Internal test,f,ann,0.661972,0.813333
+Internal test,f,ann,0.676056,0.813333
+Internal test,f,ann,0.690141,0.813333
+Internal test,f,ann,0.704225,0.813333
+Internal test,f,ann,0.704225,0.826667
+Internal test,f,ann,0.704225,0.84
+Internal test,f,ann,0.704225,0.853333
+Internal test,f,ann,0.71831,0.853333
+Internal test,f,ann,0.732394,0.853333
+Internal test,f,ann,0.746479,0.853333
+Internal test,f,ann,0.746479,0.866667
+Internal test,f,ann,0.760563,0.866667
+Internal test,f,ann,0.774648,0.866667
+Internal test,f,ann,0.788732,0.866667
+Internal test,f,ann,0.802817,0.866667
+Internal test,f,ann,0.802817,0.88
+Internal test,f,ann,0.816901,0.88
+Internal test,f,ann,0.816901,0.893333
+Internal test,f,ann,0.830986,0.893333
+Internal test,f,ann,0.830986,0.906667
+Internal test,f,ann,0.84507,0.906667
+Internal test,f,ann,0.859155,0.906667
+Internal test,f,ann,0.859155,0.92
+Internal test,f,ann,0.873239,0.92
+Internal test,f,ann,0.873239,0.933333
+Internal test,f,ann,0.873239,0.946667
+Internal test,f,ann,0.873239,0.96
+Internal test,f,ann,0.873239,0.973333
+Internal test,f,ann,0.887324,0.973333
+Internal test,f,ann,0.901408,0.973333
+Internal test,f,ann,0.915493,0.973333
+Internal test,f,ann,0.915493,0.986667
+Internal test,f,ann,0.929577,0.986667
+Internal test,f,ann,0.943662,0.986667
+Internal test,f,ann,0.957746,0.986667
+Internal test,f,ann,0.971831,0.986667
+Internal test,f,ann,0.985915,0.986667
+Internal test,f,ann,1,0.986667
+Internal test,f,ann,1,1
+Internal test,f,knn,0,0
+Internal test,f,knn,0.028169,0.053333
+Internal test,f,knn,0.056338,0.16
+Internal test,f,knn,0.070423,0.16
+Internal test,f,knn,0.140845,0.293333
+Internal test,f,knn,0.225352,0.386667
+Internal test,f,knn,0.338028,0.426667
+Internal test,f,knn,0.422535,0.56
+Internal test,f,knn,0.549296,0.68
+Internal test,f,knn,0.676056,0.813333
+Internal test,f,knn,0.873239,0.893333
+Internal test,f,knn,0.929577,0.92
+Internal test,f,knn,1,0.973333
+Internal test,f,knn,1,0.986667
+Internal test,f,knn,1,1
+Internal test,f,logreg,0,0
+Internal test,f,logreg,0,0.013333
+Internal test,f,logreg,0.014085,0.013333
+Internal test,f,logreg,0.028169,0.013333
+Internal test,f,logreg,0.028169,0.026667
+Internal test,f,logreg,0.042254,0.026667
+Internal test,f,logreg,0.042254,0.04
+Internal test,f,logreg,0.042254,0.053333
+Internal test,f,logreg,0.056338,0.053333
+Internal test,f,logreg,0.070423,0.053333
+Internal test,f,logreg,0.070423,0.066667
+Internal test,f,logreg,0.084507,0.066667
+Internal test,f,logreg,0.084507,0.08
+Internal test,f,logreg,0.084507,0.093333
+Internal test,f,logreg,0.084507,0.106667
+Internal test,f,logreg,0.084507,0.12
+Internal test,f,logreg,0.098592,0.12
+Internal test,f,logreg,0.098592,0.133333
+Internal test,f,logreg,0.098592,0.146667
+Internal test,f,logreg,0.098592,0.16
+Internal test,f,logreg,0.112676,0.16
+Internal test,f,logreg,0.112676,0.173333
+Internal test,f,logreg,0.126761,0.173333
+Internal test,f,logreg,0.126761,0.186667
+Internal test,f,logreg,0.126761,0.2
+Internal test,f,logreg,0.126761,0.213333
+Internal test,f,logreg,0.126761,0.226667
+Internal test,f,logreg,0.140845,0.226667
+Internal test,f,logreg,0.140845,0.24
+Internal test,f,logreg,0.15493,0.24
+Internal test,f,logreg,0.15493,0.253333
+Internal test,f,logreg,0.169014,0.253333
+Internal test,f,logreg,0.169014,0.266667
+Internal test,f,logreg,0.183099,0.266667
+Internal test,f,logreg,0.197183,0.266667
+Internal test,f,logreg,0.197183,0.28
+Internal test,f,logreg,0.197183,0.293333
+Internal test,f,logreg,0.197183,0.306667
+Internal test,f,logreg,0.197183,0.32
+Internal test,f,logreg,0.197183,0.333333
+Internal test,f,logreg,0.197183,0.346667
+Internal test,f,logreg,0.197183,0.36
+Internal test,f,logreg,0.211268,0.36
+Internal test,f,logreg,0.211268,0.373333
+Internal test,f,logreg,0.225352,0.373333
+Internal test,f,logreg,0.239437,0.373333
+Internal test,f,logreg,0.253521,0.373333
+Internal test,f,logreg,0.253521,0.386667
+Internal test,f,logreg,0.253521,0.4
+Internal test,f,logreg,0.253521,0.413333
+Internal test,f,logreg,0.253521,0.426667
+Internal test,f,logreg,0.267606,0.426667
+Internal test,f,logreg,0.267606,0.44
+Internal test,f,logreg,0.28169,0.44
+Internal test,f,logreg,0.295775,0.44
+Internal test,f,logreg,0.309859,0.44
+Internal test,f,logreg,0.323944,0.44
+Internal test,f,logreg,0.338028,0.44
+Internal test,f,logreg,0.338028,0.453333
+Internal test,f,logreg,0.352113,0.453333
+Internal test,f,logreg,0.352113,0.466667
+Internal test,f,logreg,0.366197,0.466667
+Internal test,f,logreg,0.380282,0.466667
+Internal test,f,logreg,0.380282,0.48
+Internal test,f,logreg,0.394366,0.48
+Internal test,f,logreg,0.394366,0.493333
+Internal test,f,logreg,0.394366,0.506667
+Internal test,f,logreg,0.408451,0.506667
+Internal test,f,logreg,0.408451,0.52
+Internal test,f,logreg,0.408451,0.533333
+Internal test,f,logreg,0.408451,0.546667
+Internal test,f,logreg,0.422535,0.546667
+Internal test,f,logreg,0.43662,0.546667
+Internal test,f,logreg,0.43662,0.56
+Internal test,f,logreg,0.450704,0.56
+Internal test,f,logreg,0.464789,0.56
+Internal test,f,logreg,0.464789,0.573333
+Internal test,f,logreg,0.478873,0.573333
+Internal test,f,logreg,0.478873,0.586667
+Internal test,f,logreg,0.492958,0.586667
+Internal test,f,logreg,0.492958,0.6
+Internal test,f,logreg,0.507042,0.6
+Internal test,f,logreg,0.507042,0.613333
+Internal test,f,logreg,0.507042,0.626667
+Internal test,f,logreg,0.507042,0.64
+Internal test,f,logreg,0.507042,0.653333
+Internal test,f,logreg,0.521127,0.653333
+Internal test,f,logreg,0.521127,0.666667
+Internal test,f,logreg,0.535211,0.666667
+Internal test,f,logreg,0.535211,0.68
+Internal test,f,logreg,0.535211,0.693333
+Internal test,f,logreg,0.549296,0.693333
+Internal test,f,logreg,0.549296,0.706667
+Internal test,f,logreg,0.549296,0.72
+Internal test,f,logreg,0.56338,0.72
+Internal test,f,logreg,0.577465,0.72
+Internal test,f,logreg,0.591549,0.72
+Internal test,f,logreg,0.591549,0.733333
+Internal test,f,logreg,0.591549,0.746667
+Internal test,f,logreg,0.605634,0.746667
+Internal test,f,logreg,0.605634,0.76
+Internal test,f,logreg,0.619718,0.76
+Internal test,f,logreg,0.633803,0.76
+Internal test,f,logreg,0.633803,0.773333
+Internal test,f,logreg,0.633803,0.786667
+Internal test,f,logreg,0.647887,0.786667
+Internal test,f,logreg,0.661972,0.786667
+Internal test,f,logreg,0.661972,0.8
+Internal test,f,logreg,0.676056,0.8
+Internal test,f,logreg,0.690141,0.8
+Internal test,f,logreg,0.690141,0.813333
+Internal test,f,logreg,0.704225,0.813333
+Internal test,f,logreg,0.704225,0.826667
+Internal test,f,logreg,0.71831,0.826667
+Internal test,f,logreg,0.732394,0.826667
+Internal test,f,logreg,0.732394,0.84
+Internal test,f,logreg,0.746479,0.84
+Internal test,f,logreg,0.760563,0.84
+Internal test,f,logreg,0.760563,0.853333
+Internal test,f,logreg,0.760563,0.866667
+Internal test,f,logreg,0.760563,0.88
+Internal test,f,logreg,0.774648,0.88
+Internal test,f,logreg,0.788732,0.88
+Internal test,f,logreg,0.802817,0.88
+Internal test,f,logreg,0.816901,0.88
+Internal test,f,logreg,0.816901,0.893333
+Internal test,f,logreg,0.816901,0.906667
+Internal test,f,logreg,0.816901,0.92
+Internal test,f,logreg,0.830986,0.92
+Internal test,f,logreg,0.84507,0.92
+Internal test,f,logreg,0.84507,0.933333
+Internal test,f,logreg,0.859155,0.933333
+Internal test,f,logreg,0.873239,0.933333
+Internal test,f,logreg,0.887324,0.933333
+Internal test,f,logreg,0.887324,0.946667
+Internal test,f,logreg,0.901408,0.946667
+Internal test,f,logreg,0.915493,0.946667
+Internal test,f,logreg,0.915493,0.96
+Internal test,f,logreg,0.915493,0.973333
+Internal test,f,logreg,0.929577,0.973333
+Internal test,f,logreg,0.943662,0.973333
+Internal test,f,logreg,0.957746,0.973333
+Internal test,f,logreg,0.971831,0.973333
+Internal test,f,logreg,0.985915,0.973333
+Internal test,f,logreg,0.985915,0.986667
+Internal test,f,logreg,0.985915,1
+Internal test,f,logreg,1,1
+GSE111942,g,rf,0,0
+GSE111942,g,rf,0,0.04
+GSE111942,g,rf,0,0.08
+GSE111942,g,rf,0.055556,0.08
+GSE111942,g,rf,0.055556,0.12
+GSE111942,g,rf,0.055556,0.2
+GSE111942,g,rf,0.055556,0.24
+GSE111942,g,rf,0.111111,0.24
+GSE111942,g,rf,0.222222,0.24
+GSE111942,g,rf,0.277778,0.24
+GSE111942,g,rf,0.611111,0.4
+GSE111942,g,rf,0.611111,0.52
+GSE111942,g,rf,0.666667,0.52
+GSE111942,g,rf,0.666667,0.56
+GSE111942,g,rf,0.777778,0.68
+GSE111942,g,rf,0.888889,0.68
+GSE111942,g,rf,0.888889,0.72
+GSE111942,g,rf,0.888889,0.8
+GSE111942,g,rf,0.888889,0.84
+GSE111942,g,rf,1,0.84
+GSE111942,g,rf,1,0.88
+GSE111942,g,rf,1,0.92
+GSE111942,g,rf,1,0.96
+GSE111942,g,rf,1,1
+GSE111942,g,svm,0,0
+GSE111942,g,svm,0.055556,0
+GSE111942,g,svm,0.055556,0.04
+GSE111942,g,svm,0.055556,0.08
+GSE111942,g,svm,0.111111,0.08
+GSE111942,g,svm,0.111111,0.12
+GSE111942,g,svm,0.166667,0.12
+GSE111942,g,svm,0.222222,0.12
+GSE111942,g,svm,0.222222,0.16
+GSE111942,g,svm,0.222222,0.2
+GSE111942,g,svm,0.277778,0.2
+GSE111942,g,svm,0.277778,0.24
+GSE111942,g,svm,0.333333,0.24
+GSE111942,g,svm,0.388889,0.24
+GSE111942,g,svm,0.444444,0.24
+GSE111942,g,svm,0.5,0.24
+GSE111942,g,svm,0.555556,0.24
+GSE111942,g,svm,0.555556,0.28
+GSE111942,g,svm,0.611111,0.28
+GSE111942,g,svm,0.666667,0.28
+GSE111942,g,svm,0.722222,0.28
+GSE111942,g,svm,0.722222,0.32
+GSE111942,g,svm,0.777778,0.32
+GSE111942,g,svm,0.833333,0.32
+GSE111942,g,svm,0.888889,0.32
+GSE111942,g,svm,0.888889,0.36
+GSE111942,g,svm,0.888889,0.4
+GSE111942,g,svm,0.888889,0.44
+GSE111942,g,svm,0.888889,0.48
+GSE111942,g,svm,0.944444,0.48
+GSE111942,g,svm,0.944444,0.52
+GSE111942,g,svm,0.944444,0.56
+GSE111942,g,svm,1,0.56
+GSE111942,g,svm,1,0.6
+GSE111942,g,svm,1,0.64
+GSE111942,g,svm,1,0.68
+GSE111942,g,svm,1,0.72
+GSE111942,g,svm,1,0.76
+GSE111942,g,svm,1,0.8
+GSE111942,g,svm,1,0.84
+GSE111942,g,svm,1,0.88
+GSE111942,g,svm,1,0.92
+GSE111942,g,svm,1,0.96
+GSE111942,g,svm,1,1
+GSE111942,g,xgboost,0,0
+GSE111942,g,xgboost,0,0.4
+GSE111942,g,xgboost,1,1
+GSE111942,g,ann,0,0
+GSE111942,g,ann,0.277778,0.16
+GSE111942,g,ann,0.277778,0.2
+GSE111942,g,ann,0.333333,0.2
+GSE111942,g,ann,0.388889,0.2
+GSE111942,g,ann,0.444444,0.2
+GSE111942,g,ann,0.444444,0.24
+GSE111942,g,ann,0.5,0.24
+GSE111942,g,ann,0.555556,0.24
+GSE111942,g,ann,0.555556,0.28
+GSE111942,g,ann,0.555556,0.32
+GSE111942,g,ann,0.611111,0.32
+GSE111942,g,ann,0.666667,0.32
+GSE111942,g,ann,0.666667,0.36
+GSE111942,g,ann,0.722222,0.36
+GSE111942,g,ann,0.722222,0.4
+GSE111942,g,ann,0.722222,0.44
+GSE111942,g,ann,0.777778,0.44
+GSE111942,g,ann,0.833333,0.44
+GSE111942,g,ann,0.888889,0.44
+GSE111942,g,ann,0.944444,0.44
+GSE111942,g,ann,0.944444,0.48
+GSE111942,g,ann,0.944444,0.52
+GSE111942,g,ann,0.944444,0.56
+GSE111942,g,ann,0.944444,0.6
+GSE111942,g,ann,0.944444,0.64
+GSE111942,g,ann,0.944444,0.68
+GSE111942,g,ann,0.944444,0.72
+GSE111942,g,ann,0.944444,0.76
+GSE111942,g,ann,0.944444,0.8
+GSE111942,g,ann,0.944444,0.84
+GSE111942,g,ann,0.944444,0.88
+GSE111942,g,ann,0.944444,0.92
+GSE111942,g,ann,1,0.92
+GSE111942,g,ann,1,0.96
+GSE111942,g,ann,1,1
+GSE111942,g,knn,0,0
+GSE111942,g,knn,0.111111,0.04
+GSE111942,g,knn,0.444444,0.36
+GSE111942,g,knn,0.777778,0.76
+GSE111942,g,knn,0.777778,0.8
+GSE111942,g,knn,1,0.96
+GSE111942,g,knn,1,1
+GSE111942,g,logreg,0,0
+GSE111942,g,logreg,0.055556,0
+GSE111942,g,logreg,0.055556,0.04
+GSE111942,g,logreg,0.055556,0.08
+GSE111942,g,logreg,0.111111,0.08
+GSE111942,g,logreg,0.111111,0.12
+GSE111942,g,logreg,0.166667,0.12
+GSE111942,g,logreg,0.222222,0.12
+GSE111942,g,logreg,0.277778,0.12
+GSE111942,g,logreg,0.277778,0.16
+GSE111942,g,logreg,0.333333,0.16
+GSE111942,g,logreg,0.388889,0.16
+GSE111942,g,logreg,0.388889,0.2
+GSE111942,g,logreg,0.388889,0.24
+GSE111942,g,logreg,0.444444,0.24
+GSE111942,g,logreg,0.5,0.24
+GSE111942,g,logreg,0.555556,0.24
+GSE111942,g,logreg,0.611111,0.24
+GSE111942,g,logreg,0.611111,0.28
+GSE111942,g,logreg,0.666667,0.28
+GSE111942,g,logreg,0.722222,0.28
+GSE111942,g,logreg,0.777778,0.28
+GSE111942,g,logreg,0.833333,0.28
+GSE111942,g,logreg,0.833333,0.32
+GSE111942,g,logreg,0.833333,0.36
+GSE111942,g,logreg,0.833333,0.4
+GSE111942,g,logreg,0.888889,0.4
+GSE111942,g,logreg,0.944444,0.4
+GSE111942,g,logreg,0.944444,0.44
+GSE111942,g,logreg,0.944444,0.48
+GSE111942,g,logreg,0.944444,0.52
+GSE111942,g,logreg,0.944444,0.56
+GSE111942,g,logreg,0.944444,0.6
+GSE111942,g,logreg,0.944444,0.64
+GSE111942,g,logreg,0.944444,0.68
+GSE111942,g,logreg,0.944444,0.72
+GSE111942,g,logreg,0.944444,0.76
+GSE111942,g,logreg,0.944444,0.8
+GSE111942,g,logreg,0.944444,0.84
+GSE111942,g,logreg,1,0.84
+GSE111942,g,logreg,1,0.88
+GSE111942,g,logreg,1,0.92
+GSE111942,g,logreg,1,0.96
+GSE111942,g,logreg,1,1
+E-MTAB-6988,h,rf,0,0
+E-MTAB-6988,h,rf,0.015385,0
+E-MTAB-6988,h,rf,0.030769,0
+E-MTAB-6988,h,rf,0.061538,0
+E-MTAB-6988,h,rf,0.076923,0
+E-MTAB-6988,h,rf,0.092308,0
+E-MTAB-6988,h,rf,0.092308,0.030769
+E-MTAB-6988,h,rf,0.107692,0.030769
+E-MTAB-6988,h,rf,0.123077,0.030769
+E-MTAB-6988,h,rf,0.123077,0.046154
+E-MTAB-6988,h,rf,0.123077,0.061538
+E-MTAB-6988,h,rf,0.123077,0.076923
+E-MTAB-6988,h,rf,0.138462,0.092308
+E-MTAB-6988,h,rf,0.153846,0.092308
+E-MTAB-6988,h,rf,0.153846,0.123077
+E-MTAB-6988,h,rf,0.153846,0.138462
+E-MTAB-6988,h,rf,0.169231,0.169231
+E-MTAB-6988,h,rf,0.2,0.169231
+E-MTAB-6988,h,rf,0.215385,0.169231
+E-MTAB-6988,h,rf,0.261538,0.184615
+E-MTAB-6988,h,rf,0.276923,0.184615
+E-MTAB-6988,h,rf,0.323077,0.230769
+E-MTAB-6988,h,rf,0.323077,0.246154
+E-MTAB-6988,h,rf,0.323077,0.261538
+E-MTAB-6988,h,rf,0.323077,0.276923
+E-MTAB-6988,h,rf,0.338462,0.292308
+E-MTAB-6988,h,rf,0.353846,0.292308
+E-MTAB-6988,h,rf,0.369231,0.307692
+E-MTAB-6988,h,rf,0.384615,0.323077
+E-MTAB-6988,h,rf,0.4,0.323077
+E-MTAB-6988,h,rf,0.415385,0.353846
+E-MTAB-6988,h,rf,0.430769,0.353846
+E-MTAB-6988,h,rf,0.446154,0.369231
+E-MTAB-6988,h,rf,0.446154,0.4
+E-MTAB-6988,h,rf,0.461538,0.415385
+E-MTAB-6988,h,rf,0.492308,0.415385
+E-MTAB-6988,h,rf,0.507692,0.446154
+E-MTAB-6988,h,rf,0.523077,0.446154
+E-MTAB-6988,h,rf,0.538462,0.476923
+E-MTAB-6988,h,rf,0.569231,0.492308
+E-MTAB-6988,h,rf,0.569231,0.507692
+E-MTAB-6988,h,rf,0.569231,0.553846
+E-MTAB-6988,h,rf,0.615385,0.553846
+E-MTAB-6988,h,rf,0.630769,0.553846
+E-MTAB-6988,h,rf,0.646154,0.553846
+E-MTAB-6988,h,rf,0.661538,0.569231
+E-MTAB-6988,h,rf,0.676923,0.584615
+E-MTAB-6988,h,rf,0.707692,0.584615
+E-MTAB-6988,h,rf,0.753846,0.630769
+E-MTAB-6988,h,rf,0.753846,0.676923
+E-MTAB-6988,h,rf,0.769231,0.676923
+E-MTAB-6988,h,rf,0.784615,0.707692
+E-MTAB-6988,h,rf,0.8,0.707692
+E-MTAB-6988,h,rf,0.8,0.723077
+E-MTAB-6988,h,rf,0.8,0.738462
+E-MTAB-6988,h,rf,0.8,0.753846
+E-MTAB-6988,h,rf,0.830769,0.753846
+E-MTAB-6988,h,rf,0.846154,0.769231
+E-MTAB-6988,h,rf,0.861538,0.846154
+E-MTAB-6988,h,rf,0.876923,0.846154
+E-MTAB-6988,h,rf,0.876923,0.861538
+E-MTAB-6988,h,rf,0.876923,0.876923
+E-MTAB-6988,h,rf,0.892308,0.876923
+E-MTAB-6988,h,rf,0.923077,0.923077
+E-MTAB-6988,h,rf,0.938462,0.923077
+E-MTAB-6988,h,rf,0.938462,0.938462
+E-MTAB-6988,h,rf,0.969231,0.938462
+E-MTAB-6988,h,rf,0.969231,0.953846
+E-MTAB-6988,h,rf,0.969231,0.969231
+E-MTAB-6988,h,rf,0.984615,0.969231
+E-MTAB-6988,h,rf,0.984615,0.984615
+E-MTAB-6988,h,rf,0.984615,1
+E-MTAB-6988,h,rf,1,1
+E-MTAB-6988,h,svm,0,0
+E-MTAB-6988,h,svm,0.015385,0
+E-MTAB-6988,h,svm,0.030769,0
+E-MTAB-6988,h,svm,0.030769,0.015385
+E-MTAB-6988,h,svm,0.046154,0.015385
+E-MTAB-6988,h,svm,0.046154,0.030769
+E-MTAB-6988,h,svm,0.061538,0.030769
+E-MTAB-6988,h,svm,0.076923,0.030769
+E-MTAB-6988,h,svm,0.076923,0.046154
+E-MTAB-6988,h,svm,0.076923,0.061538
+E-MTAB-6988,h,svm,0.092308,0.061538
+E-MTAB-6988,h,svm,0.092308,0.076923
+E-MTAB-6988,h,svm,0.092308,0.092308
+E-MTAB-6988,h,svm,0.092308,0.107692
+E-MTAB-6988,h,svm,0.092308,0.123077
+E-MTAB-6988,h,svm,0.092308,0.138462
+E-MTAB-6988,h,svm,0.092308,0.153846
+E-MTAB-6988,h,svm,0.092308,0.169231
+E-MTAB-6988,h,svm,0.092308,0.184615
+E-MTAB-6988,h,svm,0.107692,0.184615
+E-MTAB-6988,h,svm,0.123077,0.184615
+E-MTAB-6988,h,svm,0.123077,0.2
+E-MTAB-6988,h,svm,0.123077,0.215385
+E-MTAB-6988,h,svm,0.123077,0.230769
+E-MTAB-6988,h,svm,0.138462,0.230769
+E-MTAB-6988,h,svm,0.138462,0.246154
+E-MTAB-6988,h,svm,0.153846,0.246154
+E-MTAB-6988,h,svm,0.169231,0.246154
+E-MTAB-6988,h,svm,0.169231,0.261538
+E-MTAB-6988,h,svm,0.184615,0.261538
+E-MTAB-6988,h,svm,0.2,0.261538
+E-MTAB-6988,h,svm,0.2,0.276923
+E-MTAB-6988,h,svm,0.2,0.292308
+E-MTAB-6988,h,svm,0.2,0.307692
+E-MTAB-6988,h,svm,0.215385,0.307692
+E-MTAB-6988,h,svm,0.215385,0.323077
+E-MTAB-6988,h,svm,0.230769,0.323077
+E-MTAB-6988,h,svm,0.230769,0.338462
+E-MTAB-6988,h,svm,0.230769,0.353846
+E-MTAB-6988,h,svm,0.230769,0.369231
+E-MTAB-6988,h,svm,0.246154,0.369231
+E-MTAB-6988,h,svm,0.246154,0.384615
+E-MTAB-6988,h,svm,0.261538,0.384615
+E-MTAB-6988,h,svm,0.261538,0.4
+E-MTAB-6988,h,svm,0.261538,0.415385
+E-MTAB-6988,h,svm,0.261538,0.430769
+E-MTAB-6988,h,svm,0.261538,0.446154
+E-MTAB-6988,h,svm,0.276923,0.446154
+E-MTAB-6988,h,svm,0.292308,0.446154
+E-MTAB-6988,h,svm,0.307692,0.446154
+E-MTAB-6988,h,svm,0.323077,0.446154
+E-MTAB-6988,h,svm,0.323077,0.461538
+E-MTAB-6988,h,svm,0.338462,0.461538
+E-MTAB-6988,h,svm,0.353846,0.461538
+E-MTAB-6988,h,svm,0.369231,0.461538
+E-MTAB-6988,h,svm,0.369231,0.476923
+E-MTAB-6988,h,svm,0.369231,0.492308
+E-MTAB-6988,h,svm,0.384615,0.492308
+E-MTAB-6988,h,svm,0.384615,0.507692
+E-MTAB-6988,h,svm,0.4,0.507692
+E-MTAB-6988,h,svm,0.4,0.523077
+E-MTAB-6988,h,svm,0.4,0.538462
+E-MTAB-6988,h,svm,0.415385,0.538462
+E-MTAB-6988,h,svm,0.415385,0.553846
+E-MTAB-6988,h,svm,0.430769,0.553846
+E-MTAB-6988,h,svm,0.430769,0.569231
+E-MTAB-6988,h,svm,0.430769,0.584615
+E-MTAB-6988,h,svm,0.446154,0.584615
+E-MTAB-6988,h,svm,0.461538,0.584615
+E-MTAB-6988,h,svm,0.476923,0.584615
+E-MTAB-6988,h,svm,0.492308,0.584615
+E-MTAB-6988,h,svm,0.507692,0.584615
+E-MTAB-6988,h,svm,0.523077,0.584615
+E-MTAB-6988,h,svm,0.523077,0.6
+E-MTAB-6988,h,svm,0.538462,0.6
+E-MTAB-6988,h,svm,0.538462,0.615385
+E-MTAB-6988,h,svm,0.553846,0.615385
+E-MTAB-6988,h,svm,0.553846,0.630769
+E-MTAB-6988,h,svm,0.553846,0.646154
+E-MTAB-6988,h,svm,0.569231,0.646154
+E-MTAB-6988,h,svm,0.584615,0.646154
+E-MTAB-6988,h,svm,0.6,0.646154
+E-MTAB-6988,h,svm,0.615385,0.646154
+E-MTAB-6988,h,svm,0.630769,0.646154
+E-MTAB-6988,h,svm,0.630769,0.661538
+E-MTAB-6988,h,svm,0.630769,0.676923
+E-MTAB-6988,h,svm,0.646154,0.676923
+E-MTAB-6988,h,svm,0.661538,0.676923
+E-MTAB-6988,h,svm,0.661538,0.692308
+E-MTAB-6988,h,svm,0.676923,0.692308
+E-MTAB-6988,h,svm,0.676923,0.707692
+E-MTAB-6988,h,svm,0.676923,0.723077
+E-MTAB-6988,h,svm,0.676923,0.738462
+E-MTAB-6988,h,svm,0.676923,0.753846
+E-MTAB-6988,h,svm,0.692308,0.753846
+E-MTAB-6988,h,svm,0.692308,0.769231
+E-MTAB-6988,h,svm,0.692308,0.784615
+E-MTAB-6988,h,svm,0.692308,0.8
+E-MTAB-6988,h,svm,0.692308,0.815385
+E-MTAB-6988,h,svm,0.707692,0.815385
+E-MTAB-6988,h,svm,0.723077,0.815385
+E-MTAB-6988,h,svm,0.738462,0.815385
+E-MTAB-6988,h,svm,0.753846,0.815385
+E-MTAB-6988,h,svm,0.769231,0.815385
+E-MTAB-6988,h,svm,0.784615,0.815385
+E-MTAB-6988,h,svm,0.8,0.815385
+E-MTAB-6988,h,svm,0.815385,0.815385
+E-MTAB-6988,h,svm,0.830769,0.815385
+E-MTAB-6988,h,svm,0.830769,0.830769
+E-MTAB-6988,h,svm,0.830769,0.846154
+E-MTAB-6988,h,svm,0.830769,0.861538
+E-MTAB-6988,h,svm,0.830769,0.876923
+E-MTAB-6988,h,svm,0.830769,0.892308
+E-MTAB-6988,h,svm,0.846154,0.892308
+E-MTAB-6988,h,svm,0.846154,0.907692
+E-MTAB-6988,h,svm,0.861538,0.907692
+E-MTAB-6988,h,svm,0.861538,0.923077
+E-MTAB-6988,h,svm,0.876923,0.923077
+E-MTAB-6988,h,svm,0.876923,0.938462
+E-MTAB-6988,h,svm,0.892308,0.938462
+E-MTAB-6988,h,svm,0.907692,0.938462
+E-MTAB-6988,h,svm,0.923077,0.938462
+E-MTAB-6988,h,svm,0.938462,0.938462
+E-MTAB-6988,h,svm,0.953846,0.938462
+E-MTAB-6988,h,svm,0.953846,0.953846
+E-MTAB-6988,h,svm,0.969231,0.953846
+E-MTAB-6988,h,svm,0.969231,0.969231
+E-MTAB-6988,h,svm,0.969231,0.984615
+E-MTAB-6988,h,svm,0.969231,1
+E-MTAB-6988,h,svm,0.984615,1
+E-MTAB-6988,h,svm,1,1
+E-MTAB-6988,h,xgboost,0,0
+E-MTAB-6988,h,xgboost,0,0.015385
+E-MTAB-6988,h,xgboost,0.030769,0.015385
+E-MTAB-6988,h,xgboost,0.030769,0.030769
+E-MTAB-6988,h,xgboost,0.046154,0.030769
+E-MTAB-6988,h,xgboost,0.184615,0.123077
+E-MTAB-6988,h,xgboost,0.292308,0.2
+E-MTAB-6988,h,xgboost,0.723077,0.661538
+E-MTAB-6988,h,xgboost,0.876923,0.861538
+E-MTAB-6988,h,xgboost,0.876923,0.876923
+E-MTAB-6988,h,xgboost,0.892308,0.876923
+E-MTAB-6988,h,xgboost,0.953846,0.923077
+E-MTAB-6988,h,xgboost,0.984615,0.938462
+E-MTAB-6988,h,xgboost,1,0.953846
+E-MTAB-6988,h,xgboost,1,0.984615
+E-MTAB-6988,h,xgboost,1,1
+E-MTAB-6988,h,ann,0,0
+E-MTAB-6988,h,ann,0,0.015385
+E-MTAB-6988,h,ann,0,0.030769
+E-MTAB-6988,h,ann,0,0.046154
+E-MTAB-6988,h,ann,0,0.061538
+E-MTAB-6988,h,ann,0.015385,0.061538
+E-MTAB-6988,h,ann,0.030769,0.061538
+E-MTAB-6988,h,ann,0.046154,0.061538
+E-MTAB-6988,h,ann,0.061538,0.061538
+E-MTAB-6988,h,ann,0.076923,0.061538
+E-MTAB-6988,h,ann,0.076923,0.076923
+E-MTAB-6988,h,ann,0.076923,0.092308
+E-MTAB-6988,h,ann,0.076923,0.107692
+E-MTAB-6988,h,ann,0.076923,0.123077
+E-MTAB-6988,h,ann,0.092308,0.123077
+E-MTAB-6988,h,ann,0.092308,0.138462
+E-MTAB-6988,h,ann,0.107692,0.138462
+E-MTAB-6988,h,ann,0.107692,0.153846
+E-MTAB-6988,h,ann,0.123077,0.153846
+E-MTAB-6988,h,ann,0.123077,0.169231
+E-MTAB-6988,h,ann,0.138462,0.169231
+E-MTAB-6988,h,ann,0.153846,0.169231
+E-MTAB-6988,h,ann,0.153846,0.184615
+E-MTAB-6988,h,ann,0.169231,0.184615
+E-MTAB-6988,h,ann,0.184615,0.184615
+E-MTAB-6988,h,ann,0.184615,0.2
+E-MTAB-6988,h,ann,0.184615,0.215385
+E-MTAB-6988,h,ann,0.2,0.215385
+E-MTAB-6988,h,ann,0.215385,0.215385
+E-MTAB-6988,h,ann,0.230769,0.215385
+E-MTAB-6988,h,ann,0.246154,0.215385
+E-MTAB-6988,h,ann,0.261538,0.215385
+E-MTAB-6988,h,ann,0.261538,0.230769
+E-MTAB-6988,h,ann,0.276923,0.230769
+E-MTAB-6988,h,ann,0.292308,0.230769
+E-MTAB-6988,h,ann,0.307692,0.230769
+E-MTAB-6988,h,ann,0.323077,0.230769
+E-MTAB-6988,h,ann,0.338462,0.230769
+E-MTAB-6988,h,ann,0.338462,0.246154
+E-MTAB-6988,h,ann,0.338462,0.261538
+E-MTAB-6988,h,ann,0.353846,0.261538
+E-MTAB-6988,h,ann,0.369231,0.261538
+E-MTAB-6988,h,ann,0.384615,0.261538
+E-MTAB-6988,h,ann,0.4,0.261538
+E-MTAB-6988,h,ann,0.415385,0.261538
+E-MTAB-6988,h,ann,0.430769,0.261538
+E-MTAB-6988,h,ann,0.446154,0.261538
+E-MTAB-6988,h,ann,0.446154,0.276923
+E-MTAB-6988,h,ann,0.446154,0.292308
+E-MTAB-6988,h,ann,0.446154,0.307692
+E-MTAB-6988,h,ann,0.446154,0.323077
+E-MTAB-6988,h,ann,0.446154,0.338462
+E-MTAB-6988,h,ann,0.461538,0.338462
+E-MTAB-6988,h,ann,0.461538,0.353846
+E-MTAB-6988,h,ann,0.476923,0.353846
+E-MTAB-6988,h,ann,0.492308,0.353846
+E-MTAB-6988,h,ann,0.507692,0.353846
+E-MTAB-6988,h,ann,0.507692,0.369231
+E-MTAB-6988,h,ann,0.507692,0.384615
+E-MTAB-6988,h,ann,0.507692,0.4
+E-MTAB-6988,h,ann,0.523077,0.4
+E-MTAB-6988,h,ann,0.538462,0.4
+E-MTAB-6988,h,ann,0.538462,0.415385
+E-MTAB-6988,h,ann,0.553846,0.415385
+E-MTAB-6988,h,ann,0.553846,0.430769
+E-MTAB-6988,h,ann,0.569231,0.430769
+E-MTAB-6988,h,ann,0.569231,0.446154
+E-MTAB-6988,h,ann,0.569231,0.461538
+E-MTAB-6988,h,ann,0.584615,0.461538
+E-MTAB-6988,h,ann,0.584615,0.476923
+E-MTAB-6988,h,ann,0.584615,0.492308
+E-MTAB-6988,h,ann,0.584615,0.507692
+E-MTAB-6988,h,ann,0.6,0.507692
+E-MTAB-6988,h,ann,0.6,0.523077
+E-MTAB-6988,h,ann,0.615385,0.523077
+E-MTAB-6988,h,ann,0.615385,0.538462
+E-MTAB-6988,h,ann,0.630769,0.538462
+E-MTAB-6988,h,ann,0.646154,0.538462
+E-MTAB-6988,h,ann,0.661538,0.538462
+E-MTAB-6988,h,ann,0.661538,0.553846
+E-MTAB-6988,h,ann,0.661538,0.569231
+E-MTAB-6988,h,ann,0.661538,0.584615
+E-MTAB-6988,h,ann,0.676923,0.584615
+E-MTAB-6988,h,ann,0.676923,0.6
+E-MTAB-6988,h,ann,0.692308,0.6
+E-MTAB-6988,h,ann,0.707692,0.6
+E-MTAB-6988,h,ann,0.723077,0.6
+E-MTAB-6988,h,ann,0.723077,0.615385
+E-MTAB-6988,h,ann,0.738462,0.615385
+E-MTAB-6988,h,ann,0.753846,0.615385
+E-MTAB-6988,h,ann,0.753846,0.630769
+E-MTAB-6988,h,ann,0.769231,0.630769
+E-MTAB-6988,h,ann,0.769231,0.646154
+E-MTAB-6988,h,ann,0.769231,0.661538
+E-MTAB-6988,h,ann,0.784615,0.661538
+E-MTAB-6988,h,ann,0.784615,0.676923
+E-MTAB-6988,h,ann,0.784615,0.692308
+E-MTAB-6988,h,ann,0.8,0.692308
+E-MTAB-6988,h,ann,0.8,0.707692
+E-MTAB-6988,h,ann,0.8,0.723077
+E-MTAB-6988,h,ann,0.8,0.738462
+E-MTAB-6988,h,ann,0.8,0.753846
+E-MTAB-6988,h,ann,0.8,0.769231
+E-MTAB-6988,h,ann,0.8,0.784615
+E-MTAB-6988,h,ann,0.8,0.8
+E-MTAB-6988,h,ann,0.8,0.815385
+E-MTAB-6988,h,ann,0.8,0.830769
+E-MTAB-6988,h,ann,0.8,0.846154
+E-MTAB-6988,h,ann,0.815385,0.846154
+E-MTAB-6988,h,ann,0.815385,0.861538
+E-MTAB-6988,h,ann,0.815385,0.876923
+E-MTAB-6988,h,ann,0.830769,0.876923
+E-MTAB-6988,h,ann,0.846154,0.876923
+E-MTAB-6988,h,ann,0.846154,0.892308
+E-MTAB-6988,h,ann,0.861538,0.892308
+E-MTAB-6988,h,ann,0.876923,0.892308
+E-MTAB-6988,h,ann,0.876923,0.907692
+E-MTAB-6988,h,ann,0.876923,0.923077
+E-MTAB-6988,h,ann,0.892308,0.923077
+E-MTAB-6988,h,ann,0.892308,0.938462
+E-MTAB-6988,h,ann,0.892308,0.953846
+E-MTAB-6988,h,ann,0.907692,0.953846
+E-MTAB-6988,h,ann,0.923077,0.953846
+E-MTAB-6988,h,ann,0.938462,0.953846
+E-MTAB-6988,h,ann,0.938462,0.969231
+E-MTAB-6988,h,ann,0.953846,0.969231
+E-MTAB-6988,h,ann,0.953846,0.984615
+E-MTAB-6988,h,ann,0.969231,0.984615
+E-MTAB-6988,h,ann,0.984615,0.984615
+E-MTAB-6988,h,ann,1,0.984615
+E-MTAB-6988,h,ann,1,1
+E-MTAB-6988,h,knn,0,0
+E-MTAB-6988,h,knn,0.015385,0
+E-MTAB-6988,h,knn,0.138462,0.107692
+E-MTAB-6988,h,knn,0.615385,0.4
+E-MTAB-6988,h,knn,0.646154,0.4
+E-MTAB-6988,h,knn,0.892308,0.830769
+E-MTAB-6988,h,knn,0.984615,0.969231
+E-MTAB-6988,h,knn,1,1
+E-MTAB-6988,h,logreg,0,0
+E-MTAB-6988,h,logreg,0,0.015385
+E-MTAB-6988,h,logreg,0.015385,0.015385
+E-MTAB-6988,h,logreg,0.030769,0.015385
+E-MTAB-6988,h,logreg,0.030769,0.030769
+E-MTAB-6988,h,logreg,0.030769,0.046154
+E-MTAB-6988,h,logreg,0.030769,0.061538
+E-MTAB-6988,h,logreg,0.046154,0.061538
+E-MTAB-6988,h,logreg,0.046154,0.076923
+E-MTAB-6988,h,logreg,0.046154,0.092308
+E-MTAB-6988,h,logreg,0.046154,0.107692
+E-MTAB-6988,h,logreg,0.061538,0.107692
+E-MTAB-6988,h,logreg,0.061538,0.123077
+E-MTAB-6988,h,logreg,0.061538,0.138462
+E-MTAB-6988,h,logreg,0.076923,0.138462
+E-MTAB-6988,h,logreg,0.092308,0.138462
+E-MTAB-6988,h,logreg,0.107692,0.138462
+E-MTAB-6988,h,logreg,0.123077,0.138462
+E-MTAB-6988,h,logreg,0.138462,0.138462
+E-MTAB-6988,h,logreg,0.153846,0.138462
+E-MTAB-6988,h,logreg,0.169231,0.138462
+E-MTAB-6988,h,logreg,0.184615,0.138462
+E-MTAB-6988,h,logreg,0.184615,0.153846
+E-MTAB-6988,h,logreg,0.2,0.153846
+E-MTAB-6988,h,logreg,0.215385,0.153846
+E-MTAB-6988,h,logreg,0.215385,0.169231
+E-MTAB-6988,h,logreg,0.230769,0.169231
+E-MTAB-6988,h,logreg,0.246154,0.169231
+E-MTAB-6988,h,logreg,0.261538,0.169231
+E-MTAB-6988,h,logreg,0.276923,0.169231
+E-MTAB-6988,h,logreg,0.276923,0.184615
+E-MTAB-6988,h,logreg,0.276923,0.2
+E-MTAB-6988,h,logreg,0.276923,0.215385
+E-MTAB-6988,h,logreg,0.276923,0.230769
+E-MTAB-6988,h,logreg,0.276923,0.246154
+E-MTAB-6988,h,logreg,0.292308,0.246154
+E-MTAB-6988,h,logreg,0.292308,0.261538
+E-MTAB-6988,h,logreg,0.307692,0.261538
+E-MTAB-6988,h,logreg,0.323077,0.261538
+E-MTAB-6988,h,logreg,0.338462,0.261538
+E-MTAB-6988,h,logreg,0.353846,0.261538
+E-MTAB-6988,h,logreg,0.353846,0.276923
+E-MTAB-6988,h,logreg,0.369231,0.276923
+E-MTAB-6988,h,logreg,0.369231,0.292308
+E-MTAB-6988,h,logreg,0.369231,0.307692
+E-MTAB-6988,h,logreg,0.369231,0.323077
+E-MTAB-6988,h,logreg,0.369231,0.338462
+E-MTAB-6988,h,logreg,0.384615,0.338462
+E-MTAB-6988,h,logreg,0.4,0.338462
+E-MTAB-6988,h,logreg,0.415385,0.338462
+E-MTAB-6988,h,logreg,0.430769,0.338462
+E-MTAB-6988,h,logreg,0.446154,0.338462
+E-MTAB-6988,h,logreg,0.446154,0.353846
+E-MTAB-6988,h,logreg,0.446154,0.369231
+E-MTAB-6988,h,logreg,0.461538,0.369231
+E-MTAB-6988,h,logreg,0.461538,0.384615
+E-MTAB-6988,h,logreg,0.476923,0.384615
+E-MTAB-6988,h,logreg,0.476923,0.4
+E-MTAB-6988,h,logreg,0.492308,0.4
+E-MTAB-6988,h,logreg,0.492308,0.415385
+E-MTAB-6988,h,logreg,0.492308,0.430769
+E-MTAB-6988,h,logreg,0.507692,0.430769
+E-MTAB-6988,h,logreg,0.523077,0.430769
+E-MTAB-6988,h,logreg,0.523077,0.446154
+E-MTAB-6988,h,logreg,0.538462,0.446154
+E-MTAB-6988,h,logreg,0.538462,0.461538
+E-MTAB-6988,h,logreg,0.538462,0.476923
+E-MTAB-6988,h,logreg,0.553846,0.476923
+E-MTAB-6988,h,logreg,0.569231,0.476923
+E-MTAB-6988,h,logreg,0.569231,0.492308
+E-MTAB-6988,h,logreg,0.584615,0.492308
+E-MTAB-6988,h,logreg,0.584615,0.507692
+E-MTAB-6988,h,logreg,0.584615,0.523077
+E-MTAB-6988,h,logreg,0.6,0.523077
+E-MTAB-6988,h,logreg,0.615385,0.523077
+E-MTAB-6988,h,logreg,0.630769,0.523077
+E-MTAB-6988,h,logreg,0.630769,0.538462
+E-MTAB-6988,h,logreg,0.646154,0.538462
+E-MTAB-6988,h,logreg,0.646154,0.553846
+E-MTAB-6988,h,logreg,0.661538,0.553846
+E-MTAB-6988,h,logreg,0.676923,0.553846
+E-MTAB-6988,h,logreg,0.676923,0.569231
+E-MTAB-6988,h,logreg,0.692308,0.569231
+E-MTAB-6988,h,logreg,0.707692,0.569231
+E-MTAB-6988,h,logreg,0.723077,0.569231
+E-MTAB-6988,h,logreg,0.723077,0.584615
+E-MTAB-6988,h,logreg,0.738462,0.584615
+E-MTAB-6988,h,logreg,0.753846,0.584615
+E-MTAB-6988,h,logreg,0.769231,0.584615
+E-MTAB-6988,h,logreg,0.769231,0.6
+E-MTAB-6988,h,logreg,0.769231,0.615385
+E-MTAB-6988,h,logreg,0.769231,0.630769
+E-MTAB-6988,h,logreg,0.769231,0.646154
+E-MTAB-6988,h,logreg,0.784615,0.646154
+E-MTAB-6988,h,logreg,0.784615,0.661538
+E-MTAB-6988,h,logreg,0.784615,0.676923
+E-MTAB-6988,h,logreg,0.8,0.676923
+E-MTAB-6988,h,logreg,0.8,0.692308
+E-MTAB-6988,h,logreg,0.8,0.707692
+E-MTAB-6988,h,logreg,0.8,0.723077
+E-MTAB-6988,h,logreg,0.8,0.738462
+E-MTAB-6988,h,logreg,0.8,0.753846
+E-MTAB-6988,h,logreg,0.8,0.769231
+E-MTAB-6988,h,logreg,0.8,0.784615
+E-MTAB-6988,h,logreg,0.8,0.8
+E-MTAB-6988,h,logreg,0.815385,0.8
+E-MTAB-6988,h,logreg,0.815385,0.815385
+E-MTAB-6988,h,logreg,0.815385,0.830769
+E-MTAB-6988,h,logreg,0.815385,0.846154
+E-MTAB-6988,h,logreg,0.815385,0.861538
+E-MTAB-6988,h,logreg,0.830769,0.861538
+E-MTAB-6988,h,logreg,0.830769,0.876923
+E-MTAB-6988,h,logreg,0.846154,0.876923
+E-MTAB-6988,h,logreg,0.861538,0.876923
+E-MTAB-6988,h,logreg,0.876923,0.876923
+E-MTAB-6988,h,logreg,0.876923,0.892308
+E-MTAB-6988,h,logreg,0.876923,0.907692
+E-MTAB-6988,h,logreg,0.876923,0.923077
+E-MTAB-6988,h,logreg,0.892308,0.923077
+E-MTAB-6988,h,logreg,0.907692,0.923077
+E-MTAB-6988,h,logreg,0.907692,0.938462
+E-MTAB-6988,h,logreg,0.907692,0.953846
+E-MTAB-6988,h,logreg,0.907692,0.969231
+E-MTAB-6988,h,logreg,0.923077,0.969231
+E-MTAB-6988,h,logreg,0.938462,0.969231
+E-MTAB-6988,h,logreg,0.953846,0.969231
+E-MTAB-6988,h,logreg,0.969231,0.969231
+E-MTAB-6988,h,logreg,0.984615,0.969231
+E-MTAB-6988,h,logreg,1,0.969231
+E-MTAB-6988,h,logreg,1,0.984615
+E-MTAB-6988,h,logreg,1,1

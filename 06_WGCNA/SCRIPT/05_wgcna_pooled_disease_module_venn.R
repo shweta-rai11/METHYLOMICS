@@ -1,24 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 05_wgcna_pooled_disease_module_venn.R -- Venn diagrams of the pooled-network
-# disease modules against the sex-stratified DMR CpG sets. Mirrors the
-# transcriptomics chapter's 04_CANDIDATE_GENE/SCRIPT/02 (two-set candidate
-# Venn per sex) and 03 (directional Venns: each disease module against the
-# hyper- and hypomethylated-in-RA DMR CpGs of each sex).
-#
-# Set definitions come from 03_wgcna_pooled_network.R (w$dmr_sets): every
-# array CpG inside a region-level FDR < 0.05 DMR of that sex, direction =
-# sign of the DMR's mean beta difference. The DMR CpG set is array-wide (not
-# restricted to the 12,000-CpG network), following 07_MODULE_DMR_CONVERGENCE;
-# the "DMR-only" region of each Venn therefore includes CpGs the network
-# never saw, and should be read as "not in the module", not as
-# "inconsistent with it".
-#
-# A disease module whose eigengene is positively correlated with RA is
-# "hyper in RA": its direction-consistent overlap is with the hyper DMR
-# CpGs, and vice versa. A well-behaved disease module has
-# n_consistent >> n_inconsistent.
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({ library(data.table); library(ggVennDiagram); library(ggplot2) })
 options(stringsAsFactors = FALSE)

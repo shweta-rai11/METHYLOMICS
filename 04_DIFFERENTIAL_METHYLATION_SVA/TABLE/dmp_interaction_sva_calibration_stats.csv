@@ -1,0 +1,2 @@
+model,n,n_sv,n_cpg,bacon_bias,bacon_inflation,lambda_raw,lambda_bacon,n_bonf_bacon,n_fdr_bacon,n_suggestive_bacon,min_fdr_bacon,prop_p05_raw,prop_p05_bacon
+interaction_sva,483,86,412492,-0.0751668833458996,1.05423967674394,1.14741456604871,1.02836789818065,1,1,53,0.0215128778025314,0.0663188619415649,0.0530798173055477

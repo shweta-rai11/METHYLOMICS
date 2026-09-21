@@ -1,0 +1,16 @@
+sex,power,scale_free_fit_signed,scale_free_fit_R2,slope,power_used
+female,1,-0.619,0.619,4.88,FALSE
+female,2,-0.13,0.13,0.584,FALSE
+female,3,0.0629,0.0629,-0.388,FALSE
+female,4,0.215,0.215,-0.712,FALSE
+female,5,0.38,0.38,-0.895,FALSE
+female,6,0.477,0.477,-0.985,FALSE
+female,7,0.498,0.498,-1.06,FALSE
+female,8,0.519,0.519,-1.09,FALSE
+female,9,0.529,0.529,-1.13,FALSE
+female,10,0.542,0.542,-1.18,FALSE
+female,12,0.594,0.594,-1.31,FALSE
+female,14,0.621,0.621,-1.49,FALSE
+female,16,0.669,0.669,-1.62,FALSE
+female,18,0.698,0.698,-1.77,FALSE
+female,20,0.721,0.721,-1.91,TRUE

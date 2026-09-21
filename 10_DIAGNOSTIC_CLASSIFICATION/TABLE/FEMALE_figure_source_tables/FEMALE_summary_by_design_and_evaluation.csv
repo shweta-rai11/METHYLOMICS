@@ -1,0 +1,21 @@
+design,figure,cpg_set,selection,n_cpgs,n_genes_annotation,evaluation,n,n_RA,best_algorithm,best_auc,median_auc,min_auc,max_auc,n_algorithms_analytic_CI_above_0.5,n_algorithms_bootstrap_CI_above_0.5,n_algorithms_auc_below_0.5,n_algorithms_with_5_or_fewer_distinct_predictions
+p10,3,"Module x DMR pool, picked by all three of LASSO / forest / SVM-RFE","LASSO + random forest + SVM-RFE, consensus",11,8,Training (apparent),345,178,Random forest,1,0.870912669043935,0.76000807374016,1,6,,0,0
+p10,3,"Module x DMR pool, picked by all three of LASSO / forest / SVM-RFE","LASSO + random forest + SVM-RFE, consensus",11,8,Nested CV,491,253,XGBoost,0.846945892981699,0.763809080944631,0.72077922077922,0.846945892981699,6,,0,0
+p10,3,"Module x DMR pool, picked by all three of LASSO / forest / SVM-RFE","LASSO + random forest + SVM-RFE, consensus",11,8,Internal test,146,75,XGBoost,0.831549295774648,0.673849765258216,0.647699530516432,0.831549295774648,6,,0,0
+p10,3,"Module x DMR pool, picked by all three of LASSO / forest / SVM-RFE","LASSO + random forest + SVM-RFE, consensus",11,8,GSE111942,43,25,ANN,0.671111111111111,0.511666666666667,0.302222222222222,0.671111111111111,1,,2,0
+p10,3,"Module x DMR pool, picked by all three of LASSO / forest / SVM-RFE","LASSO + random forest + SVM-RFE, consensus",11,8,E-MTAB-6988,130,65,XGBoost,0.575857988165681,0.527988165680474,0.45585798816568,0.575857988165681,0,0,1,0
+p12,4,"Module x DMR pool, picked by all three of LASSO / Boruta / RFE","LASSO + Boruta + RFE, consensus",4,2,Training (apparent),345,178,Random forest,1,0.885823857902173,0.747527417075961,1,6,,0,0
+p12,4,"Module x DMR pool, picked by all three of LASSO / Boruta / RFE","LASSO + Boruta + RFE, consensus",4,2,Nested CV,491,253,XGBoost,0.835818912545255,0.802554223270335,0.714817152157306,0.835818912545255,6,,0,0
+p12,4,"Module x DMR pool, picked by all three of LASSO / Boruta / RFE","LASSO + Boruta + RFE, consensus",4,2,Internal test,146,75,XGBoost,0.815399061032864,0.756384976525821,0.632112676056338,0.815399061032864,6,,0,0
+p12,4,"Module x DMR pool, picked by all three of LASSO / Boruta / RFE","LASSO + Boruta + RFE, consensus",4,2,GSE111942,43,25,ANN,0.633333333333333,0.421666666666667,0.237777777777778,0.633333333333333,0,,5,1
+p12,4,"Module x DMR pool, picked by all three of LASSO / Boruta / RFE","LASSO + Boruta + RFE, consensus",4,2,E-MTAB-6988,130,65,XGBoost,0.581420118343195,0.489704142011834,0.409112426035503,0.581420118343195,0,0,4,0
+p9,5,Mendelian-randomisation CpGs (FDR < 0.05),none (all MR CpGs),14,8,Training (apparent),345,178,Random forest,1,0.776206014936419,0.716948126219472,1,6,,0,0
+p9,5,Mendelian-randomisation CpGs (FDR < 0.05),none (all MR CpGs),14,8,Nested CV,491,253,Random forest,0.708630883183313,0.685023416481217,0.671189424386355,0.708630883183313,6,,0,0
+p9,5,Mendelian-randomisation CpGs (FDR < 0.05),none (all MR CpGs),14,8,Internal test,146,75,k-NN,0.700093896713615,0.672723004694836,0.632863849765258,0.700093896713615,6,,0,0
+p9,5,Mendelian-randomisation CpGs (FDR < 0.05),none (all MR CpGs),14,8,GSE111942,43,25,k-NN,0.671111111111111,0.513888888888889,0.433333333333333,0.671111111111111,1,,3,2
+p9,5,Mendelian-randomisation CpGs (FDR < 0.05),none (all MR CpGs),14,8,E-MTAB-6988,130,65,Logistic regression,0.583195266272189,0.517810650887574,0.487573964497041,0.583195266272189,0,1,2,1
+p5,6,Female-dominant sex x RA interaction CpGs,none (all female-dominant interaction CpGs),9,5,Training (apparent),345,178,Random forest,1,0.835127497813362,0.760479041916167,1,6,,0,0
+p5,6,Female-dominant sex x RA interaction CpGs,none (all female-dominant interaction CpGs),9,5,Nested CV,491,253,SVM,0.690885840502209,0.684093400205932,0.677732753180324,0.690885840502209,6,,0,0
+p5,6,Female-dominant sex x RA interaction CpGs,none (all female-dominant interaction CpGs),9,5,Internal test,146,75,SVM,0.611267605633803,0.601737089201878,0.592488262910798,0.611267605633803,5,,0,0
+p5,6,Female-dominant sex x RA interaction CpGs,none (all female-dominant interaction CpGs),9,5,GSE111942,43,25,XGBoost,0.7,0.358888888888889,0.248888888888889,0.7,1,,5,1
+p5,6,Female-dominant sex x RA interaction CpGs,none (all female-dominant interaction CpGs),9,5,E-MTAB-6988,130,65,SVM,0.567100591715977,0.447573964497042,0.389704142011834,0.567100591715977,0,0,5,0

@@ -1,27 +1,4 @@
-# =============================================================================
 # 04_dmp_manhattan_figures.R -- redraw the per-CpG Manhattan plots of the
-# surrogate-variable-adjusted, bacon-corrected models, one per sex, from the
-# saved DMP tables (TABLE/dmp_{sex}_full.csv).
-#
-# Why a separate script: the plots first drawn inside 01_dmp_sva_sexstratified.R
-# (i) ordered CpGs by chromosome number only, so positions within a chromosome
-# were scrambled; (ii) drew a Bonferroni line (0.05/n on bacon p), which is not
-# the significance rule this chapter reports (Benjamini-Hochberg FDR < 0.05 on
-# the bacon-corrected p, Section 3.3.4) -- the line showed one female CpG where
-# Table 4.1 reports seven; (iii) labelled nothing; (iv) left the male plot with
-# no visible reference line at all.
-#
-# This version: x = hg19 genomic position (450K build), alternating chromosome
-# colours; y = -log10(bacon-corrected p); red dashed line at the largest
-# bacon-corrected p that still passes BH-FDR < 0.05 (female only -- no male CpG
-# passes, and the plot says so); orange dashed line at the chapter's nominal
-# "suggestive" threshold p_bacon < 1e-4 (Section 3.3.4); extended MHC shaded;
-# labels = every FDR < 0.05 CpG (female) or the ten strongest suggestive CpGs
-# (male), gene symbol + CpG ID. Positions/genes come from ChAMPdata
-# probe.features (the annotation used by every upstream stage), so the script
-# needs no stage-08 output and runs inside `make dmp_sva`. Overwrites
-# FIGURE/manhattan_{sex}.png.
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({ library(data.table); library(ChAMPdata) })
 log <- function(...) cat(sprintf("[%s] ", format(Sys.time(), "%H:%M:%S")), ..., "\n")

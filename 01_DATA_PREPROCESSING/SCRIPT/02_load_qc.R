@@ -1,28 +1,9 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 02_load_qc.R — parse GSE42861 series matrix -> beta + pheno, QC, probe filter
-# Memory-conscious (16 GB machine): fread once, filter probes, drop copies, gc.
-# Run 01_setup_env.R first (installs packages, downloads data, builds
-# anno450k_full.rds).
-#
-# QC:
-#   * sample NA burden
-#   * per-group beta density (figure)
-#   * PCA on top-variable probes -> outlier flag
-#   * reported-sex consistency vs chrY methylation
-# Probe filtering (ChAMP/Zhou standard):
-#   * keep 'cg' probes only (drop ch. / rs.)
-#   * drop Zhou MASK_general (cross-reactive + SNP + mapping issues)
-#   * drop multi-hit and SNP-hit probes
-#   * drop chrX / chrY (avoid sex confounding in pooled analyses)
-# Outputs: beta_raw.rds, pheno.rds, anno450k.rds, FIGURE/qc_*.png
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({
   library(data.table); library(ChAMP); library(matrixStats)
 })
-## This stage's own output folders (FIGURE/ and TABLE/ live inside
-## 01_DATA_PREPROCESSING/, not in a project-wide shared folder).
 STAGE_DIR <- file.path(ROOT, "01_DATA_PREPROCESSING")
 DIR$fig <- file.path(STAGE_DIR, "FIGURE")
 DIR$tab <- file.path(STAGE_DIR, "TABLE")
@@ -34,11 +15,6 @@ log <- function(...) cat(sprintf("[%s] ", format(Sys.time(), "%H:%M:%S")), ..., 
 alpha <- function(col, a) { r <- col2rgb(col); rgb(r[1],r[2],r[3], a*255, maxColorValue=255) }
 
 ## ---- 1. phenotype from header ---------------------------------------------
-# APPROACH: parse the GEO series-matrix header for RA/Control status, sex, age,
-# smoking. Source dataset = GSE42861 (Illumina 450K whole-blood EWAS in RA).
-# REF: Liu Y et al. Epigenome-wide association data implicate DNA methylation as
-#      an intermediary of genetic risk in RA. Nat Biotechnol 2013;31:142-7.
-#      PMID:23334450 (GEO accession GSE42861).
 log("reading header for phenotype")
 con <- gzfile(F$series_gz, "rt"); hdr <- readLines(con, n = 70); close(con)
 splitq <- function(line) gsub('^"|"$', "", strsplit(line, "\t")[[1]])
@@ -61,9 +37,6 @@ pheno <- data.table(
   smoking = getchar("smoking status")
 )
 pheno[, group := ifelse(grepl("rheumatoid", disease, ignore.case = TRUE), "RA", "Control")]
-# hard requirement: the chrY sex-check below (Section 3) assumes sex is only
-# ever "M" or "F". Fail fast here rather than let that logic silently
-# mis-assign sex_km for every sample if an unexpected code or NA slips through.
 stopifnot(all(pheno$sex %in% c("M", "F")))
 log(sprintf("pheno: %d samples | RA=%d Control=%d | F=%d M=%d",
     nrow(pheno), sum(pheno$group=="RA"), sum(pheno$group=="Control"),
@@ -75,32 +48,19 @@ log("fread beta matrix (large)")
 dt <- fread(cmd = paste0("gzcat '", F$series_gz, "'"),
             skip = "\"ID_REF\"", header = TRUE, fill = TRUE,
             na.strings = c("NA","null",""), showProgress = FALSE)
-dt <- dt[!startsWith(get(names(dt)[1]), "!")]           # drop trailing GEO tag rows (col1 starts with "!", e.g. series_matrix_table_end)
+dt <- dt[!startsWith(get(names(dt)[1]), "!")]
 setnames(dt, 1, "cpg")
 log(sprintf("raw matrix: %d probes x %d samples", nrow(dt), ncol(dt) - 1L))
 stopifnot(identical(colnames(dt)[-1], pheno$gsm))       # column order must match
 
 cpg <- dt$cpg
 beta <- as.matrix(dt[, -1]); rownames(beta) <- cpg
-# fread should have typed every value column as numeric; if any column had an
-# unexpected non-numeric value, as.matrix() on a data.table silently coerces
-# the WHOLE matrix to character instead of throwing. Fail loudly here instead.
 stopifnot(is.numeric(beta))
 rm(dt); gc()
 
 ## ---- 3. sample QC ---------------------------------------------------------
-# APPROACH: PCA on top-variable probes; flag arrays >5 MAD from the median on
-# PC1/PC2 (robust outlier rule), within sex; confirm reported sex from chrY signal.
-# REF: robust median-absolute-deviation outlier rule: Leys C et al. J Exp Soc
-#      Psychol 2013;49:764-6. Methylation-array QC/PCA practice: Teschendorff AE,
-#      Relton CL. Nat Rev Genet 2018;19:129-47. PMID:29129922.
 log("sample QC")
 na_per_sample <- colSums(is.na(beta))
-# top-variable probes for PCA / density (memory light). Rank variance only
-# among probes that are reasonably complete (<=5% missing, same threshold
-# used in the probe-filtering step below) so the ranking isn't driven by
-# probes whose apparent high variance is an artefact of very few non-missing
-# observations rather than genuine biological variability.
 na_per_probe <- rowSums(is.na(beta))
 complete_enough <- rownames(beta)[na_per_probe <= 0.05 * ncol(beta)]
 rv   <- matrixStats::rowVars(beta[complete_enough, ], na.rm = TRUE)
@@ -109,9 +69,6 @@ bt   <- beta[topv, ]; bt[is.na(bt)] <- rowMeans(bt, na.rm = TRUE)[row(bt)[is.na(
 pc   <- prcomp(t(bt), scale. = FALSE)
 pcd  <- data.table(gsm = pheno$gsm, group = pheno$group, sex = pheno$sex,
                    PC1 = pc$x[,1], PC2 = pc$x[,2], na = na_per_sample)
-# percentage of variance explained per PC, for the axis labels in
-# 02d_qc_pca_figure.R (that script cannot recover this on its own: it only
-# has the saved PC1/PC2 sample scores, not these eigenvalues)
 pve <- data.table(pc = seq_along(pc$sdev), pct_var = 100 * pc$sdev^2 / sum(pc$sdev^2))
 fwrite(pve[1:10], file.path(DIR$proc, "qc_pca_variance_explained.csv"))
 # outlier: >5 MAD on PC1 or PC2
@@ -119,10 +76,6 @@ mad_out <- function(x) abs(x - median(x)) > 5 * mad(x)
 pcd[, outlier := mad_out(PC1) | mad_out(PC2), by = sex]   # within-sex (PC1 is sex)
 log(sprintf("PCA outliers (>5 MAD): %d", sum(pcd$outlier)))
 
-# sex check via chrY methylation; direction (M vs F higher) is NOT assumed a
-# priori (it can vary by dataset/platform) and is instead resolved empirically
-# below by matching each kmeans cluster to whichever reported sex it agrees
-# with most often.
 anno_full <- readRDS(F$anno_full_rds)
 yprobes <- anno_full[chr == "chrY", cpg]; yprobes <- intersect(yprobes, rownames(beta))
 ymean <- colMeans(beta[yprobes, , drop = FALSE], na.rm = TRUE)
@@ -131,8 +84,6 @@ pcd[, sex_pred := ifelse(chrY_mean > median(chrY_mean), "M", "F")]
 km <- kmeans(ymean, centers = 2, nstart = 25)  # nstart>1: avoid a bad single random init
 hi <- which.max(tapply(ymean, km$cluster, mean))
 pcd[, sex_km_cluster := ifelse(km$cluster == hi, "hi", "lo")]
-# resolve hi/lo cluster -> M/F by majority concordance with reported sex, then
-# flag any sample whose chrY-based call disagrees with its reported sex
 clust_sex_tab <- table(pcd$sex_km_cluster, pcd$sex)
 hi_sex <- names(which.max(clust_sex_tab["hi", ]))
 lo_sex <- setdiff(c("M", "F"), hi_sex)
@@ -143,30 +94,13 @@ log("reported sex vs chrY kmeans-inferred sex:"); print(sex_tab)
 log(sprintf("chrY-based sex mismatches flagged: %d", sum(pcd$sex_mismatch)))
 pheno <- merge(pheno, pcd[, .(gsm, PC1, PC2, na, outlier, chrY_mean, sex_mismatch)],
                by = "gsm", sort = FALSE)
-# fail fast (not 60 lines later at which(pheno$outlier)) if this script is
-# re-sourced into a session with a stale pre-merge pheno left over
 stopifnot(is.logical(pheno$outlier), nrow(pheno) == length(gsm))
 
-# QC figures -- fixed canvas (FIG, from config.R) for every figure in the
-# project; no in-plot title (caption is written separately, not by this
-# script).
 png(file.path(DIR$fig, "qc_pca.png"), FIG$w, FIG$h, res = FIG$res)
 par(mfrow = c(1,2))
-# PC1 separates the cohort into two clusters (sex, see Section 2.X.5) with an
-# empty gap between them; the legend is anchored just right of the left
-# cluster's true edge (xjust=0, i.e. left-justified from that point) rather
-# than centred on the gap's midpoint, because the legend box's rendered width
-# depends on the device/panel size (narrower per-panel width here, at fixed
-# text cex, than a single-panel plot of the same pixel dimensions) -- a
-# centred placement was verified to push the box's left edge back into the
-# left cluster. Left-anchoring makes placement independent of that box width.
 sPC1 <- sort(pcd$PC1); gap_i <- which.max(diff(sPC1))
 gap_x <- sPC1[gap_i] + diff(range(pcd$PC1)) * 0.02   # small margin past the left cluster's max PC1
 gap_y <- max(pcd$PC2) - diff(range(pcd$PC2)) * 0.03
-# PC2 axis: fixed -10/-5/0/5/10 ticks on both panels (same pcd$PC2 in each,
-# so this also keeps the two panels visually consistent with each other).
-# ylim is the union of that range with the actual PC2 range so no sample
-# (including any beyond +-10) is ever clipped from the plot.
 y_lim <- range(c(pcd$PC2, -10, 10))
 plot(pcd$PC1, pcd$PC2, col = ifelse(pcd$group=="RA","firebrick","steelblue"),
      pch = ifelse(pcd$outlier, 4, 16), xlab="PC1", ylab="PC2", ylim=y_lim, yaxt="n")
@@ -180,50 +114,17 @@ legend(gap_x, gap_y, c("F","M","outlier"), col=c("violetred","darkgreen","black"
        pch=c(16,16,4), bty="n", cex=.8, xjust=0, yjust=1)
 dev.off()
 
-# Beta density QC plot -- per-sample curves overlaid and coloured by group is
-# the field-standard presentation for this check (cf. minfi::densityPlot()).
-# Two additions on top of that standard format, both derived from this
-# script's own QC results rather than decorative: (1) all per-sample curves
-# share one bandwidth, so visual differences in curve shape reflect the data
-# and not per-sample automatic bandwidth choice; (2) the bold group-mean
-# curves and the dashed highlighting of the samples already flagged as PCA
-# outliers (Section 2.X.5) let this plot be read directly against the PCA
-# figure above, rather than as an unrelated diagnostic.
-# The densities are computed on the FULL pre-filter probe matrix (`beta`, all
-# probes parsed from the series matrix), NOT on the 20,000 variance-selected
-# probes used for the PCA (`bt`). This makes the plot genome-wide and
-# independent of the PCA probe subset, so it can serve as a check that the
-# PCA-flagged outliers deviate in their global methylation profile rather
-# than only on the variance-selected probes.
-# common bandwidth estimated from a 2e6-value random subsample of the full
-# matrix (bw.nrd0 on all ~3.3e8 values would need two further full-size
-# copies for the quantile step; the estimate is insensitive to this subsampling)
 bw_common <- bw.nrd0(beta[sample(length(beta), min(2e6, length(beta)))])
 rng <- range(beta, na.rm = TRUE); pad <- 3 * bw_common
 grid <- seq(rng[1] - pad, rng[2] + pad, length.out = 512)
 dens_mat <- apply(beta, 2, function(x) { x <- x[!is.na(x)]
   density(x, bw = bw_common, from = grid[1], to = grid[length(grid)], n = length(grid))$y })
 colnames(dens_mat) <- colnames(beta)
-# The curve matrix (512 x n_samples) is saved so the figure can be re-drawn
-# without re-parsing the series matrix; the figure itself (all samples as
-# thin curves, group means bold, PCA outliers dashed and labelled) is drawn
-# by 02c_plot_qc_beta_density.R, which is sourced here so a full pipeline
-# run still produces FIGURE/qc_beta_density.{png,pdf}. It picks up the
-# in-memory `pheno` (outlier flag merged above) rather than pheno.rds.
 saveRDS(list(grid = grid, dens = dens_mat, bw = bw_common,
              n_probes = nrow(beta), n_samples = ncol(beta)), F$qc_density_rds)
-source(file.path(STAGE_DIR, "SCRIPT", "02c_plot_qc_beta_density.R"), local = new.env())
 rm(bt, pc, dens_mat); gc()
 
 ## ---- 4. probe filtering ---------------------------------------------------
-# APPROACH (ChAMP-style Infinium probe QC): keep cg-probes only; drop Zhou
-# MASK_general (cross-reactive + SNP + mapping-artefact), multi-mapping probes,
-# and chrX/chrY (avoid sex confounding in pooled analyses); drop probes >5% NA.
-# REF: Zhou W, Laird PW, Shen H. Nucleic Acids Res 2017;45:e22. PMID:27924034
-#      (MASK_general). Cross-reactive/polymorphic probes: Chen YA et al.
-#      Epigenetics 2013;8:203-9. PMID:23314698. Pipeline/resources: Tian Y et al.
-#      ChAMP. Bioinformatics 2017;33:3982-4. PMID:28961746; Morris TJ et al.
-#      Bioinformatics 2014;30:428-30. PMID:24336642.
 log("probe filtering (Zhou MASK_general + multi-hit + SNP-hit + XY + cg-only)")
 data("hm450.manifest.hg19", package = "ChAMPdata", envir = environment())
 data("multi.hit",           package = "ChAMPdata", envir = environment())
@@ -236,9 +137,6 @@ if (is.data.frame(manifest)) {
   mask_general <- names(manifest)[which(GenomicRanges::mcols(manifest)$MASK_general)]
 }
 multihit <- get("multi.hit")
-# multi.hit is a data.frame whose rownames are integer row indices ("30","92",...);
-# the probe IDs live in the TargetID column (Nordlund et al. 2013 multi-mapping list).
-# Using rownames() here made this filter a silent no-op (0 probes removed).
 multihit <- if (is.data.frame(multihit)) as.character(multihit$TargetID) else as.character(multihit)
 pf <- get("probe.features")
 xy <- rownames(pf)[pf$CHR %in% c("X","Y")]

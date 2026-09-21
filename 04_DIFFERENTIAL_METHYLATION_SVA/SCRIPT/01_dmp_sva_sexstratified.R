@@ -1,41 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 01_dmp_sva_sexstratified.R — sex-stratified differential methylation (RA vs
-# Control), fit independently in females and in males, with surrogate
-# variables (SVA) added per model to absorb latent, unmeasured technical/
-# biological structure that 03_DIFFERENTIAL_METHYLATION found was leaving
-# both stratified models severely miscalibrated even after bacon correction
-# (female bacon lambda=2.285, classical genomic-control lambda=12.1; male
-# bacon lambda=1.189, classical lambda=4.1; see
-# 03_DIFFERENTIAL_METHYLATION/METHODS_dmp_sexstratified.md, Section 2.Z.5).
-#
-# A direct SVA diagnostic on that same data confirmed 83 surrogate variables
-# in the female stratum and 40 in the male stratum; adding them as covariates
-# reduced female bacon lambda to 1.200 (recovering genome-wide-significant
-# CpGs) and brought the male nominal-p seed rate to ~5%, the value expected
-# under a properly calibrated null. This script is the SVA-corrected,
-# properly calibrated version of the sex-stratified analysis, run as a
-# separate, self-contained stage rather than in place of
-# 03_DIFFERENTIAL_METHYLATION, so that the original (uncorrected) attempt and
-# its diagnosis remain on record as a distinct, reproducible stage.
-#
-# Model: limma moderated t-test on M-values, adjusted for age, smoking
-# status, estimated cell-type composition (02_CELLTYPE_DECONVOLUTION), and
-# per-stratum surrogate variables (sva). Test statistics are further
-# bias/inflation-corrected with bacon before BH-FDR.
-#
-# REFS:
-#   Design/lmFit/eBayes/topTable pattern: Maksimovic, Phipson & Oshlack 2016,
-#     F1000Research 5:1281.
-#   M-values for testing, beta-values for effect size: Du et al. 2010,
-#     BMC Bioinformatics 11:587.
-#   bacon inflation/bias correction: van Iterson, van Zwet & BIOS Consortium
-#     2017, Genome Biology 18:19.
-#   Surrogate variable analysis: Leek & Storey 2007, PLoS Genetics 3(9):e161.
-#   Gene annotation: ChAMPdata::probe.features (Morris et al. 2014
-#     Bioinformatics 30:428-30; Tian et al. 2017 Bioinformatics 33:3982-4).
-# Run after 03_DIFFERENTIAL_METHYLATION/SCRIPT/01_dmp_sexstratified.R.
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({
   library(data.table); library(limma); library(bacon); library(ChAMPdata); library(sva); library(matrixStats)
@@ -76,15 +40,6 @@ log(sprintf("dropped %d sample(s) with unresolved smoking status (%d -> %d)", n0
 stopifnot(n0 - nrow(pheno) == 2)
 
 ## ---- 2b. restrict to the training fold (leakage fix) -------------------------
-# Same rationale as 03_DIFFERENTIAL_METHYLATION/SCRIPT/01's Section 2b: this
-# stratum's surrogate-variable estimation and model fit must never see a
-# test-fold sample's case/control status, since this stage's output panel
-# (gene_panel_{sex}.csv) feeds DMR calling (05) and, through the WGCNA/DMR
-# candidate pool, the diagnostic classifier's CpG panel. NOTE: at reduced
-# training-fold n, sva::sva()'s permutation-based n.sv estimate may differ
-# materially from the 83 (female) / 40 (male) surrogate variables found on
-# the full cohort (see header) -- re-check bacon lambda below rather than
-# assuming the same calibration transfers.
 n1 <- nrow(pheno)
 pheno <- pheno[gsm %in% train_gsms()]
 beta  <- beta[, pheno$gsm]
@@ -108,18 +63,6 @@ M <- log2(beta_c / (1 - beta_c))
 rm(beta_c); gc()
 
 ## ---- 5. surrogate variable estimation + per-sex model + bacon correction -----
-# APPROACH: within each sex stratum, estimate surrogate variables via
-# sva::sva() (Leek & Storey 2007), contrasting a full model (~ group + age +
-# smoking + cell-type covariates) against the same model without `group`, so
-# that variation associated with the RA/Control contrast itself is protected
-# from being absorbed into the surrogate variables. SVA is run on the 20,000
-# most variable probes within the stratum for tractability, the same
-# top-variable-probe convention already used for QC PCA in 01_DATA_PREPROCESSING (Section
-# 2.X.5), using the "irw" (iteratively reweighted) method with 5 refinement
-# iterations (sva defaults). The estimated surrogate variables are added as
-# extra covariates to the full model fitted genome-wide via
-# limma::lmFit()/eBayes(); the resulting moderated t-statistic for `group` is
-# bacon-corrected before BH-FDR, exactly as in 03_DIFFERENTIAL_METHYLATION.
 run_stratum <- function(sex_lvl) {
   idx <- which(pheno$sex == sex_lvl)
   ph  <- droplevels(pheno[idx])
@@ -164,18 +107,6 @@ run_stratum <- function(sex_lvl) {
   log(sprintf("%s stratum: n=%d | %d SVs | bacon inflation lambda=%.3f | FDR<0.05: %d CpGs",
               sex_lvl, length(idx), sv_obj$n.sv, lambda, sum(tt$fdr_bacon < 0.05)))
 
-  ## Covariate/SVA-adjusted residuals, for downstream co-methylation network
-  ## analysis (WGCNA). Residualized against the NULL model only (age +
-  ## smoking + cell-type covariates + surrogate variables) -- deliberately
-  ## NOT including `group` -- so that RA-associated variation is preserved in
-  ## the residuals rather than removed. Regressing out the full model
-  ## (including `group`) would silently guarantee every downstream
-  ## co-methylation module comes back uncorrelated with RA status, defeating
-  ## the purpose of that later module-trait correlation step. Restricted to
-  ## the same 20,000 top-variable (by raw M-value variance) probes already
-  ## selected above for SVA, both for tractability and so the same probe set
-  ## underlies both the surrogate-variable estimate and the residuals derived
-  ## from it.
   mod0_sv <- mod0
   if (sv_obj$n.sv > 0) mod0_sv <- cbind(mod0, sv_df)
   fit0  <- lmFit(Ms[topv, ], mod0_sv)
@@ -204,17 +135,6 @@ panel_F <- build_panel(res_F$tt, "female")
 panel_M <- build_panel(res_M$tt, "male")
 
 ## ---- 6b. male suggestive panel (nominal, NOT genome-wide significant) -----------
-# The male stratum retains 0 CpGs at genome-wide bacon-corrected FDR<0.05
-# even after SVA correction, and the male model is now well-calibrated
-# (nominal p<0.05 seed rate ~5.6%, matching the null expectation -- Section
-# 2.AA.6), so this null is attributed to limited power at n=196 rather than
-# residual inflation. To still provide male candidates, a separate,
-# independent, genome-wide EXPLORATORY panel is built at a nominal
-# (uncorrected-for-genome-wide-testing) bacon-corrected p<1e-4 threshold.
-# This is deliberately NOT presented as significant: it is a
-# hypothesis-generating candidate list only, clearly distinguished from
-# panel_F/panel_M's genome-wide FDR<0.05 standard, and is reported alongside
-# an explicit multiple-testing caveat (Section 2.AA.6).
 suggestive_thr <- 1e-4
 panel_M_suggestive <- res_M$tt[p_bacon < suggestive_thr]
 panel_M_suggestive <- merge(panel_M_suggestive, gene_map, by = "cpg", all.x = TRUE)
@@ -224,9 +144,6 @@ log(sprintf("male SUGGESTIVE panel (nominal p_bacon<%.0e, not genome-wide signif
             suggestive_thr, nrow(panel_M_suggestive), uniqueN(panel_M_suggestive$gene, na.rm = TRUE)))
 
 ## ---- 7. figures ------------------------------------------------------------
-# Fixed canvas (FIG, config.R), no in-plot titles, per project convention
-# (Section 2.X.5). Volcano plots label the gene symbol of every significant,
-# gene-annotated CpG directly on the figure.
 volcano <- function(tt, path) {
   d <- merge(tt, gene_map, by = "cpg", all.x = TRUE)
   png(path, FIG$w, FIG$h, res = FIG$res)
@@ -276,8 +193,6 @@ manhattan <- function(tt, path) {
   plot(mh$idx, -log10(mh$p_bacon), pch = 16, cex = .3, col = alpha(cols, .5),
        xlab = "", ylab = expression(-log[10] ~ "(bacon-corrected p)"), xaxt = "n")
   ax <- mh[, .(mid = mean(idx)), by = chr_num]
-  # las=2 (vertical labels): 22 autosome labels at horizontal orientation
-  # overlap/obscure each other at readable size; vertical avoids this.
   axis(1, at = ax$mid, labels = ax$chr_num, cex.axis = .75, las = 2)
   mtext("Chromosome (autosomes)", side = 1, line = 4.5)
   abline(h = -log10(0.05 / nrow(mh)), lty = 2, col = "firebrick")

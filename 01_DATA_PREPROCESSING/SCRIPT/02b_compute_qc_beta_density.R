@@ -1,13 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 02b_compute_qc_beta_density.R -- per-sample genome-wide beta density curves
-# for the QC density figure, computed on the FULL pre-filter probe matrix
-# (all 485,577 probes parsed from the GSE42861 series matrix), exactly as
-# 02_load_qc.R does. Saves the small curve matrix (grid x sample) so the
-# figure can be re-drawn by 02c_plot_qc_beta_density.R without re-parsing the
-# 2.7 GB series matrix.
-# Output: data/processed/qc_beta_density_curves.rds
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages(library(data.table))
 setDTthreads(PARAM$cores); set.seed(PARAM$seed)

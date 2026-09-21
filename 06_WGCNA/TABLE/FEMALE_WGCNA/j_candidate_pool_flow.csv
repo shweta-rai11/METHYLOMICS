@@ -1,0 +1,9 @@
+sex,item,value,module
+female,module CpGs,9820,blue
+female,"regions, FDR < 0.05",2654,blue
+female,array CpGs in the regions,16501,blue
+female,network CpGs in the regions,1363,blue
+female,candidate pool CpGs,864,blue
+female,pool as % of the module,8.79837067209776,blue
+female,regions holding a pool CpG,565,blue
+female,"regions holding a pool CpG, % of regions",21.2886209495102,blue

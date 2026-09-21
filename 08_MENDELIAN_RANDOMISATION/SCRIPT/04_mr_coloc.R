@@ -1,17 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 04_mr_coloc.R -- Bayesian colocalisation (coloc.abf) between the GoDMC
-# cis-mQTL signal and the Ishigaki 2022 RA GWAS signal for every MR-
-# prioritised CpG (union of FS_input_female.csv / FS_input_male.csv). Tests
-# whether the two traits share one causal variant (H4) or have distinct
-# variants in LD (H3, in which case the MR estimate may be LD-confounded).
-# Run with the default prior p12 = 1e-5 and a conservative p12 = 1e-6, as in
-# the transcriptomics chapter; the verdict uses the default prior.
-# Regional data: all GoDMC association rows for the CpG within +/-1 Mb
-# (01_extract_godmc_subset.sh) matched to RA GWAS SNPs; CpGs with fewer than
-# 10 shared SNPs are reported as "not testable" rather than dropped silently.
-# Run after 03_mr_screen.R.
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({ library(data.table); library(coloc); library(ggplot2) })
 log <- function(...) cat(sprintf("[%s] ", format(Sys.time(), "%H:%M:%S")), ..., "\n")

@@ -1,0 +1,675 @@
+Sex,region,gene,context
+Female,Female:chr16:11438938-11439027,C16orf75,promoter
+Female,Female:chr4:69179905-69179935,YTHDC1,gene body
+Female,Female:chr17:80067101-80067146,CCDC57,gene body
+Female,Female:chr12:57521184-57521271,LRP1,promoter
+Female,Female:chr17:47301614-47301741,PHOSPHO1,gene body
+Female,Female:chr17:80393504-80393595,HEXDC,gene body
+Female,Female:chr17:74722769-74722826,JMJD6,promoter
+Female,Female:chr6:86388188-86388360,SNHG5,gene body
+Female,Female:chr14:105857208-105857250,PACS2,gene body
+Female,Female:chr1:149859456-149859690,HIST2H2AB,promoter
+Female,Female:chr20:2781483-2782078,CPXM1,promoter
+Female,Female:chr12:50450889-50451005,ACCN2,promoter
+Female,Female:chr3:150996184-150996599,P2RY14,promoter
+Female,Female:chr3:150996184-150996599,MED12L,gene body
+Female,Female:chr20:57431202-57431303,GNAS,gene body
+Female,Female:chr10:135123067-135123239,ZNF511,gene body
+Female,Female:chr5:179004535-179004707,RUFY1,gene body
+Female,Female:chr7:56174084-56174207,CHCHD2,promoter
+Female,Female:chr3:172429113-172429421,NCEH1,promoter
+Female,Female:chr10:63661496-63662060,ARID5B,gene body
+Female,Female:chr12:100594395-100594421,ACTR6,promoter
+Female,Female:chr1:160681760-160682008,CD48,promoter
+Female,Female:chr6:31107240-31107835,PSORS1C1,gene body
+Female,Female:chr12:46121874-46122355,LOC400027,promoter
+Female,Female:chr12:46121874-46122355,ARID2,promoter
+Female,Female:chr1:41303922-41304435,KCNQ4,gene body
+Female,Female:chr12:123320751-123320915,HIP1R,gene body
+Female,Female:chr6:8086870-8087102,SCARNA27,promoter
+Female,Female:chr6:8086870-8087102,EEF1E1,gene body
+Female,Female:chr10:31610093-31610399,ZEB1,promoter
+Female,Female:chr6:144329766-144329802,HYMAI,gene body
+Female,Female:chr17:55038529-55038611,COIL,promoter
+Female,Female:chr12:48499557-48499667,SENP1,promoter
+Female,Female:chr12:48499557-48499667,PFKM,promoter
+Female,Female:chr17:47296970-47297512,ABI3,gene body
+Female,Female:chr2:232393064-232393196,NMUR1,gene body
+Female,Female:chr11:62622916-62622929,SNORD27,promoter
+Female,Female:chr8:86132835-86132837,C8orf59,promoter
+Female,Female:chr1:17306885-17306967,MFAP2,promoter
+Female,Female:chr19:30164820-30165555,PLEKHF1,gene body
+Female,Female:chr10:180361-180465,ZMYND11,promoter
+Female,Female:chr17:79803535-79803671,P4HB,gene body
+Female,Female:chr12:108154370-108154862,PRDM4,promoter
+Female,Female:chr12:117318548-117318659,HRK,gene body
+Female,Female:chr6:35286315-35286360,DEF6,gene body
+Female,Female:chr19:17283537-17283811,MYO9B,gene body
+Female,Female:chr19:53970754-53970840,ZNF813,promoter
+Female,Female:chr7:45961772-45961794,IGFBP3,promoter
+Female,Female:chr7:129410417-129410427,MIR182,promoter
+Female,Female:chr3:49395923-49396226,GPX1,promoter
+Female,Female:chr1:179198400-179198508,ABL2,promoter
+Female,Female:chr7:129073870-129074079,FAM40B,promoter
+Female,Female:chr3:9773229-9773672,BRPF1,promoter
+Female,Female:chr1:161123728-161123804,UFC1,promoter
+Female,Female:chr12:69863874-69864065,FRS2,promoter
+Female,Female:chr15:69087774-69087809,ANP32A,gene body
+Female,Female:chr5:43121575-43121579,ZNF131,promoter
+Female,Female:chr12:133131658-133132156,FBRSL1,gene body
+Female,Female:chr2:239049550-239050026,KLHL30,gene body
+Female,Female:chr3:171528573-171528758,PLD1,promoter
+Female,Female:chr2:39892612-39893080,TMEM178,promoter
+Female,Female:chr17:40925242-40925245,VPS25,promoter
+Female,Female:chr5:54455564-54455955,CDC20B,gene body
+Female,Female:chr12:57940957-57941069,DCTN2,promoter
+Female,Female:chr8:124780730-124780837,FAM91A1,promoter
+Female,Female:chr8:23021093-23021325,TNFRSF10D,gene body
+Female,Female:chr8:23021093-23021325,TNFRSF10D,promoter
+Female,Female:chr6:28317687-28317762,ZKSCAN3,promoter
+Female,Female:chr17:39254427-39254439,KRTAP4-8,promoter
+Female,Female:chr5:127418922-127418924,SLC12A2,promoter
+Female,Female:chr1:6694331-6694392,THAP3,gene body
+Female,Female:chr6:45345544-45345615,RUNX2,gene body
+Female,Female:chr11:95523641-95524042,FAM76B,promoter
+Female,Female:chr5:892724-892775,TRIP13,promoter
+Female,Female:chr11:67203360-67203544,PTPRCAP,gene body
+Female,Female:chr15:73076638-73076851,ADPGK,promoter
+Female,Female:chr10:73849106-73849167,SPOCK2,promoter
+Female,Female:chr20:36157577-36157760,BLCAP,promoter
+Female,Female:chr17:58041636-58041711,RNFT1,gene body
+Female,Female:chr6:166400871-166400879,C6orf176,gene body
+Female,Female:chr6:27806141-27806393,HIST1H2BN,promoter
+Female,Female:chr16:57520503-57520505,DOK4,promoter
+Female,Female:chr11:22647397-22647650,FANCF,promoter
+Female,Female:chr3:31573236-31573303,STT3B,promoter
+Female,Female:chr14:66974904-66975599,GPHN,promoter
+Female,Female:chr14:66974904-66975599,GPHN,gene body
+Female,Female:chr1:204183519-204183603,GOLT1A,promoter
+Female,Female:chr1:156626749-156626839,BCAN,gene body
+Female,Female:chr11:47282968-47282999,NR1H3,gene body
+Female,Female:chr6:3458177-3458577,SLC22A23,promoter
+Female,Female:chr1:110306507-110306642,EPS8L3,promoter
+Female,Female:chr1:109939800-109940036,SORT1,gene body
+Female,Female:chr20:25677582-25677623,ZNF337,promoter
+Female,Female:chr2:222435351-222435709,EPHA4,gene body
+Female,Female:chr2:231729718-231729734,ITM2C,promoter
+Female,Female:chr3:129692887-129693385,TRH,promoter
+Female,Female:chr10:102295463-102295549,HIF1AN,promoter
+Female,Female:chr10:104629124-104629166,AS3MT,promoter
+Female,Female:chr11:63933996-63933998,MACROD1,promoter
+Female,Female:chr8:38324024-38324522,FGFR1,promoter
+Female,Female:chr11:64658726-64658765,MIR192,promoter
+Female,Female:chr2:219744597-219744634,WNT10A,promoter
+Female,Female:chr6:138188363-138188411,TNFAIP3,promoter
+Female,Female:chr3:156878591-156878622,CCNL1,promoter
+Female,Female:chr11:128737319-128737429,KCNJ1,promoter
+Female,Female:chr17:27047401-27047491,RPL23A,gene body
+Female,Female:chr2:182521378-182521874,CERKL,gene body
+Female,Female:chr2:182521378-182521874,CERKL,promoter
+Female,Female:chr12:96337059-96337065,AMDHD1,promoter
+Female,Female:chr7:2394179-2394357,EIF3B,promoter
+Female,Female:chr3:40351067-40351130,EIF1B,promoter
+Female,Female:chr17:8295737-8296226,RNF222,gene body
+Female,Female:chr6:26158157-26158202,HIST1H2BD,promoter
+Female,Female:chr17:5322660-5322888,RPAIN,promoter
+Female,Female:chr5:150080916-150080927,RBM22,promoter
+Female,Female:chr10:89622943-89623020,PTEN,promoter
+Female,Female:chr17:40265765-40265795,KAT2A,gene body
+Female,Female:chr17:46688321-46688329,HOXB7,promoter
+Female,Female:chr2:27440548-27440764,CAD,gene body
+Female,Female:chr2:193059405-193059645,TMEFF2,promoter
+Female,Female:chr6:30034178-30034398,PPP1R11,promoter
+Female,Female:chr3:57993876-57993904,FLNB,promoter
+Female,Female:chr19:17000885-17001002,F2RL3,gene body
+Female,Female:chr13:46756209-46756439,LCP1,promoter
+Female,Female:chr2:97202314-97202323,ARID5A,promoter
+Female,Female:chr20:4802684-4803035,RASSF2,promoter
+Female,Female:chr11:65625985-65626132,CFL1,promoter
+Female,Female:chr11:67048862-67049324,ADRBK1,gene body
+Female,Female:chr15:101792477-101792713,CHSY1,promoter
+Female,Female:chr3:112693867-112694062,CD200R1,promoter
+Female,Female:chr6:3118692-3118923,BPHL,promoter
+Female,Female:chr1:2253813-2254245,MORN1,gene body
+Female,Female:chr21:33765248-33765297,URB1,promoter
+Female,Female:chr1:153958797-153959342,RAB13,promoter
+Female,Female:chr6:162472409-162472522,PARK2,gene body
+Female,Female:chr2:207139131-207139197,ZDBF2,promoter
+Female,Female:chr17:77915957-77916043,TBC1D16,gene body
+Female,Female:chr12:109644646-109644685,ACACB,gene body
+Female,Female:chr4:154711563-154711629,SFRP2,promoter
+Female,Female:chr11:71159731-71159905,DHCR7,promoter
+Female,Female:chr8:37655840-37656246,GPR124,gene body
+Female,Female:chr10:134593496-134593532,INPP5A,gene body
+Female,Female:chr6:41703039-41703332,TFEB,promoter
+Female,Female:chr16:89162196-89162377,ACSF3,gene body
+Female,Female:chr2:17699740-17699746,RAD51AP2,promoter
+Female,Female:chr8:74205882-74205906,RDH10,promoter
+Female,Female:chr19:36119790-36119917,RBM42,promoter
+Female,Female:chr11:74178800-74179054,KCNE3,promoter
+Female,Female:chr1:226926968-226927217,ITPKB,promoter
+Female,Female:chr11:113931150-113931305,ZBTB16,promoter
+Female,Female:chr22:23484397-23484500,RTDR1,promoter
+Female,Female:chr5:179290641-179290715,TBC1D9B,gene body
+Female,Female:chr16:88099702-88099722,BANP,gene body
+Female,Female:chr22:31556156-31556238,RNF185,promoter
+Female,Female:chr3:5020949-5021225,BHLHE40,promoter
+Female,Female:chr17:78818871-78819092,RPTOR,gene body
+Female,Female:chr19:59031343-59031425,ZBTB45,promoter
+Female,Female:chr5:176900792-176900806,DBN1,promoter
+Female,Female:chr19:5904794-5904804,VMAC,promoter
+Female,Female:chr6:33132632-33132650,COL11A2,gene body
+Female,Female:chr19:49956824-49956854,ALDH16A1,gene body
+Female,Female:chr10:112404738-112404754,RBM20,gene body
+Female,Female:chr6:32038887-32039176,TNXB,gene body
+Female,Female:chr5:82770440-82770598,VCAN,promoter
+Female,Female:chr1:45308248-45308593,PTCH2,gene body
+Female,Female:chr1:45308248-45308593,PTCH2,promoter
+Female,Female:chr7:2962795-2962845,CARD11,gene body
+Female,Female:chr1:3157480-3157510,PRDM16,gene body
+Female,Female:chr4:122744213-122744276,CCNA2,gene body
+Female,Female:chr19:1885628-1885691,FAM108A1,promoter
+Female,Female:chr8:145043296-145043333,PLEC1,gene body
+Female,Female:chr19:3505943-3505953,FZR1,promoter
+Female,Female:chr17:79876120-79876123,SIRT7,promoter
+Female,Female:chr10:76970489-76970511,VDAC2,promoter
+Female,Female:chr4:40198481-40198776,RHOH,promoter
+Female,Female:chr11:46353622-46354101,DGKZ,promoter
+Female,Female:chr3:100428642-100428869,TFG,promoter
+Female,Female:chr2:178973019-178973065,PDE11A,promoter
+Female,Female:chr5:17216679-17216922,LOC285696,gene body
+Female,Female:chr6:31937394-31937454,SKIV2L,gene body
+Female,Female:chr6:31937394-31937454,STK19,promoter
+Female,Female:chr8:16884197-16884364,EFHA2,promoter
+Female,Female:chr14:50319573-50319614,SDCCAG1,promoter
+Female,Female:chr3:100211127-100211280,TMEM45A,promoter
+Female,Female:chr1:185014181-185014241,RNF2,promoter
+Female,Female:chr11:3114761-3114884,OSBPL5,gene body
+Female,Female:chr20:48099248-48099468,KCNB1,promoter
+Female,Female:chr1:37500195-37500358,GRIK3,promoter
+Female,Female:chr11:27743580-27743651,BDNF,promoter
+Female,Female:chr13:41837995-41838093,MTRF1,promoter
+Female,Female:chr5:64920439-64920682,C5orf44,promoter
+Female,Female:chr6:90538873-90539462,CASP8AP2,promoter
+Female,Female:chr16:30042330-30042407,FAM57B,promoter
+Female,Female:chr15:74467626-74467709,ISLR,gene body
+Female,Female:chr16:50059081-50059103,TMEM188,promoter
+Female,Female:chr17:61511735-61511829,CYB561,gene body
+Female,Female:chr4:172734507-172734514,GALNTL6,promoter
+Female,Female:chr2:112812772-112812775,TMEM87B,promoter
+Female,Female:chr7:2701419-2701636,TTYH3,gene body
+Female,Female:chr3:196218730-196218811,RNF168,gene body
+Female,Female:chr12:28124011-28124134,PTHLH,promoter
+Female,Female:chr11:128419356-128419512,ETS1,gene body
+Female,Female:chr19:14676213-14676461,TECR,gene body
+Female,Female:chr8:124085620-124085669,WDR67,gene body
+Female,Female:chr10:11246628-11246763,CUGBP2,gene body
+Female,Female:chr7:1093880-1093903,C7orf50,gene body
+Female,Female:chr12:89744150-89744621,DUSP6,gene body
+Female,Female:chr3:38537719-38537770,EXOG,promoter
+Female,Female:chr5:79783674-79783720,FAM151B,promoter
+Female,Female:chr18:3593798-3594098,FLJ35776,promoter
+Female,Female:chr18:3593798-3594098,DLGAP1,gene body
+Female,Female:chr10:21783344-21783855,C10orf114,gene body
+Female,Female:chr13:28543446-28543507,CDX2,promoter
+Female,Female:chr6:5145161-5145569,LYRM4,gene body
+Female,Female:chr5:150138087-150138158,DCTN4,promoter
+Female,Female:chr1:212208731-212208930,INTS7,promoter
+Female,Female:chr6:30182172-30182240,TRIM26,promoter
+Female,Female:chr5:137774431-137774471,REEP2,promoter
+Female,Female:chr7:1544019-1544111,INTS1,promoter
+Female,Female:chr19:42721937-42722032,DEDD2,promoter
+Female,Female:chr2:169104342-169104449,STK39,promoter
+Female,Female:chr11:3187704-3187760,OSBPL5,promoter
+Female,Female:chr2:3691534-3691618,COLEC11,gene body
+Female,Female:chr17:27309139-27309169,SEZ6,gene body
+Female,Female:chr9:124976040-124976219,LHX6,gene body
+Female,Female:chr2:191183994-191184337,HIBCH,gene body
+Female,Female:chr12:111618977-111619190,CUX2,gene body
+Female,Female:chr3:160117013-160117502,IFT80,promoter
+Female,Female:chr14:90527917-90527990,KCNK13,promoter
+Female,Female:chr7:144100630-144101019,NOBOX,gene body
+Female,Female:chr7:144100630-144101019,NOBOX,promoter
+Female,Female:chr1:9711398-9711653,PIK3CD,promoter
+Female,Female:chr7:130125200-130125585,MEST,promoter
+Female,Female:chr6:26204463-26204643,HIST1H4E,promoter
+Female,Female:chr3:52260373-52260432,TLR9,promoter
+Female,Female:chr16:85676292-85676306,KIAA0182,promoter
+Female,Female:chr17:33817136-33817159,SLFN12L,gene body
+Female,Female:chr6:116421888-116422381,NT5DC1,promoter
+Female,Female:chr6:116421888-116422381,NT5DC1,gene body
+Female,Female:chr6:160210612-160210817,MRPL18,promoter
+Female,Female:chr11:60282864-60282935,MS4A13,promoter
+Female,Female:chr1:28832573-28832638,SNHG3-RCC1,gene body
+Female,Female:chr18:60904237-60904328,BCL2,gene body
+Female,Female:chr14:73395791-73395839,DCAF4,promoter
+Female,Female:chr3:138664350-138664505,FOXL2,promoter
+Female,Female:chr8:38088972-38089048,DDHD2,promoter
+Female,Female:chr14:64931743-64932036,AKAP5,promoter
+Female,Female:chr19:5823786-5824065,NRTN,promoter
+Female,Female:chr17:74705685-74705806,MXRA7,gene body
+Female,Female:chr2:213402433-213402815,ERBB4,gene body
+Female,Female:chr2:211036309-211036478,C2orf67,promoter
+Female,Female:chr1:43233067-43233072,LEPRE1,promoter
+Female,Female:chr1:193028559-193028809,TROVE2,promoter
+Female,Female:chr1:58324995-58325449,DAB1,promoter
+Female,Female:chr18:44526605-44526700,KATNAL2,promoter
+Female,Female:chr2:906167-906427,C2orf90,promoter
+Female,Female:chr20:47894490-47894568,C20orf199,promoter
+Female,Female:chr14:104181929-104182045,XRCC3,promoter
+Female,Female:chr14:104181929-104182045,ZFYVE21,promoter
+Female,Female:chr11:27722620-27722638,BDNF,promoter
+Female,Female:chr7:2284600-2284723,NUDT1,gene body
+Female,Female:chr11:1299291-1299372,TOLLIP,gene body
+Female,Female:chr2:232259431-232260139,B3GNT7,promoter
+Female,Female:chr12:112035212-112035315,ATXN2,gene body
+Female,Female:chr19:2819738-2819754,ZNF554,promoter
+Female,Female:chr6:43655599-43655652,MRPS18A,promoter
+Female,Female:chr6:130342426-130342630,L3MBTL3,promoter
+Female,Female:chr11:2020036-2020104,H19,promoter
+Female,Female:chr7:87849517-87849519,SRI,promoter
+Female,Female:chr1:154582007-154582156,ADAR,promoter
+Female,Female:chr2:238707023-238707052,RBM44,promoter
+Female,Female:chr14:71067695-71067792,MED6,promoter
+Female,Female:chr11:14664598-14664793,PDE3B,promoter
+Female,Female:chr4:141074780-141075368,MAML3,promoter
+Female,Female:chr6:32782988-32783046,HLA-DOB,gene body
+Female,Female:chr6:3229233-3229379,TUBB2B,promoter
+Female,Female:chr4:40632723-40632788,RBM47,promoter
+Female,Female:chr14:77279408-77279508,ANGEL1,promoter
+Female,Female:chr1:11865858-11865920,CLCN6,promoter
+Female,Female:chr19:52195291-52195559,MIR125A,promoter
+Female,Female:chr9:136344455-136344656,SLC2A6,promoter
+Female,Female:chr3:114866447-114866835,ZBTB20,promoter
+Female,Female:chr17:18162086-18162181,FLII,promoter
+Female,Female:chr16:89469541-89469729,ANKRD11,promoter
+Female,Female:chr1:3567119-3567852,WDR8,promoter
+Female,Female:chr1:3567119-3567852,TP73,promoter
+Female,Female:chr6:125623058-125623465,HDDC2,promoter
+Female,Female:chr14:50319120-50319271,SDCCAG1,gene body
+Female,Female:chr5:147162223-147162461,JAKMIP2,promoter
+Female,Female:chr5:141062313-141062490,ARAP3,promoter
+Female,Female:chr16:2033493-2034040,GFER,promoter
+Female,Female:chr7:155089803-155090211,INSIG1,promoter
+Female,Female:chr7:155089803-155090211,INSIG1,gene body
+Female,Female:chr16:28505886-28505959,APOB48R,promoter
+Female,Female:chr7:5553333-5553627,FBXL18,promoter
+Female,Female:chr6:33267539-33267569,TAPBP,gene body
+Female,Female:chr4:8430389-8430394,ACOX3,promoter
+Female,Female:chr6:30712517-30712559,IER3,promoter
+Female,Female:chr1:223888431-223888869,CAPN2,promoter
+Female,Female:chr10:70715832-70715883,DDX21,promoter
+Female,Female:chr1:9790325-9790616,CLSTN1,gene body
+Female,Female:chr6:26520793-26521385,HCG11,promoter
+Female,Female:chr6:7108063-7108441,RREB1,promoter
+Female,Female:chr5:10567643-10567905,ANKRD33B,gene body
+Female,Female:chr1:46645968-46646158,TSPAN1,promoter
+Female,Female:chr16:1706710-1706873,CRAMP1L,gene body
+Female,Female:chr21:32932016-32932267,TIAM1,promoter
+Female,Female:chr2:179672121-179672126,TTN,promoter
+Female,Female:chr19:59010904-59011010,SLC27A5,gene body
+Female,Female:chr21:34960583-34960952,DONSON,gene body
+Female,Female:chr21:34960583-34960952,DONSON,promoter
+Female,Female:chr12:22487437-22487459,ST8SIA1,promoter
+Female,Female:chr7:19157296-19157339,TWIST1,promoter
+Female,Female:chr2:219081679-219081756,ARPC2,promoter
+Female,Female:chr7:50344294-50344331,IKZF1,promoter
+Female,Female:chr2:71679675-71679959,DYSF,promoter
+Female,Female:chr14:91883935-91884049,CCDC88C,gene body
+Female,Female:chr14:91883935-91884049,CCDC88C,promoter
+Female,Female:chr7:94286351-94286362,SGCE,promoter
+Female,Female:chr1:28919362-28919387,RAB42,promoter
+Female,Female:chr6:15517445-15517467,JARID2,gene body
+Female,Female:chr3:185081374-185081403,MAP3K13,promoter
+Female,Female:chr12:54582532-54582659,SMUG1,promoter
+Female,Female:chr3:13521642-13521693,HDAC11,promoter
+Female,Female:chr8:57122990-57123151,PLAG1,promoter
+Female,Female:chr10:131639626-131640139,EBF3,gene body
+Female,Female:chr13:111364929-111365026,ING1,promoter
+Female,Female:chr22:42949727-42949829,SERHL2,promoter
+Female,Female:chr22:45636317-45636477,C22orf9,gene body
+Female,Female:chr16:1014935-1014975,LMF1,gene body
+Female,Female:chr20:19997722-19997908,NAA20,promoter
+Female,Female:chr18:51751355-51751391,MBD2,promoter
+Female,Female:chr1:234614740-234614745,TARBP1,promoter
+Female,Female:chr11:60720130-60720229,SLC15A3,promoter
+Female,Female:chr20:62339100-62339229,ARFRP1,promoter
+Female,Female:chr5:111496931-111497076,NCRNA00219,gene body
+Female,Female:chr19:55629304-55629363,PPP1R12C,promoter
+Female,Female:chr2:88991072-88991149,RPIA,promoter
+Female,Female:chr15:93616588-93616950,RGMA,promoter
+Female,Female:chr15:93616588-93616950,RGMA,gene body
+Female,Female:chr6:31671165-31671215,BAT5,promoter
+Female,Female:chr2:242616965-242617028,DTYMK,gene body
+Male,Male:chr17:78965455-78965791,CHMP6,promoter
+Male,Male:chr17:78965455-78965791,CHMP6,gene body
+Male,Male:chr20:17549599-17549697,DSTN,promoter
+Male,Male:chr7:101500014-101500303,CUX1,gene body
+Male,Male:chr18:74961342-74961463,GALR1,promoter
+Male,Male:chr21:34852656-34852701,TMEM50B,promoter
+Male,Male:chr16:81039902-81039913,CENPN,promoter
+Male,Male:chr13:113655538-113655560,MCF2L,gene body
+Male,Male:chr11:60720130-60720229,SLC15A3,promoter
+Male,Male:chr17:46970032-46970223,ATP5G1,promoter
+Male,Male:chr11:18548609-18548709,TSG101,promoter
+Male,Male:chr8:122651520-122651570,HAS2,promoter
+Male,Male:chr19:56879933-56879994,ZNF542,gene body
+Male,Male:chr6:27806020-27806196,HIST1H2BN,promoter
+Male,Male:chr12:1800083-1800136,ADIPOR2,promoter
+Male,Male:chr1:205473404-205473662,CDK18,promoter
+Male,Male:chr5:54831056-54831061,PPAP2A,promoter
+Male,Male:chr8:142139654-142139938,DENND3,promoter
+Male,Male:chr9:127630689-127631086,ARPC5L,promoter
+Male,Male:chr20:3189677-3189935,ITPA,promoter
+Male,Male:chr1:46712932-46712987,RAD54L,promoter
+Male,Male:chr17:76921528-76921948,TIMP2,promoter
+Male,Male:chr19:4909175-4909366,UHRF1,promoter
+Male,Male:chr19:6739813-6739997,TRIP10,gene body
+Male,Male:chr4:7105115-7105262,FLJ36777,promoter
+Male,Male:chr3:137905836-137905877,ARMC8,promoter
+Male,Male:chr1:225615856-225616299,LBR,promoter
+Male,Male:chr2:198569734-198569882,MARS2,promoter
+Male,Male:chr6:33175644-33176607,RING1,promoter
+Male,Male:chr6:33175644-33176607,RING1,gene body
+Male,Male:chr6:31829914-31830572,NEU1,gene body
+Male,Male:chr6:31829914-31830572,NEU1,promoter
+Male,Male:chr17:62009651-62009835,CD79B,promoter
+Male,Male:chr3:149375961-149376036,WWTR1,promoter
+Male,Male:chr2:70314274-70314404,PCBP1,promoter
+Male,Male:chr19:50180314-50180579,PRMT1,promoter
+Male,Male:chr19:50180314-50180579,PRMT1,gene body
+Male,Male:chr20:19915794-19915874,RIN2,gene body
+Male,Male:chr6:21665800-21666391,FLJ22536,promoter
+Male,Male:chr16:31085596-31085635,ZNF668,promoter
+Male,Male:chr12:120536722-120536939,RAB35,gene body
+Male,Male:chr6:33168384-33168410,SLC39A7,promoter
+Male,Male:chr6:33168384-33168410,RXRB,promoter
+Male,Male:chr14:24583351-24583914,DCAF11,promoter
+Male,Male:chr3:50127011-50127152,RBM5,promoter
+Male,Male:chr11:59521665-59521791,STX3,promoter
+Male,Male:chr7:139320346-139320460,HIPK2,gene body
+Male,Male:chr1:201915709-201915757,LMOD1,promoter
+Male,Male:chr3:3169141-3169230,TRNT1,promoter
+Male,Male:chr11:67121107-67121123,POLD4,promoter
+Male,Male:chr19:36236150-36236336,U2AF1L4,gene body
+Male,Male:chr19:36236150-36236336,PSENEN,promoter
+Male,Male:chr5:140730469-140730516,PCDHGB1,promoter
+Male,Male:chr14:78324872-78324874,ADCK1,gene body
+Male,Male:chr12:58240843-58240896,CTDSP2,promoter
+Male,Male:chr7:56032604-56032967,GBAS,gene body
+Male,Male:chr17:47440040-47440172,ZNF652,promoter
+Male,Male:chr7:151573944-151573966,PRKAG2,promoter
+Male,Male:chr3:23958877-23958904,NKIRAS1,promoter
+Male,Male:chr5:148521226-148521450,ABLIM3,promoter
+Male,Male:chr8:128748214-128748234,MYC,promoter
+Male,Male:chr2:200333401-200333729,FLJ32063,gene body
+Male,Male:chr19:5904785-5904857,VMAC,promoter
+Male,Male:chr4:158143917-158144020,GRIA2,gene body
+Male,Male:chr17:72869660-72869935,FDXR,promoter
+Male,Male:chr17:73996245-73996656,CDK3,promoter
+Male,Male:chr12:133464646-133464933,CHFR,promoter
+Male,Male:chr6:165722651-165722858,C6orf118,gene body
+Male,Male:chr6:31632477-31632953,BAT4,promoter
+Male,Male:chr2:142887725-142887886,LRP1B,gene body
+Male,Male:chr2:211035147-211035257,C2orf67,promoter
+Male,Male:chr19:38894074-38894173,FAM98C,gene body
+Male,Male:chr21:33984714-33984727,C21orf59,promoter
+Male,Male:chr15:64386231-64386247,FAM96A,promoter
+Male,Male:chr17:34136427-34136647,TAF15,promoter
+Male,Male:chr17:34136427-34136647,TAF15,gene body
+Male,Male:chr8:10872604-10872626,XKR6,gene body
+Male,Male:chr13:78493203-78493229,EDNRB,promoter
+Male,Male:chr17:33775642-33775917,SLFN13,promoter
+Male,Male:chr20:57426759-57427942,GNAS,promoter
+Male,Male:chr2:177017352-177017797,HOXD4,gene body
+Male,Male:chr1:193028490-193028559,TROVE2,promoter
+Male,Male:chr3:122399498-122399506,PARP14,promoter
+Male,Male:chr7:45961772-45962090,IGFBP3,promoter
+Male,Male:chr8:124286570-124287111,ZHX1,promoter
+Male,Male:chr11:87908722-87908783,RAB38,promoter
+Male,Male:chr4:3231575-3231709,HTT,gene body
+Male,Male:chr10:123923881-123924085,TACC2,gene body
+Male,Male:chr7:158551108-158551361,ESYT2,gene body
+Male,Male:chr5:68485086-68485420,CENPH,promoter
+Male,Male:chr4:15964743-15964913,FGFBP2,promoter
+Male,Male:chr22:38202626-38202659,GCAT,promoter
+Male,Male:chr17:38804199-38804281,SMARCE1,promoter
+Male,Male:chr14:74227101-74227186,C14orf43,promoter
+Male,Male:chr17:73583839-73584111,MYO15B,promoter
+Male,Male:chr17:73975697-73976089,ACOX1,promoter
+Male,Male:chr1:154975698-154976031,ZBTB7B,promoter
+Male,Male:chr6:28048723-28048756,ZNF165,promoter
+Male,Male:chr6:31588317-31588427,BAT2,promoter
+Male,Male:chr1:63989117-63989251,ITGB3BP,promoter
+Male,Male:chr18:32870181-32870301,ZNF271,promoter
+Male,Male:chr18:32870181-32870301,ZNF271,gene body
+Male,Male:chr19:38924282-38924330,RYR1,promoter
+Male,Male:chr5:122110491-122110639,SNX2,promoter
+Male,Male:chr16:12183835-12183938,SNX29,gene body
+Male,Male:chr1:246670726-246670728,SMYD3,promoter
+Male,Male:chr8:1879551-1879639,ARHGEF10,gene body
+Male,Male:chr11:62495049-62495467,TTC9C,promoter
+Male,Male:chr11:2322286-2323059,C11orf21,gene body
+Male,Male:chr3:50358322-50358443,HYAL2,promoter
+Male,Male:chr19:45909277-45909864,PPP1R13L,promoter
+Male,Male:chr19:45909277-45909864,CD3EAP,promoter
+Male,Male:chr7:129410792-129411088,MIR182,promoter
+Male,Male:chr4:71554064-71554112,UTP3,promoter
+Male,Male:chr19:39935857-39936040,SUPT5H,promoter
+Male,Male:chr8:121824330-121824405,SNTB1,promoter
+Male,Male:chr15:41576221-41576519,LOC729082,gene body
+Male,Male:chr4:140222144-140222218,NAA15,promoter
+Male,Male:chr16:27561328-27561374,GTF3C1,promoter
+Male,Male:chr7:31091718-31091813,ADCYAP1R1,promoter
+Male,Male:chr2:27273429-27273474,AGBL5,promoter
+Male,Male:chr17:76719591-76719612,CYTH1,gene body
+Male,Male:chr11:124767801-124767840,ROBO4,promoter
+Male,Male:chr4:187646396-187646446,FAT1,promoter
+Male,Male:chr17:1733433-1733691,RPA1,gene body
+Male,Male:chr4:78977322-78978133,FRAS1,promoter
+Male,Male:chr5:142784323-142784522,NR3C1,promoter
+Male,Male:chr1:159046973-159047034,AIM2,promoter
+Male,Male:chr11:119234950-119234956,USP2,promoter
+Male,Male:chr17:33700513-33700801,SLFN11,promoter
+Male,Male:chr2:105945629-105946013,TGFBRAP1,promoter
+Male,Male:chr2:65215361-65215363,SLC1A4,promoter
+Male,Male:chr11:14542103-14542119,PSMA1,promoter
+Male,Male:chr6:30293841-30294475,TRIM39,promoter
+Male,Male:chr17:6947288-6947323,SLC16A11,promoter
+Male,Male:chr14:52734325-52734525,PTGDR,promoter
+Male,Male:chr8:126103681-126103969,NSMCE2,promoter
+Male,Male:chr8:126103681-126103969,KIAA0196,promoter
+Male,Male:chr5:79703937-79704109,ZFYVE16,promoter
+Male,Male:chr11:17411006-17411270,KCNJ11,promoter
+Male,Male:chr18:39535076-39535095,PIK3C3,promoter
+Male,Male:chr3:62304554-62304629,C3orf14,promoter
+Male,Male:chr17:38296481-38296516,CASC3,promoter
+Male,Male:chr12:99038419-99038577,APAF1,promoter
+Male,Male:chr16:70380558-70380593,DDX19A,promoter
+Male,Male:chr5:122181017-122181023,SNX24,promoter
+Male,Male:chr20:44642682-44642788,MMP9,gene body
+Male,Male:chr11:68609518-68609526,CPT1A,promoter
+Male,Male:chr8:123793780-123793789,ZHX2,promoter
+Male,Male:chr20:30449856-30450060,DUSP15,gene body
+Male,Male:chr7:154632540-154632602,DPP6,gene body
+Male,Male:chr6:138725799-138726163,HEBP2,gene body
+Male,Male:chr4:103749251-103749266,UBE2D3,promoter
+Male,Male:chr14:73706367-73706527,PAPLN,promoter
+Male,Male:chr14:73706367-73706527,PAPLN,gene body
+Male,Male:chr4:99850251-99850271,EIF4E,promoter
+Male,Male:chr10:112678801-112679006,NCRNA00081,gene body
+Male,Male:chr1:113162073-113162116,ST7L,promoter
+Male,Male:chr16:67450606-67450691,ZDHHC1,promoter
+Male,Male:chr6:31371612-31371614,MICA,gene body
+Male,Male:chr3:148804541-148804550,HLTF,promoter
+Male,Male:chr7:56119546-56119637,CCT6A,promoter
+Male,Male:chr6:83902498-83902953,PGM3,promoter
+Male,Male:chr6:83902498-83902953,RWDD2A,promoter
+Male,Male:chr12:56321809-56321844,WIBG,promoter
+Male,Male:chr17:79603854-79604213,NPLOC4,gene body
+Male,Male:chr17:79603854-79604213,NPLOC4,promoter
+Male,Male:chr1:201925022-201925070,TIMM17A,gene body
+Male,Male:chr7:5462185-5462771,TNRC18,promoter
+Male,Male:chr1:202777618-202777719,KDM5B,promoter
+Male,Male:chr1:228353246-228353364,C1orf69,promoter
+Male,Male:chr3:197476046-197476182,FYTTD1,promoter
+Male,Male:chr3:197476046-197476182,KIAA0226,promoter
+Male,Male:chr17:43324416-43324609,LOC100133991,promoter
+Male,Male:chr10:61122570-61122920,FAM13C,promoter
+Male,Male:chr6:32121841-32122001,PPT2,promoter
+Male,Male:chr2:151343818-151344076,RND3,gene body
+Male,Male:chr2:151343818-151344076,RND3,promoter
+Male,Male:chr19:35068710-35068788,LOC643719,promoter
+Male,Male:chr22:43253208-43253559,ARFGAP3,promoter
+Male,Male:chr3:51533482-51533805,VPRBP,promoter
+Male,Male:chr17:79885593-79885644,LOC92659,promoter
+Male,Male:chr4:83934023-83934054,LIN54,promoter
+Male,Male:chr8:106331995-106332119,ZFPM2,gene body
+Male,Male:chr4:2011006-2011084,WHSC2,promoter
+Male,Male:chr6:31620952-31621008,BAT3,promoter
+Male,Male:chr14:85996202-85996495,FLRT2,promoter
+Male,Male:chr14:37666893-37666920,MIPOL1,promoter
+Male,Male:chr8:124780730-124780837,FAM91A1,promoter
+Male,Male:chr12:120314679-120315015,CIT,promoter
+Male,Male:chr6:30711832-30711844,FLOT1,promoter
+Male,Male:chr11:33795924-33796289,FBXO3,gene body
+Male,Male:chr11:33795924-33796289,FBXO3,promoter
+Male,Male:chr2:74881465-74881474,SEMA4F,promoter
+Male,Male:chr12:122710506-122710569,DIABLO,gene body
+Male,Male:chr19:57018933-57019016,ZNF471,promoter
+Male,Male:chr22:32150049-32150118,DEPDC5,promoter
+Male,Male:chr12:51157550-51157683,ATF1,promoter
+Male,Male:chr5:61699692-61699751,DIMT1L,promoter
+Male,Male:chr11:107328657-107328671,CWF19L2,promoter
+Male,Male:chr4:41694796-41694847,LIMCH1,gene body
+Male,Male:chr11:95658469-95658600,MTMR2,promoter
+Male,Male:chr10:99161199-99161279,RRP12,promoter
+Male,Male:chr6:91296967-91296969,MAP3K7,promoter
+Male,Male:chr14:50470026-50470108,C14orf182,gene body
+Male,Male:chr7:122525974-122526033,CADPS2,gene body
+Male,Male:chr6:31508934-31509147,SNORD84,gene body
+Male,Male:chr6:31508934-31509147,BAT1,promoter
+Male,Male:chr11:11643816-11643978,GALNTL4,promoter
+Male,Male:chr12:104853100-104853274,CHST11,gene body
+Male,Male:chr1:92950348-92950379,GFI1,promoter
+Male,Male:chr6:33359098-33359789,KIFC1,promoter
+Male,Male:chr6:33359098-33359789,KIFC1,gene body
+Male,Male:chr14:74485813-74485822,ENTPD5,promoter
+Male,Male:chr7:77427730-77428575,TMEM60,promoter
+Male,Male:chr7:77427730-77428575,PHTF2,promoter
+Male,Male:chr1:25559038-25559140,SYF2,promoter
+Male,Male:chr4:174459412-174459899,NBLA00301,gene body
+Male,Male:chr4:115519436-115519574,UGT8,promoter
+Male,Male:chr7:1946397-1946541,MAD1L1,gene body
+Male,Male:chr12:14133129-14133168,GRIN2B,promoter
+Male,Male:chr15:44084145-44084524,SERF2,promoter
+Male,Male:chr10:75910358-75910788,ADK,promoter
+Male,Male:chr10:75910358-75910788,AP3M1,promoter
+Male,Male:chr7:12726431-12726941,ARL4A,promoter
+Male,Male:chr6:2764976-2765000,WRNIP1,promoter
+Male,Male:chr2:219738226-219738529,WNT6,gene body
+Male,Male:chr3:53925379-53925587,SELK,gene body
+Male,Male:chr19:57922319-57922372,ZNF17,promoter
+Male,Male:chr17:73043160-73043368,ATP5H,promoter
+Male,Male:chr17:73043160-73043368,KCTD2,promoter
+Male,Male:chr16:3627243-3627489,NLRC3,promoter
+Male,Male:chr12:46121035-46121515,LOC400027,gene body
+Male,Male:chr19:5680956-5680966,HSD11B1L,promoter
+Male,Male:chr20:34129557-34129839,ERGIC3,promoter
+Male,Male:chr6:32940796-32940874,BRD2,gene body
+Male,Male:chr17:27275985-27276405,PHF12,gene body
+Male,Male:chr5:37371192-37371213,NUP155,promoter
+Male,Male:chr16:67193191-67193218,FBXL8,promoter
+Male,Male:chr6:122792759-122792827,SERINC1,gene body
+Male,Male:chr10:5708674-5708731,ASB13,promoter
+Male,Male:chr4:122744276-122744832,CCNA2,gene body
+Male,Male:chr4:122744276-122744832,CCNA2,promoter
+Male,Male:chr12:7013902-7014090,LRRC23,promoter
+Male,Male:chr4:87515279-87515299,PTPN13,promoter
+Male,Male:chr5:77590708-77590955,AP3B1,promoter
+Male,Male:chr4:104118182-104118552,CENPE,gene body
+Male,Male:chr7:157444235-157444239,PTPRN2,gene body
+Male,Male:chr16:70719115-70719277,MTSS1L,gene body
+Male,Male:chr8:22423633-22423994,SORBS3,promoter
+Male,Male:chr8:22423633-22423994,SORBS3,gene body
+Male,Male:chr6:31633196-31633393,BAT4,promoter
+Male,Male:chr2:148602504-148602625,ACVR2A,promoter
+Male,Male:chr21:40555523-40555724,PSMG1,promoter
+Male,Male:chr6:32810742-32811181,PSMB8,gene body
+Male,Male:chr3:100053188-100053372,NIT2,promoter
+Male,Male:chr16:11350337-11350371,SOCS1,promoter
+Male,Male:chr19:18337358-18337365,PDE4C,promoter
+Male,Male:chr17:41856528-41856568,DUSP3,promoter
+Male,Male:chr17:41856528-41856568,C17orf105,promoter
+Male,Male:chr15:25414763-25414769,SNORD115-1,promoter
+Male,Male:chr7:26240523-26240574,CBX3,promoter
+Male,Male:chr11:67351490-67351608,GSTP1,gene body
+Male,Male:chr1:146644393-146644430,PRKAB2,promoter
+Male,Male:chr5:96143244-96143578,ERAP1,promoter
+Male,Male:chr7:25990013-25990026,MIR148A,promoter
+Male,Male:chr10:112327234-112327325,SMC3,promoter
+Male,Male:chr11:57283183-57283220,SLC43A1,promoter
+Male,Male:chr15:26108663-26108674,ATP10A,promoter
+Male,Male:chr11:93475004-93475054,TAF1D,promoter
+Male,Male:chr1:92764419-92764536,RPAP2,promoter
+Male,Male:chr8:39695862-39695907,ADAM2,promoter
+Male,Male:chr11:122526311-122526355,UBASH3B,promoter
+Male,Male:chr10:50821161-50821518,CHAT,promoter
+Male,Male:chr6:43478692-43478829,C6orf154,promoter
+Male,Male:chr2:95787034-95787112,MRPS5,gene body
+Male,Male:chr15:45248744-45248806,C15orf43,promoter
+Male,Male:chr19:45393916-45393925,TOMM40,promoter
+Male,Male:chr7:135194977-135195000,CNOT4,promoter
+Male,Male:chr3:169378835-169379010,MECOM,gene body
+Male,Male:chr7:75988391-75988592,YWHAG,promoter
+Male,Male:chr1:165323692-165323768,LMX1A,gene body
+Male,Male:chr4:76598899-76598919,G3BP2,promoter
+Male,Male:chr1:197871847-197872192,C1orf53,promoter
+Male,Male:chr1:197871847-197872192,C1orf53,gene body
+Male,Male:chr13:73302115-73302130,C13orf34,promoter
+Male,Male:chr10:103599700-103599705,KCNIP2,gene body
+Male,Male:chr20:44486048-44486197,ZSWIM3,promoter
+Male,Male:chr2:111435449-111435817,BUB1,gene body
+Male,Male:chr2:111435449-111435817,BUB1,promoter
+Male,Male:chr17:54991500-54991629,TRIM25,promoter
+Male,Male:chr2:70485230-70485303,PCYOX1,promoter
+Male,Male:chr18:9913478-9913505,VAPA,promoter
+Male,Male:chr1:173176362-173176523,TNFSF4,promoter
+Male,Male:chr16:30134345-30134350,MAPK3,gene body
+Male,Male:chr17:16342133-16342235,NCRNA00188,promoter
+Male,Male:chr19:49140625-49141177,SEC1,promoter
+Male,Male:chr19:49140625-49141177,DBP,promoter
+Male,Male:chr12:6560689-6560781,TAPBPL,promoter
+Male,Male:chr1:160051356-160051438,KCNJ9,promoter
+Male,Male:chr19:12707809-12708001,ZNF490,gene body
+Male,Male:chr17:42402738-42402962,SLC25A39,promoter
+Male,Male:chr12:101673815-101674004,UTP20,promoter
+Male,Male:chr11:64037304-64037369,BAD,gene body
+Male,Male:chr22:41864805-41864882,PHF5A,promoter
+Male,Male:chr6:26034022-26034134,HIST1H2AB,promoter
+Male,Male:chr6:29974715-29974723,HLA-J,gene body
+Male,Male:chr7:4843445-4843747,RADIL,gene body
+Male,Male:chr5:33440844-33441070,TARS,promoter
+Male,Male:chr11:71791225-71791545,LRTOMT,promoter
+Male,Male:chr8:125551181-125551313,TATDN1,gene body
+Male,Male:chr8:125551181-125551313,TATDN1,promoter
+Male,Male:chr1:24829359-24829462,RCAN3,promoter
+Male,Male:chr22:24951102-24951447,C22orf13,promoter
+Male,Male:chr22:24951102-24951447,SNRPD3,promoter
+Male,Male:chr12:124950720-124950784,NCOR2,gene body
+Male,Male:chr15:60690826-60690974,ANXA2,promoter
+Male,Male:chr4:48833193-48833292,OCIAD1,promoter
+Male,Male:chr8:96281195-96281478,C8orf37,gene body
+Male,Male:chr8:96281195-96281478,C8orf37,promoter
+Male,Male:chr7:150065217-150065239,REPIN1,promoter
+Male,Male:chr1:101360436-101360775,SLC30A7,promoter
+Male,Male:chr6:34759549-34759622,UHRF1BP1,promoter
+Male,Male:chr7:156685986-156685988,LMBR1,promoter
+Male,Male:chr3:111717682-111717793,TAGLN3,promoter
+Male,Male:chr10:8096319-8096368,FLJ45983,promoter
+Male,Male:chr12:67662725-67663042,CAND1,promoter
+Male,Male:chr16:22826113-22826117,HS3ST2,promoter
+Male,Male:chr1:32687918-32688001,C1orf91,promoter
+Male,Male:chr1:32687918-32688001,EIF3I,promoter
+Male,Male:chr6:84569456-84569542,CYB5R4,promoter
+Male,Male:chr16:3550730-3550842,CLUAP1,promoter

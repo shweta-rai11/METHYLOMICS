@@ -1,30 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 03_mr_female.R — Mendelian randomisation on the female majority-vote panel
-# (18 CpGs, post-leakage-correction; 09_FEATURE_SELECTION/TABLE/ensemble_votes_female.csv,
-# n_votes >= 2), using the harmonised cis-mQTL/RA-GWAS dataset built by
-# 02_mr_instrument_prep.R.
-#
-# MR method applied is tiered by how many independent cis-mQTL instruments
-# survived clumping for that CpG, NOT run uniformly across all CpGs:
-#   n_snp == 1  -> Wald ratio only (no pleiotropy test is possible)
-#   n_snp == 2  -> IVW only (Egger/weighted median are not meaningfully
-#                  estimable with only 2 instruments -- reported as such,
-#                  not silently attempted and left as NA)
-#   n_snp >= 3  -> IVW (primary) + MR-Egger + weighted median + weighted mode
-#                  + simple mode, plus the full sensitivity suite (MR-Egger
-#                  intercept, Cochran's Q, leave-one-out)
-# This differs from the eQTL-MR template (e.g. an mQTL-adapted reading of
-# Wang et al., Cancer Informatics 2025, PMC12709030, which runs the full
-# IVW/Egger/weighted-median/MR-PRESSO suite uniformly): that template
-# assumes eQTL-scale instrument counts (often dozens of independent cis
-# SNPs per gene). A single CpG's cis-mQTLs are typically far sparser, so
-# applying that suite uniformly here would silently produce
-# uninterpretable Egger/Q estimates for most CpGs rather than correctly
-# reporting them as inapplicable.
-#
-# Run after 02_mr_instrument_prep.R.
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({ library(data.table); library(TwoSampleMR); library(ggplot2) })
 log <- function(...) cat(sprintf("[%s] ", format(Sys.time(), "%H:%M:%S")), ..., "\n")
@@ -36,7 +11,7 @@ SEX_LABEL <- "female"
 
 ## ---- 1. load harmonised data, subset to this sex's majority-vote panel ------
 harmonised <- readRDS(F$mr_harmonised_rds)
-ev <- fread(file.path(ROOT, "09_FEATURE_SELECTION", "TABLE", "ensemble_votes_female.csv"))
+ev <- fread(fs_tab("ensemble_votes_female.csv"))
 panel <- ev[n_votes >= 2, cpg]
 dat <- harmonised[harmonised$exposure %in% panel, ]
 stopifnot(nrow(dat) > 0)
@@ -95,41 +70,11 @@ steiger_flag <- unique(as.data.table(dat)[, .(SNP, exposure, steiger_dir, steige
 fwrite(steiger_flag, file.path(DIR$tab, sprintf("mr_steiger_%s.csv", SEX_LABEL)))
 
 ## ---- 5. forest plot (single-SNP estimates + combined estimate per CpG) --------
-# Fixed canvas (FIG$w/h/res) and no in-plot title, per this thesis's figure
-# convention (config.R) -- captions are written separately.
-#
-# Post-submission fix: mr_forest_plot() returns an UNNAMED list in the
-# installed TwoSampleMR version (confirmed by direct inspection --
-# attributes(forest_plots) is NULL), not a list named by CpG as the
-# original `for (cpg_id in names(forest_plots))` loop assumed. Since
-# names(<unnamed list>) is NULL, that loop silently iterated zero times --
-# no ggsave() call ever ran, and no error was raised -- while the log line
-# below it reported length(forest_plots) (still correct, e.g. 5) as if
-# that many plots had been saved, which was never checked against actual
-# save count. This was caught by finding the FIGURE/ directory completely
-# empty despite the log claiming a successful save. Fixed by indexing
-# forest_plots positionally against unique(single_snp$exposure), confirmed
-# by direct inspection to be in the same CpG order mr_forest_plot() used
-# to build the list (single_snp's own row order, first occurrence per CpG).
 single_snp <- mr_singlesnp(dat)
 forest_plots <- mr_forest_plot(single_snp)
 cpg_ids <- unique(single_snp$exposure)
 stopifnot("forest_plots length does not match the number of distinct CpGs in single_snp -- the positional-order assumption below no longer holds" = length(forest_plots) == length(cpg_ids))
 
-# Single-instrument fallback plot: mr_forest_plot() itself replaces any CpG
-# with fewer than 2 non-"All" SNP rows with a blank "Insufficient number of
-# SNPs" placeholder (TwoSampleMR::mr_forest_plot source, confirmed by
-# direct inspection: `if (sum(!grepl("All", d$SNP)) < 2) return(blank_plot(...))`)
-# -- correct package behaviour, not a bug, since a forest plot's purpose is
-# comparing per-SNP estimates against a combined estimate, and a single
-# instrument has nothing to compare against (its "combined" estimate IS
-# the one Wald ratio). Every one of this stratum's CpGs has exactly one
-# instrument (Section 2.FF.3), so every default forest plot here would
-# otherwise be this same blank placeholder. Rather than ship a panel of
-# blank figures, single-instrument CpGs get a minimal custom point-and-CI
-# plot instead, built directly from the same Wald-ratio b/se already in
-# mr_estimates_female.csv (not re-estimated) -- genuinely informative,
-# where the placeholder was not.
 make_single_instrument_plot <- function(cpg_id, snp_row) {
   d <- data.frame(SNP = snp_row$SNP, b = snp_row$b, se = snp_row$se)
   d$lo <- d$b - 1.96 * d$se; d$hi <- d$b + 1.96 * d$se

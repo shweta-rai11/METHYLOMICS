@@ -1,0 +1,9 @@
+sex,item,value,module
+male,module CpGs,9865,darkgrey
+male,"regions, FDR < 0.05",2375,darkgrey
+male,array CpGs in the regions,15410,darkgrey
+male,network CpGs in the regions,1067,darkgrey
+male,candidate pool CpGs,733,darkgrey
+male,pool as % of the module,7.43030917384693,darkgrey
+male,regions holding a pool CpG,487,darkgrey
+male,"regions holding a pool CpG, % of regions",20.5052631578947,darkgrey

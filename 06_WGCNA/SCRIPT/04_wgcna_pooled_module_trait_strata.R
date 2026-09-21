@@ -1,21 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 04_wgcna_pooled_module_trait_strata.R -- module-trait association of the
-# pooled-network modules (03_wgcna_pooled_network.R), Control vs RA, per
-# stratum (All samples / Female / Male), plus the combined disease-module
-# selection figure. Mirrors the transcriptomics chapter's
-# 04_CANDIDATE_GENE/SCRIPT/01_module_trait_RA_control.R.
-#
-# The module eigengenes are those of the pooled network; each stratum's
-# correlation uses that stratum's samples only, so the three columns of the
-# selection figure show how the same modules behave in all samples, in
-# females and in males. Disease modules are read from the analysis object,
-# never hardcoded by colour.
-#
-# Since RA status is a single 0/1 indicator, the Control column of each
-# heatmap is the exact complement of the RA column (same p-value), as in
-# the transcriptomics figure it mirrors.
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({ library(WGCNA); library(data.table); library(ggplot2) })
 options(stringsAsFactors = FALSE)

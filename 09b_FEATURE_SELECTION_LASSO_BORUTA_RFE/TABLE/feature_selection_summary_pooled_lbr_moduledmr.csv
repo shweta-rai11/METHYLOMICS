@@ -1,0 +1,6 @@
+method,n_selected,n_input,n_train
+LASSO,14,1527,483
+Boruta,38,1527,483
+RFE,188,1527,483
+Majority (>=2 of 3),40,1527,483
+Consensus (all three),4,1527,483

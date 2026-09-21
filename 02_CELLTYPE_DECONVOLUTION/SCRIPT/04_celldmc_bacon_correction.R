@@ -1,27 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 04_celldmc_bacon_correction.R -- bacon bias/inflation correction (van
-# Iterson et al. 2017) applied to 03_celldmc_cell_specific_dmc.R's raw
-# per-cell-type t-statistics, exactly as 03_DIFFERENTIAL_METHYLATION/
-# SCRIPT/01_dmp_sexstratified.R already does for the bulk (non-cell-type-
-# specific) DMP model in this chapter.
-#
-# WHY THIS IS NEEDED (checked directly, not assumed): computing each cell
-# type's genomic inflation factor from 03_'s raw p-values (median chi-sq /
-# expected median under the null) gives lambda = 3.00 (female Neutro), 1.86
-# (female B), 1.79 (female CD8T/NK), 1.42 (female CD4T), 1.11 (female
-# Mono); 4.73 (male Neutro), 2.27 (male Mono), and approximately 1 for the
-# other three male cell types. Lambda substantially above 1 means the raw
-# FDR-significant counts reported by 03_ (e.g. 31,263 female / 56,862 male
-# "significant" Neutro DMCs) are inflated by uncorrected test-statistic
-# bias, not evidence of that many real cell-type-specific effects -- the
-# same phenomenon this chapter's bulk DMP model corrects for with bacon,
-# applied here per cell type instead of once genome-wide.
-#
-# PURELY ADDITIVE: reads 03_'s already-computed celldmc_coef_{sex}_{ct}.csv
-# files (no CellDMC refit), writes new _bacon-suffixed files; 03_'s own
-# outputs are untouched.
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({ library(data.table); library(bacon) })
 log <- function(...) cat(sprintf("[%s] ", format(Sys.time(), "%H:%M:%S")), ..., "\n")

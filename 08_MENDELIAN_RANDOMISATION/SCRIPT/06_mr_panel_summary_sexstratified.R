@@ -1,31 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 06_mr_panel_summary_sexstratified.R -- one 4-panel MR summary figure per sex
-# (mr_panel_summary_{female,male}.png), in the style of a standard cis-mQTL MR
-# results panel:
-#   A) Forest    -- OR for RA (log scale) of every FDR<0.05 CpG in that sex,
-#                   labelled gene (CpG), coloured risk (OR>1) / protective (OR<1)
-#   B) Scatter   -- per-SNP instrument precision (|beta.exposure / SE.outcome|)
-#                   vs per-SNP Wald ratio (beta.outcome / beta.exposure)
-#   C) Bar       -- number of CpGs tested in that sex by number of independent
-#                   cis-mQTL instruments retained after harmonisation
-#   D) Leave-one-out -- IVW OR omitting each SNP in turn, plus the "(all SNPs)"
-#                   estimate, faceted per CpG
-#
-# Panels B and D are instrument-diagnostic panels, not significance panels: in
-# this screen no FDR<0.05 CpG in either sex carries >=3 independent
-# instruments (female FDR hits are all single-SNP; male FDR hits are 5
-# single-SNP + 1 two-SNP), so a leave-one-out / multi-instrument comparison
-# among the FDR set alone is empty in both sexes. B and D therefore illustrate
-# the sex's top 3 CpGs by nominal p-value *among those with >=3 instruments*
-# (regardless of FDR tier) -- exactly the CpGs 03_mr_screen.R already ran
-# mr_leaveoneout()/mr_heterogeneity() on -- so the reader can see how stable
-# those particular estimates are, while panel A remains the only panel that
-# claims significance. This mirrors a cis-eQTL "nominates causal candidates"
-# panel but is built from this chapter's own cis-mQTL-on-RA screen, so genes
-# here are the nearest/annotated gene to each candidate CpG, not eQTL targets.
-# Run after 03_mr_screen.R (needs its TABLE outputs and mr_screen_harmonised.rds).
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({ library(data.table); library(ggplot2); library(patchwork) })
 log <- function(...) cat(sprintf("[%s] ", format(Sys.time(), "%H:%M:%S")), ..., "\n")
@@ -59,8 +33,6 @@ build_forest <- function(pr) {
     theme(legend.position = "top", axis.text.y = element_text(size = 6.5))
 }
 
-## CpGs used for the illustrative instrument-diagnostic panels (B, D): top 3
-## by nominal p among this sex's CpGs with >=3 harmonised instruments.
 pick_multi_instrument <- function(pr, n = 3) {
   m <- pr[n_snp >= 3]
   if (nrow(m) == 0) return(character(0))
@@ -132,7 +104,8 @@ make_sex_panel <- function(sx) {
 for (sx in c("female", "male")) {
   log(sprintf("building %s MR panel summary", sx))
   g <- make_sex_panel(sx)
-  ggsave(file.path(DIR$fig, sprintf("mr_panel_summary_%s.png", sx)), g, width = 10, height = 9.5, dpi = 300, bg = "white")
+  fig_sx <- file.path(DIR$fig, sprintf("%s_MR", toupper(sx))); dir.create(fig_sx, showWarnings = FALSE, recursive = TRUE)
+  ggsave(file.path(fig_sx, sprintf("mr_panel_summary_%s.png", sx)), g, width = 10, height = 9.5, dpi = 300, bg = "white")
 }
 
 cat("Wrote mr_panel_summary_{female,male}.png\nDONE\n")

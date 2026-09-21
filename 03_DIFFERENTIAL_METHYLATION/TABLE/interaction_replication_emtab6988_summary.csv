@@ -1,0 +1,2 @@
+n_cpgs,n_female_pairs,n_male_pairs,n_concordant_adj,perm_p_concordant_adj,n_concordant_strict,perm_p_concordant_strict,n_concordant_unadj,n_p1_lt_0.05,n_bonferroni,spearman_rho,perm_p_spearman,n_permutations
+16,65,12,11,0.150769846030794,10,0.220555888822236,7,2,0,0.232352941176471,0.225154969006199,5000

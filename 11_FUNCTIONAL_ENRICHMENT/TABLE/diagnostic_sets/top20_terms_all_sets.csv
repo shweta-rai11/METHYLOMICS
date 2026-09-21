@@ -1,0 +1,634 @@
+category,set,rank,term_id,term,N,DE,P.DE,FDR
+GO_BP,pool_female,1,GO:0006338,chromatin remodeling,839,61,2.98399642596185e-07,0.000830035905836613
+GO_BP,pool_female,2,GO:0006139,nucleobase-containing compound metabolic process,5569,248,1.34143155424274e-06,0.00271371603423307
+GO_BP,pool_female,3,GO:0006334,nucleosome assembly,93,14,1.53421043393501e-06,0.00284506539886298
+GO_BP,pool_female,4,GO:0006325,chromatin organization,975,66,1.76473955631693e-06,0.00302082687282466
+GO_BP,pool_female,5,GO:0071459,"protein localization to chromosome, centromeric region",38,9,3.7329385883382e-06,0.00593350588616358
+GO_BP,pool_female,6,GO:0090304,nucleic acid metabolic process,5047,226,4.97871267267144e-06,0.00651713488852691
+GO_BP,pool_female,7,GO:0065004,protein-DNA complex assembly,196,20,1.86276599191338e-05,0.0207260658090243
+GO_BP,pool_female,8,GO:0034728,nucleosome organization,113,14,2.090046569407e-05,0.0221475268138162
+GO_BP,pool_female,9,GO:0071824,protein-DNA complex organization,216,21,2.62209083670116e-05,0.0265224488132322
+GO_BP,pool_female,10,GO:0006396,RNA processing,1240,61,3.23857793465345e-05,0.0313339455564536
+GO_BP,pool_female,11,GO:0061644,protein localization to CENP-A containing chromatin,15,5,4.57704261479056e-05,0.0391742035795901
+GO_BP,pool_female,12,GO:0032200,telomere organization,183,18,0.000117305519264111,0.09001378345463
+GO_BP,pool_female,13,GO:0034502,protein localization to chromosome,119,14,0.000125966895814889,0.0934380444189573
+GO_BP,pool_female,14,GO:0044238,primary metabolic process,9660,382,0.000166139643800728,0.1155345466718
+GO_BP,pool_female,15,GO:0051052,regulation of DNA metabolic process,480,34,0.000357029440406591,0.226999318210511
+GO_BP,pool_female,16,GO:0032206,positive regulation of telomere maintenance,71,10,0.000382044341857065,0.236156464981813
+GO_BP,pool_female,17,GO:0034654,nucleobase-containing compound biosynthetic process,4655,200,0.000493970430014164,0.297089837273114
+GO_BP,pool_female,18,GO:0016071,mRNA metabolic process,779,45,0.000618717947882621,0.335812938883706
+GO_BP,pool_female,19,GO:0044249,cellular biosynthetic process,7424,291,0.000674859211366861,0.353387034001214
+GO_BP,pool_female,20,GO:0032204,regulation of telomere maintenance,106,12,0.00068285815225148,0.353387034001214
+GO_BP,pool_male,1,GO:1902298,cell cycle DNA replication maintenance of fidelity,2,2,0.00126209175564529,1
+GO_BP,pool_male,2,GO:1990426,mitotic recombination-dependent replication fork processing,2,2,0.00126209175564529,1
+GO_BP,pool_male,3,GO:1990505,mitotic DNA replication maintenance of fidelity,2,2,0.00126209175564529,1
+GO_BP,pool_male,4,GO:0006139,nucleobase-containing compound metabolic process,5569,204,0.00185304845477408,1
+GO_BP,pool_male,5,GO:1902969,mitotic DNA replication,16,4,0.00187737704291699,1
+GO_BP,pool_male,6,GO:0072711,cellular response to hydroxyurea,10,3,0.00222820334850859,1
+GO_BP,pool_male,7,GO:0010389,regulation of G2/M transition of mitotic cell cycle,103,10,0.00255607027031252,1
+GO_BP,pool_male,8,GO:0034654,nucleobase-containing compound biosynthetic process,4655,174,0.00262271300346299,1
+GO_BP,pool_male,9,GO:0090304,nucleic acid metabolic process,5047,185,0.00318750757310568,1
+GO_BP,pool_male,10,GO:0072710,response to hydroxyurea,11,3,0.003218529959778,1
+GO_BP,pool_male,11,GO:0075522,IRES-dependent viral translational initiation,9,3,0.00338531174813201,1
+GO_BP,pool_male,12,GO:0006170,dAMP biosynthetic process,3,2,0.00365277728544091,1
+GO_BP,pool_male,13,GO:0009171,purine deoxyribonucleoside monophosphate biosynthetic process,3,2,0.00365277728544091,1
+GO_BP,pool_male,14,GO:0106381,purine deoxyribonucleotide salvage,3,2,0.00365277728544091,1
+GO_BP,pool_male,15,GO:0106383,dAMP salvage,3,2,0.00365277728544091,1
+GO_BP,pool_male,16,GO:1902107,positive regulation of leukocyte differentiation,189,14,0.00377560295606543,1
+GO_BP,pool_male,17,GO:1903708,positive regulation of hemopoiesis,189,14,0.00377560295606543,1
+GO_BP,pool_male,18,GO:0045621,positive regulation of lymphocyte differentiation,131,11,0.00386048634444134,1
+GO_BP,pool_male,19,GO:0051350,negative regulation of lyase activity,21,4,0.00414498639881346,1
+GO_BP,pool_male,20,GO:1990428,miRNA transport,3,2,0.00420727586457016,1
+GO_BP,majority_female,1,GO:0009451,RNA modification,163,5,0.00117791900025893,1
+GO_BP,majority_female,2,GO:0043412,macromolecule modification,2718,25,0.00410946010764603,1
+GO_BP,majority_female,3,GO:0060542,regulation of strand invasion,1,1,0.00584365488360265,1
+GO_BP,majority_female,4,GO:0098530,positive regulation of strand invasion,1,1,0.00584365488360265,1
+GO_BP,majority_female,5,GO:0010849,"regulation of proton-transporting ATPase activity, rotational mechanism",1,1,0.00584874926223063,1
+GO_BP,majority_female,6,GO:2000276,negative regulation of oxidative phosphorylation uncoupler activity,1,1,0.00584874926223063,1
+GO_BP,majority_female,7,GO:0140462,pericentric heterochromatin organization,1,1,0.00586713462897819,1
+GO_BP,majority_female,8,GO:0015689,molybdate ion transport,1,1,0.00608454801885833,1
+GO_BP,majority_female,9,GO:1905099,positive regulation of guanyl-nucleotide exchange factor activity,1,1,0.00610526746978537,1
+GO_BP,majority_female,10,GO:2001108,positive regulation of Rho guanyl-nucleotide exchange factor activity,1,1,0.00610526746978537,1
+GO_BP,majority_female,11,GO:0090095,regulation of metanephric cap mesenchymal cell proliferation,1,1,0.00623355340746314,1
+GO_BP,majority_female,12,GO:0090096,positive regulation of metanephric cap mesenchymal cell proliferation,1,1,0.00623355340746314,1
+GO_BP,majority_female,13,GO:0008049,male courtship behavior,1,1,0.00637271310310832,1
+GO_BP,majority_female,14,GO:0019885,antigen processing and presentation of endogenous peptide antigen via MHC class I,23,2,0.0066123417946496,1
+GO_BP,majority_female,15,GO:0045887,positive regulation of synaptic assembly at neuromuscular junction,1,1,0.00671626612284816,1
+GO_BP,majority_female,16,GO:0001510,RNA methylation,74,3,0.00674444881656787,1
+GO_BP,majority_female,17,GO:0003322,pancreatic A cell development,1,1,0.00676523014508509,1
+GO_BP,majority_female,18,GO:0021905,forebrain-midbrain boundary formation,1,1,0.00676523014508509,1
+GO_BP,majority_female,19,GO:0120008,positive regulation of glutamatergic neuron differentiation,1,1,0.00676523014508509,1
+GO_BP,majority_female,20,GO:1904937,sensory neuron migration,1,1,0.00676523014508509,1
+GO_BP,majority_male,1,GO:0051127,positive regulation of actin nucleation,14,2,0.00137951151434706,1
+GO_BP,majority_male,2,GO:1901334,lactone metabolic process,16,2,0.00161731862306096,1
+GO_BP,majority_male,3,GO:0045056,transcytosis,21,2,0.00267117629201805,1
+GO_BP,majority_male,4,GO:0016226,iron-sulfur cluster assembly,26,2,0.00283446136366746,1
+GO_BP,majority_male,5,GO:0031163,metallo-sulfur cluster assembly,26,2,0.00283446136366746,1
+GO_BP,majority_male,6,GO:0002819,regulation of adaptive immune response,209,4,0.00339256115754614,1
+GO_BP,majority_male,7,GO:0008617,guanosine metabolic process,1,1,0.00362635850253894,1
+GO_BP,majority_male,8,GO:1901068,guanosine-containing compound metabolic process,1,1,0.00362635850253894,1
+GO_BP,majority_male,9,GO:0036399,TCR signalosome assembly,1,1,0.00378936286540522,1
+GO_BP,majority_male,10,GO:0001717,conversion of seryl-tRNAsec to selenocys-tRNAsec,1,1,0.00397099500652149,1
+GO_BP,majority_male,11,GO:0097753,membrane bending,1,1,0.00399936311728173,1
+GO_BP,majority_male,12,GO:0017190,N-terminal peptidyl-aspartic acid acetylation,1,1,0.00416826324611793,1
+GO_BP,majority_male,13,GO:0017192,N-terminal peptidyl-glutamine acetylation,1,1,0.00416826324611793,1
+GO_BP,majority_male,14,GO:0018002,N-terminal peptidyl-glutamic acid acetylation,1,1,0.00416826324611793,1
+GO_BP,majority_male,15,GO:1902993,positive regulation of amyloid precursor protein catabolic process,27,2,0.00476407948109205,1
+GO_BP,majority_male,16,GO:0051125,regulation of actin nucleation,36,2,0.00735300317930986,1
+GO_BP,majority_male,17,GO:1901685,glutathione derivative metabolic process,3,1,0.0075260156203383,1
+GO_BP,majority_male,18,GO:1901687,glutathione derivative biosynthetic process,3,1,0.0075260156203383,1
+GO_BP,majority_male,19,GO:0061857,endoplasmic reticulum stress-induced pre-emptive quality control,2,1,0.00754024514235637,1
+GO_BP,majority_male,20,GO:0019988,charged-tRNA amino acid modification,2,1,0.00756121449573853,1
+GO_BP,interaction_female_dominant,1,GO:0008593,regulation of Notch signaling pathway,101,2,0.000346535912280278,1
+GO_BP,interaction_female_dominant,2,GO:0007219,Notch signaling pathway,181,2,0.00104031149128622,1
+GO_BP,interaction_female_dominant,3,GO:0036149,phosphatidylinositol acyl-chain remodeling,6,1,0.00172506670801649,1
+GO_BP,interaction_female_dominant,4,GO:0036148,phosphatidylglycerol acyl-chain remodeling,9,1,0.00197721819821096,1
+GO_BP,interaction_female_dominant,5,GO:0015820,L-leucine transport,10,1,0.00406313064866325,1
+GO_BP,interaction_female_dominant,6,GO:0015803,branched-chain amino acid transport,13,1,0.00501345173274109,1
+GO_BP,interaction_female_dominant,7,GO:0032878,regulation of establishment or maintenance of cell polarity,26,1,0.00696892633644412,1
+GO_BP,interaction_female_dominant,8,GO:0046471,phosphatidylglycerol metabolic process,37,1,0.00767742319764954,1
+GO_BP,interaction_female_dominant,9,GO:0046475,glycerophospholipid catabolic process,33,1,0.00787098843559869,1
+GO_BP,interaction_female_dominant,10,GO:0034505,tooth mineralization,32,1,0.0105431724131953,1
+GO_BP,interaction_female_dominant,11,GO:0009395,phospholipid catabolic process,53,1,0.0117945467162699,1
+GO_BP,interaction_female_dominant,12,GO:0030866,cortical actin cytoskeleton organization,43,1,0.0118811769298894,1
+GO_BP,interaction_female_dominant,13,GO:0051294,establishment of spindle orientation,46,1,0.0125373318773225,1
+GO_BP,interaction_female_dominant,14,GO:0045197,establishment or maintenance of epithelial cell apical/basal polarity,46,1,0.0152214390656834,1
+GO_BP,interaction_female_dominant,15,GO:0030865,cortical cytoskeleton organization,56,1,0.0158768582591516,1
+GO_BP,interaction_female_dominant,16,GO:0006893,Golgi to plasma membrane transport,65,1,0.0163752947519562,1
+GO_BP,interaction_female_dominant,17,GO:0046503,glycerolipid catabolic process,64,1,0.0165171722684897,1
+GO_BP,interaction_female_dominant,18,GO:0035088,establishment or maintenance of apical/basal cell polarity,50,1,0.0167108797845775,1
+GO_BP,interaction_female_dominant,19,GO:0061245,establishment or maintenance of bipolar cell polarity,50,1,0.0167108797845775,1
+GO_BP,interaction_female_dominant,20,GO:0051293,establishment of spindle localization,61,1,0.0167830626234879,1
+GO_BP,interaction_male_dominant,1,GO:0001843,neural tube closure,81,2,0.00152538073979733,1
+GO_BP,interaction_male_dominant,2,GO:0060606,tube closure,82,2,0.00152566937451217,1
+GO_BP,interaction_male_dominant,3,GO:0014020,primary neural tube formation,86,2,0.00161734175712312,1
+GO_BP,interaction_male_dominant,4,GO:0001841,neural tube formation,93,2,0.00164377926623183,1
+GO_BP,interaction_male_dominant,5,GO:0009790,embryo development,1092,4,0.00197323500351743,1
+GO_BP,interaction_male_dominant,6,GO:0060488,orthogonal dichotomous subdivision of terminal units involved in lung branching morphogenesis,1,1,0.00237997023279222,1
+GO_BP,interaction_male_dominant,7,GO:0060489,planar dichotomous subdivision of terminal units involved in lung branching morphogenesis,1,1,0.00237997023279222,1
+GO_BP,interaction_male_dominant,8,GO:0060490,lateral sprouting involved in lung morphogenesis,1,1,0.00237997023279222,1
+GO_BP,interaction_male_dominant,9,GO:0060448,dichotomous subdivision of terminal units involved in lung branching,2,1,0.00237997024927004,1
+GO_BP,interaction_male_dominant,10,GO:0090251,protein localization involved in establishment of planar polarity,2,1,0.00237997024927004,1
+GO_BP,interaction_male_dominant,11,GO:0071105,response to interleukin-11,1,1,0.00238656834000814,1
+GO_BP,interaction_male_dominant,12,GO:0071348,cellular response to interleukin-11,1,1,0.00238656834000814,1
+GO_BP,interaction_male_dominant,13,GO:0021592,fourth ventricle development,1,1,0.00239852738038525,1
+GO_BP,interaction_male_dominant,14,GO:0021993,initiation of neural tube closure,1,1,0.00239852738038525,1
+GO_BP,interaction_male_dominant,15,GO:0001838,embryonic epithelial tube formation,114,2,0.00250496546821375,1
+GO_BP,interaction_male_dominant,16,GO:0021678,third ventricle development,3,1,0.0025545342050094,1
+GO_BP,interaction_male_dominant,17,GO:0072175,epithelial tube formation,127,2,0.00288255294657823,1
+GO_BP,interaction_male_dominant,18,GO:0042249,establishment of planar polarity of embryonic epithelium,5,1,0.00306983588447605,1
+GO_BP,interaction_male_dominant,19,GO:0048104,establishment of body hair or bristle planar orientation,3,1,0.00363808464462254,1
+GO_BP,interaction_male_dominant,20,GO:0048105,establishment of body hair planar orientation,3,1,0.00363808464462254,1
+GO_BP,interaction_all16,1,GO:0060488,orthogonal dichotomous subdivision of terminal units involved in lung branching morphogenesis,1,1,0.00283609344225766,1
+GO_BP,interaction_all16,2,GO:0060489,planar dichotomous subdivision of terminal units involved in lung branching morphogenesis,1,1,0.00283609344225766,1
+GO_BP,interaction_all16,3,GO:0060490,lateral sprouting involved in lung morphogenesis,1,1,0.00283609344225766,1
+GO_BP,interaction_all16,4,GO:0071105,response to interleukin-11,1,1,0.0028429436771311,1
+GO_BP,interaction_all16,5,GO:0071348,cellular response to interleukin-11,1,1,0.0028429436771311,1
+GO_BP,interaction_all16,6,GO:0021592,fourth ventricle development,1,1,0.00285535852631954,1
+GO_BP,interaction_all16,7,GO:0021993,initiation of neural tube closure,1,1,0.00285535852631954,1
+GO_BP,interaction_all16,8,GO:0060448,dichotomous subdivision of terminal units involved in lung branching,2,1,0.00295398482161571,1
+GO_BP,interaction_all16,9,GO:0090251,protein localization involved in establishment of planar polarity,2,1,0.00304391777977685,1
+GO_BP,interaction_all16,10,GO:0036149,phosphatidylinositol acyl-chain remodeling,6,1,0.0032155214002068,1
+GO_BP,interaction_all16,11,GO:0001843,neural tube closure,81,2,0.00326371283304614,1
+GO_BP,interaction_all16,12,GO:0060606,tube closure,82,2,0.00327740174795525,1
+GO_BP,interaction_all16,13,GO:0014020,primary neural tube formation,86,2,0.00348098651095177,1
+GO_BP,interaction_all16,14,GO:0021678,third ventricle development,3,1,0.00353023596841258,1
+GO_BP,interaction_all16,15,GO:0008593,regulation of Notch signaling pathway,101,2,0.00355796789040337,1
+GO_BP,interaction_all16,16,GO:0001841,neural tube formation,93,2,0.00362240989699879,1
+GO_BP,interaction_all16,17,GO:0042249,establishment of planar polarity of embryonic epithelium,5,1,0.00452215421370404,1
+GO_BP,interaction_all16,18,GO:0048104,establishment of body hair or bristle planar orientation,3,1,0.00483716428378677,1
+GO_BP,interaction_all16,19,GO:0048105,establishment of body hair planar orientation,3,1,0.00483716428378677,1
+GO_BP,interaction_all16,20,GO:0036148,phosphatidylglycerol acyl-chain remodeling,9,1,0.0050507906711896,1
+GO_BP,sv_dmp_combined17,1,GO:0033140,negative regulation of peptidyl-serine phosphorylation of STAT protein,1,1,0.000764656029426049,1
+GO_BP,sv_dmp_combined17,2,GO:0030072,peptide hormone secretion,241,3,0.00210333535256764,1
+GO_BP,sv_dmp_combined17,3,GO:0033139,regulation of peptidyl-serine phosphorylation of STAT protein,3,1,0.00211736180391364,1
+GO_BP,sv_dmp_combined17,4,GO:0042501,serine phosphorylation of STAT protein,3,1,0.00211736180391364,1
+GO_BP,sv_dmp_combined17,5,GO:0036378,calcitriol biosynthetic process from calciol,4,1,0.00221682540171162,1
+GO_BP,sv_dmp_combined17,6,GO:0002790,peptide secretion,248,3,0.00224697362787983,1
+GO_BP,sv_dmp_combined17,7,GO:0035773,insulin secretion involved in cellular response to glucose stimulus,63,2,0.00227758602149588,1
+GO_BP,sv_dmp_combined17,8,GO:0015833,peptide transport,261,3,0.00258270240514558,1
+GO_BP,sv_dmp_combined17,9,GO:0060332,positive regulation of response to type II interferon,6,1,0.00374692671878754,1
+GO_BP,sv_dmp_combined17,10,GO:0060335,positive regulation of type II interferon-mediated signaling pathway,6,1,0.00374692671878754,1
+GO_BP,sv_dmp_combined17,11,GO:0042886,amide transport,315,3,0.00388649076265774,1
+GO_BP,sv_dmp_combined17,12,GO:0046879,hormone secretion,307,3,0.00391138627845806,1
+GO_BP,sv_dmp_combined17,13,GO:0070640,vitamin D3 metabolic process,7,1,0.00406627637763677,1
+GO_BP,sv_dmp_combined17,14,GO:0009914,hormone transport,317,3,0.00424845068268852,1
+GO_BP,sv_dmp_combined17,15,GO:0045345,positive regulation of MHC class I biosynthetic process,6,1,0.00435573808738419,1
+GO_BP,sv_dmp_combined17,16,GO:0048133,male germ-line stem cell asymmetric division,3,1,0.00438831016399132,1
+GO_BP,sv_dmp_combined17,17,GO:0098722,asymmetric stem cell division,3,1,0.00438831016399132,1
+GO_BP,sv_dmp_combined17,18,GO:0098728,germline stem cell asymmetric division,3,1,0.00438831016399132,1
+GO_BP,sv_dmp_combined17,19,GO:0045341,MHC class I biosynthetic process,7,1,0.00500349287576643,1
+GO_BP,sv_dmp_combined17,20,GO:0045343,regulation of MHC class I biosynthetic process,7,1,0.00500349287576643,1
+GO_MF,pool_female,1,GO:0030527,structural constituent of chromatin,73,13,4.89965105903737e-08,0.000181719891694598
+GO_MF,pool_female,2,GO:0003723,RNA binding,1791,100,1.06928387647742e-07,0.000339925344332171
+GO_MF,pool_female,3,GO:0003676,nucleic acid binding,3925,186,4.22859672533182e-06,0.00623313371948055
+GO_MF,pool_female,4,GO:0046982,protein heterodimerization activity,316,25,0.000117000330669851,0.09001378345463
+GO_MF,pool_female,5,GO:0016538,cyclin-dependent protein serine/threonine kinase regulator activity,45,7,0.00153268645349159,0.631608734250895
+GO_MF,pool_female,6,GO:0002134,UTP binding,2,2,0.0015630516984739,0.632410717202541
+GO_MF,pool_female,7,GO:0004519,endonuclease activity,114,11,0.00197390341080409,0.661402910015013
+GO_MF,pool_female,8,GO:0097159,organic cyclic compound binding,5827,243,0.00201491526097851,0.661402910015013
+GO_MF,pool_female,9,GO:0009922,fatty acid elongase activity,7,3,0.00213446799685195,0.661402910015013
+GO_MF,pool_female,10,GO:0106310,protein serine kinase activity,338,24,0.00402559223972405,1
+GO_MF,pool_female,11,GO:0046983,protein dimerization activity,1037,54,0.00439382241842351,1
+GO_MF,pool_female,12,GO:1990381,ubiquitin-specific protease binding,18,4,0.00460238355727398,1
+GO_MF,pool_female,13,GO:0003735,structural constituent of ribosome,152,12,0.00468505214365623,1
+GO_MF,pool_female,14,GO:0032557,pyrimidine ribonucleotide binding,3,2,0.00486845028431101,1
+GO_MF,pool_female,15,GO:1990757,ubiquitin ligase activator activity,10,3,0.00578911676823972,1
+GO_MF,pool_female,16,GO:0070182,DNA polymerase binding,21,4,0.00727051112742939,1
+GO_MF,pool_female,17,GO:0004521,RNA endonuclease activity,65,7,0.00768871369431228,1
+GO_MF,pool_female,18,GO:0004674,protein serine/threonine kinase activity,400,26,0.00863560821267293,1
+GO_MF,pool_female,19,GO:0000702,oxidized base lesion DNA N-glycosylase activity,4,2,0.00891525827668706,1
+GO_MF,pool_female,20,GO:0008134,transcription factor binding,562,34,0.0102360125007497,1
+GO_MF,pool_male,1,GO:0003676,nucleic acid binding,3925,168,2.27211846988935e-06,0.0505614523104476
+GO_MF,pool_male,2,GO:0003723,RNA binding,1791,77,0.000435460074744692,1
+GO_MF,pool_male,3,GO:0001223,transcription coactivator binding,43,7,0.00103064727581788,1
+GO_MF,pool_male,4,GO:0051539,"4 iron, 4 sulfur cluster binding",45,6,0.00247597809278975,1
+GO_MF,pool_male,5,GO:0004136,deoxyadenosine kinase activity,3,2,0.00365277728544091,1
+GO_MF,pool_male,6,GO:0019206,nucleoside kinase activity,11,3,0.00427960609100759,1
+GO_MF,pool_male,7,GO:0051536,iron-sulfur cluster binding,70,7,0.00514571404716078,1
+GO_MF,pool_male,8,GO:0051540,metal cluster binding,71,7,0.00559786127890194,1
+GO_MF,pool_male,9,GO:0008134,transcription factor binding,562,32,0.0061106319167975,1
+GO_MF,pool_male,10,GO:0001216,DNA-binding transcription activator activity,458,27,0.00638005504440407,1
+GO_MF,pool_male,11,GO:1990460,leptin receptor binding,4,2,0.00660687028567784,1
+GO_MF,pool_male,12,GO:0000987,cis-regulatory region sequence-specific DNA binding,1124,53,0.0081195913112569,1
+GO_MF,pool_male,13,GO:0097159,organic cyclic compound binding,5827,211,0.00888763224135181,1
+GO_MF,pool_male,14,GO:0001228,"DNA-binding transcription activator activity, RNA polymerase II-specific",451,26,0.00970220048728105,1
+GO_MF,pool_male,15,GO:0003735,structural constituent of ribosome,152,10,0.0103746209258127,1
+GO_MF,pool_male,16,GO:0001221,transcription coregulator binding,112,10,0.0104613264124879,1
+GO_MF,pool_male,17,GO:0042288,MHC class I protein binding,17,3,0.0110614814554308,1
+GO_MF,pool_male,18,GO:0019136,deoxynucleoside kinase activity,5,2,0.0111806267336165,1
+GO_MF,pool_male,19,GO:0031369,translation initiation factor binding,29,4,0.0119091013239487,1
+GO_MF,pool_male,20,GO:1905172,RISC complex binding,5,2,0.0120406435715492,1
+GO_MF,majority_female,1,GO:0046977,TAP binding,7,2,0.000678944195641851,1
+GO_MF,majority_female,2,GO:0016740,transferase activity,2072,20,0.00574884081671894,1
+GO_MF,majority_female,3,GO:0047378,acetylalkylglycerol acetylhydrolase activity,1,1,0.00578183682045901,1
+GO_MF,majority_female,4,GO:0070337,3'-flap-structured DNA binding,1,1,0.00584365488360265,1
+GO_MF,majority_female,5,GO:0071424,rRNA (cytosine-N4-)-methyltransferase activity,1,1,0.00585442771306077,1
+GO_MF,majority_female,6,GO:0016438,tRNA-queuosine(34) beta-mannosyltransferase activity,1,1,0.00604723513724339,1
+GO_MF,majority_female,7,GO:0015098,molybdate ion transmembrane transporter activity,1,1,0.00608454801885833,1
+GO_MF,majority_female,8,GO:0097161,DH domain binding,1,1,0.00610526746978537,1
+GO_MF,majority_female,9,GO:0036140,[protein]-asparagine 3-dioxygenase activity,1,1,0.0061583951740406,1
+GO_MF,majority_female,10,GO:1905761,SCF ubiquitin ligase complex binding,1,1,0.00623355340746314,1
+GO_MF,majority_female,11,GO:0141106,tRNA methyltransferase activator activity,2,1,0.0113015415503618,1
+GO_MF,majority_female,12,GO:0016758,hexosyltransferase activity,182,4,0.0114091598858827,1
+GO_MF,majority_female,13,GO:0061749,forked DNA-dependent helicase activity,2,1,0.0116709121137287,1
+GO_MF,majority_female,14,GO:0061849,telomeric G-quadruplex DNA binding,2,1,0.0116709121137287,1
+GO_MF,majority_female,15,GO:0070336,flap-structured DNA binding,2,1,0.0116884305741555,1
+GO_MF,majority_female,16,GO:0044022,histone H3S28 kinase activity,2,1,0.0117760773703045,1
+GO_MF,majority_female,17,GO:0062101,peptidyl-aspartic acid 3-dioxygenase activity,2,1,0.01223807377524,1
+GO_MF,majority_female,18,GO:0050220,prostaglandin-E synthase activity,3,1,0.013290902690962,1
+GO_MF,majority_female,19,GO:0042605,peptide antigen binding,33,2,0.0138886484883468,1
+GO_MF,majority_female,20,GO:0062061,TAP complex binding,3,1,0.0139197152489933,1
+GO_MF,majority_male,1,GO:0047941,glucuronolactone reductase activity,1,1,0.00379438275910208,1
+GO_MF,majority_male,2,GO:0016785,selenotransferase activity,1,1,0.00397099500652149,1
+GO_MF,majority_male,3,GO:0098621,O-phosphoseryl-tRNA(Sec) selenium transferase activity,1,1,0.00397099500652149,1
+GO_MF,majority_male,4,GO:0050785,advanced glycation end-product receptor activity,1,1,0.00482734104890283,1
+GO_MF,majority_male,5,GO:0047915,ganglioside galactosyltransferase activity,1,1,0.00484492826426095,1
+GO_MF,majority_male,6,GO:0160163,S-nitrosoglutathione reductase (NADPH) activity,2,1,0.00506142920592661,1
+GO_MF,majority_male,7,GO:0080007,S-nitrosoglutathione reductase (NADH) activity,2,1,0.00704671988679092,1
+GO_MF,majority_male,8,GO:0004138,deoxyguanosine kinase activity,2,1,0.0072372673144677,1
+GO_MF,majority_male,9,GO:0042277,peptide binding,225,4,0.00753056997015125,1
+GO_MF,majority_male,10,GO:0047939,L-glucuronate reductase activity,2,1,0.00789674011825259,1
+GO_MF,majority_male,11,GO:0047956,glycerol dehydrogenase (NADP+) activity,2,1,0.00789674011825259,1
+GO_MF,majority_male,12,GO:1990042,glycerol dehydrogenase [NAD(P)+] activity,2,1,0.00789674011825259,1
+GO_MF,majority_male,13,GO:0047655,allyl-alcohol dehydrogenase activity,4,1,0.00831941556430232,1
+GO_MF,majority_male,14,GO:1990002,methylglyoxal reductase (NADPH) (acetol producing) activity,2,1,0.00863866348560532,1
+GO_MF,majority_male,15,GO:0043183,vascular endothelial growth factor receptor 1 binding,3,1,0.00876740597251865,1
+GO_MF,majority_male,16,GO:0016538,cyclin-dependent protein serine/threonine kinase regulator activity,45,2,0.0113555924138029,1
+GO_MF,majority_male,17,GO:0015616,DNA translocase activity,3,1,0.0117241235060363,1
+GO_MF,majority_male,18,GO:0004136,deoxyadenosine kinase activity,3,1,0.0118350634205536,1
+GO_MF,majority_male,19,GO:0008426,protein kinase C inhibitor activity,3,1,0.0125488044107036,1
+GO_MF,majority_male,20,GO:0046573,lactonohydrolase activity,3,1,0.0128009288081134,1
+GO_MF,interaction_female_dominant,1,GO:0047498,calcium-dependent phospholipase A2 activity,17,1,0.0016930430203187,1
+GO_MF,interaction_female_dominant,2,GO:0008970,phospholipase A1 activity,18,1,0.00256350437616302,1
+GO_MF,interaction_female_dominant,3,GO:0045159,myosin II binding,12,1,0.00304373666374889,1
+GO_MF,interaction_female_dominant,4,GO:1990226,histone methyltransferase binding,15,1,0.00507088165499298,1
+GO_MF,interaction_female_dominant,5,GO:0004623,phospholipase A2 activity,34,1,0.00513222648251368,1
+GO_MF,interaction_female_dominant,6,GO:0005544,calcium-dependent phospholipid binding,50,1,0.0139630875002769,1
+GO_MF,interaction_female_dominant,7,GO:0017022,myosin binding,72,1,0.0183184620756037,1
+GO_MF,interaction_female_dominant,8,GO:0004620,phospholipase activity,103,1,0.0217581782065354,1
+GO_MF,interaction_female_dominant,9,GO:0016298,lipase activity,128,1,0.0264991100960912,1
+GO_MF,interaction_female_dominant,10,GO:0030165,PDZ domain binding,82,1,0.0265722666263202,1
+GO_MF,interaction_female_dominant,11,GO:0052689,carboxylic ester hydrolase activity,191,1,0.0376307320073929,1
+GO_MF,interaction_female_dominant,12,GO:0008168,methyltransferase activity,188,1,0.0434038653335263,1
+GO_MF,interaction_female_dominant,13,GO:0016741,"transferase activity, transferring one-carbon groups",198,1,0.0452826592258801,1
+GO_MF,interaction_female_dominant,14,GO:0005096,GTPase activator activity,236,1,0.0703618366918134,1
+GO_MF,interaction_female_dominant,15,GO:0005543,phospholipid binding,462,1,0.123480254182892,1
+GO_MF,interaction_female_dominant,16,GO:0030695,GTPase regulator activity,441,1,0.130514907865738,1
+GO_MF,interaction_female_dominant,17,GO:0060589,nucleoside-triphosphatase regulator activity,441,1,0.130514907865738,1
+GO_MF,interaction_female_dominant,18,GO:0001228,"DNA-binding transcription activator activity, RNA polymerase II-specific",451,1,0.133412250174764,1
+GO_MF,interaction_female_dominant,19,GO:0001216,DNA-binding transcription activator activity,458,1,0.135048581882664,1
+GO_MF,interaction_female_dominant,20,GO:0008047,enzyme activator activity,565,1,0.145444288793512,1
+GO_MF,interaction_male_dominant,1,GO:0140680,histone H3K36me/H3K36me2 demethylase activity,3,1,0.00406982503333344,1
+GO_MF,interaction_male_dominant,2,GO:0019843,rRNA binding,61,1,0.00763911996655673,1
+GO_MF,interaction_male_dominant,3,GO:0045322,unmethylated CpG binding,8,1,0.00764528650799752,1
+GO_MF,interaction_male_dominant,4,GO:0051864,histone H3K36 demethylase activity,9,1,0.00779189276230441,1
+GO_MF,interaction_male_dominant,5,GO:0141052,histone H3 demethylase activity,22,1,0.0117535850427996,1
+GO_MF,interaction_male_dominant,6,GO:0032452,histone demethylase activity,24,1,0.0130657919716153,1
+GO_MF,interaction_male_dominant,7,GO:0140457,protein demethylase activity,25,1,0.0130657920617242,1
+GO_MF,interaction_male_dominant,8,GO:0032451,demethylase activity,34,1,0.0176591674897408,1
+GO_MF,interaction_male_dominant,9,GO:0016706,2-oxoglutarate-dependent dioxygenase activity,54,1,0.0215895546884394,1
+GO_MF,interaction_male_dominant,10,GO:0051213,dioxygenase activity,86,1,0.0305071851172845,1
+GO_MF,interaction_male_dominant,11,GO:0071889,14-3-3 protein binding,33,1,0.0345133135436654,1
+GO_MF,interaction_male_dominant,12,GO:0016705,"oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen",168,1,0.0494394424959867,1
+GO_MF,interaction_male_dominant,13,GO:0001540,amyloid-beta binding,77,1,0.0576233084052623,1
+GO_MF,interaction_male_dominant,14,GO:0003677,DNA binding,2307,3,0.0586224871502606,1
+GO_MF,interaction_male_dominant,15,GO:0031490,chromatin DNA binding,115,1,0.0596010384523046,1
+GO_MF,interaction_male_dominant,16,GO:0042393,histone binding,217,1,0.0814477960204882,1
+GO_MF,interaction_male_dominant,17,GO:0005201,extracellular matrix structural constituent,153,1,0.0985523367091543,1
+GO_MF,interaction_male_dominant,18,GO:0000978,RNA polymerase II cis-regulatory region sequence-specific DNA binding,1101,2,0.100768573100716,1
+GO_MF,interaction_male_dominant,19,GO:0033218,amide binding,227,1,0.102882943707299,1
+GO_MF,interaction_male_dominant,20,GO:0004930,G protein-coupled receptor activity,718,1,0.10606849163183,1
+GO_MF,interaction_all16,1,GO:0047498,calcium-dependent phospholipase A2 activity,17,1,0.00204184625517228,1
+GO_MF,interaction_all16,2,GO:0008970,phospholipase A1 activity,18,1,0.00328479695488961,1
+GO_MF,interaction_all16,3,GO:0140680,histone H3K36me/H3K36me2 demethylase activity,3,1,0.00501082252008296,1
+GO_MF,interaction_all16,4,GO:0045159,myosin II binding,12,1,0.00788508161494849,1
+GO_MF,interaction_all16,5,GO:0004623,phospholipase A2 activity,34,1,0.00833387231226218,1
+GO_MF,interaction_all16,6,GO:0045322,unmethylated CpG binding,8,1,0.0102816667614863,1
+GO_MF,interaction_all16,7,GO:0051864,histone H3K36 demethylase activity,9,1,0.0107227315080072,1
+GO_MF,interaction_all16,8,GO:1990226,histone methyltransferase binding,15,1,0.0133036476984652,1
+GO_MF,interaction_all16,9,GO:0141052,histone H3 demethylase activity,22,1,0.0174682923970305,1
+GO_MF,interaction_all16,10,GO:0019843,rRNA binding,61,1,0.0193451148297201,1
+GO_MF,interaction_all16,11,GO:0032452,histone demethylase activity,24,1,0.0195885190435466,1
+GO_MF,interaction_all16,12,GO:0140457,protein demethylase activity,25,1,0.0197930077761631,1
+GO_MF,interaction_all16,13,GO:0032451,demethylase activity,34,1,0.0269657438116552,1
+GO_MF,interaction_all16,14,GO:0005544,calcium-dependent phospholipid binding,50,1,0.0349346438755205,1
+GO_MF,interaction_all16,15,GO:0016706,2-oxoglutarate-dependent dioxygenase activity,54,1,0.0355421875223034,1
+GO_MF,interaction_all16,16,GO:0017022,myosin binding,72,1,0.042314238764025,1
+GO_MF,interaction_all16,17,GO:0071889,14-3-3 protein binding,33,1,0.0459713246457274,1
+GO_MF,interaction_all16,18,GO:0000978,RNA polymerase II cis-regulatory region sequence-specific DNA binding,1101,3,0.0480556310414957,1
+GO_MF,interaction_all16,19,GO:0004620,phospholipase activity,103,1,0.0501996951086511,1
+GO_MF,interaction_all16,20,GO:0051213,dioxygenase activity,86,1,0.0504620659684313,1
+GO_MF,sv_dmp_combined17,1,GO:0031073,cholesterol 26-hydroxylase activity,1,1,0.00076587089153401,1
+GO_MF,sv_dmp_combined17,2,GO:0047748,cholestanetetraol 26-dehydrogenase activity,1,1,0.00076587089153401,1
+GO_MF,sv_dmp_combined17,3,GO:0030343,vitamin D3 25-hydroxylase activity,3,1,0.00145211894846659,1
+GO_MF,sv_dmp_combined17,4,GO:0141180,dsDNA-RNA triple helix-forming chromatin adaptor activity,1,1,0.00209863122859597,1
+GO_MF,sv_dmp_combined17,5,GO:0070643,vitamin D 25-hydroxylase activity,4,1,0.00213342296077182,1
+GO_MF,sv_dmp_combined17,6,GO:0031703,type 2 angiotensin receptor binding,2,1,0.00284955594273711,1
+GO_MF,sv_dmp_combined17,7,GO:0016713,"oxidoreductase activity, acting on paired donors, with incorporation or reduction of molecular oxygen, reduced iron-sulfur protein as one donor, and incorporation of one atom of oxygen",9,1,0.00344767811947422,1
+GO_MF,sv_dmp_combined17,8,GO:0008430,selenium binding,9,1,0.00716242919757862,1
+GO_MF,sv_dmp_combined17,9,GO:0004791,thioredoxin-disulfide reductase (NADPH) activity,7,1,0.00765311908677941,1
+GO_MF,sv_dmp_combined17,10,GO:0047134,protein-disulfide reductase (NAD(P)H) activity,8,1,0.00832725502427135,1
+GO_MF,sv_dmp_combined17,11,GO:0016668,"oxidoreductase activity, acting on a sulfur group of donors, NAD(P) as acceptor",11,1,0.0104654387471386,1
+GO_MF,sv_dmp_combined17,12,GO:0031701,angiotensin receptor binding,9,1,0.0127654936680864,1
+GO_MF,sv_dmp_combined17,13,GO:0008395,steroid hydroxylase activity,24,1,0.0141073944277062,1
+GO_MF,sv_dmp_combined17,14,GO:0061631,ubiquitin conjugating enzyme activity,30,1,0.0276509011403332,1
+GO_MF,sv_dmp_combined17,15,GO:0015035,protein-disulfide reductase activity,33,1,0.030246715028689,1
+GO_MF,sv_dmp_combined17,16,GO:0061650,ubiquitin-like protein conjugating enzyme activity,36,1,0.0330877950079337,1
+GO_MF,sv_dmp_combined17,17,GO:0015036,disulfide oxidoreductase activity,39,1,0.0353386607674162,1
+GO_MF,sv_dmp_combined17,18,GO:0140463,chromatin-protein adaptor activity,36,1,0.037592036962838,1
+GO_MF,sv_dmp_combined17,19,GO:0016667,"oxidoreductase activity, acting on a sulfur group of donors",54,1,0.0483961984152077,1
+GO_MF,sv_dmp_combined17,20,GO:0004521,RNA endonuclease activity,65,1,0.0533185476333186,1
+GO_CC,pool_female,1,GO:0031981,nuclear lumen,4606,228,1.37351799915145e-09,1.0769104370524e-05
+GO_CC,pool_female,2,GO:0031974,membrane-enclosed lumen,5687,268,1.93575776219368e-09,1.0769104370524e-05
+GO_CC,pool_female,3,GO:0043233,organelle lumen,5687,268,1.93575776219368e-09,1.0769104370524e-05
+GO_CC,pool_female,4,GO:0070013,intracellular organelle lumen,5687,268,1.93575776219368e-09,1.0769104370524e-05
+GO_CC,pool_female,5,GO:0005634,nucleus,7368,328,1.0194162995999e-08,4.53701418299931e-05
+GO_CC,pool_female,6,GO:0005654,nucleoplasm,3956,200,3.53896195917437e-07,0.000875028005305636
+GO_CC,pool_female,7,GO:0000786,nucleosome,109,15,7.12540077423861e-07,0.00158561543429132
+GO_CC,pool_female,8,GO:0016604,nuclear body,816,57,4.48164919389246e-06,0.00623313371948055
+GO_CC,pool_female,9,GO:0005730,nucleolus,1278,65,1.07843683501296e-05,0.0133324749386352
+GO_CC,pool_female,10,GO:1902494,catalytic complex,1642,94,1.14377935030338e-05,0.0133960641485795
+GO_CC,pool_female,11,GO:0043505,CENP-A containing nucleosome,15,5,4.57704261479056e-05,0.0391742035795901
+GO_CC,pool_female,12,GO:0061638,CENP-A containing chromatin,15,5,4.57704261479056e-05,0.0391742035795901
+GO_CC,pool_female,13,GO:0034506,"chromosome, centromeric core domain",16,5,7.74152868968655e-05,0.0638045325672574
+GO_CC,pool_female,14,GO:0016607,nuclear speck,394,31,0.000139195534867601,0.099919943142217
+GO_CC,pool_female,15,GO:0032993,protein-DNA complex,211,18,0.000306071807145675,0.2063944219519
+GO_CC,pool_female,16,GO:0140513,nuclear protein-containing complex,1190,68,0.000335932819705162,0.219868030497028
+GO_CC,pool_female,17,GO:0005694,chromosome,1852,97,0.000549704206559431,0.321909676541237
+GO_CC,pool_female,18,GO:1990234,transferase complex,829,50,0.000580041934350028,0.330154925648552
+GO_CC,pool_female,19,GO:0043231,intracellular membrane-bounded organelle,11661,451,0.000593456928321669,0.330154925648552
+GO_CC,pool_female,20,GO:0022626,cytosolic ribosome,106,11,0.000921657939209155,0.46412854511891
+GO_CC,pool_male,1,GO:0005654,nucleoplasm,3956,174,8.81189478300411e-06,0.0518641230177364
+GO_CC,pool_male,2,GO:0031981,nuclear lumen,4606,188,1.29437861902121e-05,0.0518641230177364
+GO_CC,pool_male,3,GO:0031974,membrane-enclosed lumen,5687,223,1.39839454503401e-05,0.0518641230177364
+GO_CC,pool_male,4,GO:0043233,organelle lumen,5687,223,1.39839454503401e-05,0.0518641230177364
+GO_CC,pool_male,5,GO:0070013,intracellular organelle lumen,5687,223,1.39839454503401e-05,0.0518641230177364
+GO_CC,pool_male,6,GO:0140513,nuclear protein-containing complex,1190,64,5.63736188066152e-05,0.169555472684278
+GO_CC,pool_male,7,GO:0005634,nucleus,7368,275,6.09555467341133e-05,0.169555472684278
+GO_CC,pool_male,8,GO:0005635,nuclear envelope,467,29,0.000700140368466965,1
+GO_CC,pool_male,9,GO:0005681,spliceosomal complex,187,14,0.00269935086211532,1
+GO_CC,pool_male,10,GO:0071005,U2-type precatalytic spliceosome,47,6,0.0034448026927385,1
+GO_CC,pool_male,11,GO:0032045,guanyl-nucleotide exchange factor complex,22,4,0.00383215096081725,1
+GO_CC,pool_male,12,GO:0005839,proteasome core complex,20,4,0.00395912536752819,1
+GO_CC,pool_male,13,GO:0140535,intracellular protein-containing complex,876,43,0.00405958109040718,1
+GO_CC,pool_male,14,GO:0031967,organelle envelope,1194,54,0.0040650145527714,1
+GO_CC,pool_male,15,GO:0071011,precatalytic spliceosome,49,6,0.00434341645597255,1
+GO_CC,pool_male,16,GO:0072487,MSL complex,4,2,0.0047459138555052,1
+GO_CC,pool_male,17,GO:0098687,chromosomal region,382,22,0.00595155343996253,1
+GO_CC,pool_male,18,GO:0005694,chromosome,1852,81,0.00709136639018229,1
+GO_CC,pool_male,19,GO:0150005,enzyme activator complex,14,3,0.00816278017636943,1
+GO_CC,pool_male,20,GO:0005684,U2-type spliceosomal complex,90,8,0.00832751918677062,1
+GO_CC,majority_female,1,GO:0098654,CENP-A recruiting complex,1,1,0.00586713462897819,1
+GO_CC,majority_female,2,GO:0061779,Tapasin-ERp57 complex,2,1,0.00732369794541901,1
+GO_CC,majority_female,3,GO:0106143,tRNA (m7G46) methyltransferase complex,2,1,0.0107512454677595,1
+GO_CC,majority_female,4,GO:0044530,supraspliceosomal complex,2,1,0.0115528813362584,1
+GO_CC,majority_female,5,GO:1905379,beta-N-acetylhexosaminidase complex,2,1,0.0119532479755853,1
+GO_CC,majority_female,6,GO:0071943,Myc-Max complex,2,1,0.0120834154075558,1
+GO_CC,majority_female,7,GO:0098553,lumenal side of endoplasmic reticulum membrane,32,2,0.0131393708684235,1
+GO_CC,majority_female,8,GO:0098576,lumenal side of membrane,42,2,0.0213089029325337,1
+GO_CC,majority_female,9,GO:0060473,cortical granule,6,1,0.0227360773846626,1
+GO_CC,majority_female,10,GO:0005944,"phosphatidylinositol 3-kinase complex, class IB",4,1,0.0239562491578801,1
+GO_CC,majority_female,11,GO:0031499,TRAMP complex,5,1,0.0255926402314991,1
+GO_CC,majority_female,12,GO:0000835,ER ubiquitin ligase complex,5,1,0.029808338222712,1
+GO_CC,majority_female,13,GO:0005757,mitochondrial permeability transition pore complex,6,1,0.036268386374625,1
+GO_CC,majority_female,14,GO:0043527,tRNA methyltransferase complex,7,1,0.0382280768146713,1
+GO_CC,majority_female,15,GO:0042824,MHC class I peptide loading complex,8,1,0.0396289025683412,1
+GO_CC,majority_female,16,GO:0000153,cytoplasmic ubiquitin ligase complex,8,1,0.0456790526699199,1
+GO_CC,majority_female,17,GO:0042612,MHC class I protein complex,9,1,0.046427878548725,1
+GO_CC,majority_female,18,GO:0005943,"phosphatidylinositol 3-kinase complex, class IA",9,1,0.0489679411263951,1
+GO_CC,majority_female,19,GO:0097651,"phosphatidylinositol 3-kinase complex, class I",9,1,0.0489679411263951,1
+GO_CC,majority_female,20,GO:0000781,"chromosome, telomeric region",164,3,0.0570829062565114,1
+GO_CC,majority_male,1,GO:0032044,DSIF complex,2,1,0.00723929621655893,1
+GO_CC,majority_male,2,GO:0031416,NatB complex,2,1,0.008040778864268,1
+GO_CC,majority_male,3,GO:0070985,transcription factor TFIIK complex,3,1,0.00965735476146868,1
+GO_CC,majority_male,4,GO:0071818,BAT3 complex,2,1,0.00969812090569879,1
+GO_CC,majority_male,5,GO:0036398,TCR signalosome,3,1,0.0112560069316287,1
+GO_CC,majority_male,6,GO:0070381,endosome to plasma membrane transport vesicle,3,1,0.0119125941803916,1
+GO_CC,majority_male,7,GO:0008023,transcription elongation factor complex,51,2,0.0132124218482204,1
+GO_CC,majority_male,8,GO:0070516,CAK-ERCC2 complex,4,1,0.0140397376061783,1
+GO_CC,majority_male,9,GO:0035363,histone locus body,4,1,0.0140829939840712,1
+GO_CC,majority_male,10,GO:0001650,fibrillar center,144,3,0.0156170838398026,1
+GO_CC,majority_male,11,GO:0000307,cyclin-dependent protein kinase holoenzyme complex,55,2,0.0168006230195326,1
+GO_CC,majority_male,12,GO:0098894,extrinsic component of presynaptic endocytic zone membrane,4,1,0.0168511396631845,1
+GO_CC,majority_male,13,GO:0097418,neurofibrillary tangle,5,1,0.0193644644217407,1
+GO_CC,majority_male,14,GO:0031965,nuclear membrane,296,4,0.0195355924236463,1
+GO_CC,majority_male,15,GO:0140513,nuclear protein-containing complex,1190,9,0.0196945683247094,1
+GO_CC,majority_male,16,GO:0005869,dynactin complex,8,1,0.0226628950510081,1
+GO_CC,majority_male,17,GO:0098835,presynaptic endocytic zone membrane,7,1,0.0250955165032306,1
+GO_CC,majority_male,18,GO:0098888,extrinsic component of presynaptic membrane,8,1,0.0289284218550061,1
+GO_CC,majority_male,19,GO:0098833,presynaptic endocytic zone,8,1,0.0297424870535226,1
+GO_CC,majority_male,20,GO:0000439,transcription factor TFIIH core complex,9,1,0.0299768149903519,1
+GO_CC,interaction_female_dominant,1,GO:0035097,histone methyltransferase complex,63,1,0.0144813990569369,1
+GO_CC,interaction_female_dominant,2,GO:0060170,ciliary membrane,75,1,0.0169509302764009,1
+GO_CC,interaction_female_dominant,3,GO:0032420,stereocilium,59,1,0.0178993905897402,1
+GO_CC,interaction_female_dominant,4,GO:0032421,stereocilium bundle,66,1,0.0192037594003624,1
+GO_CC,interaction_female_dominant,5,GO:0034708,methyltransferase complex,95,1,0.0206703649691807,1
+GO_CC,interaction_female_dominant,6,GO:0030864,cortical actin cytoskeleton,77,1,0.0268894894865795,1
+GO_CC,interaction_female_dominant,7,GO:0030863,cortical cytoskeleton,104,1,0.0362811293785039,1
+GO_CC,interaction_female_dominant,8,GO:0098862,cluster of actin-based cell projections,162,1,0.0447358088525252,1
+GO_CC,interaction_female_dominant,9,GO:0005912,adherens junction,178,1,0.0627925433213049,1
+GO_CC,interaction_female_dominant,10,GO:0098858,actin-based cell projection,224,1,0.0654027173631043,1
+GO_CC,interaction_female_dominant,11,GO:0031253,cell projection membrane,344,1,0.0954621040548145,1
+GO_CC,interaction_female_dominant,12,GO:0005938,cell cortex,315,1,0.10172385919449,1
+GO_CC,interaction_female_dominant,13,GO:0005911,cell-cell junction,495,1,0.144233396805501,1
+GO_CC,interaction_female_dominant,14,GO:0005929,cilium,732,1,0.148770411494236,1
+GO_CC,interaction_female_dominant,15,GO:0015629,actin cytoskeleton,516,1,0.153071136278852,1
+GO_CC,interaction_female_dominant,16,GO:1990234,transferase complex,829,1,0.180776785312479,1
+GO_CC,interaction_female_dominant,17,GO:0009986,cell surface,844,1,0.1891146551971,1
+GO_CC,interaction_female_dominant,18,GO:0070161,anchoring junction,868,1,0.243318390374518,1
+GO_CC,interaction_female_dominant,19,GO:0140513,nuclear protein-containing complex,1190,1,0.256539300793149,1
+GO_CC,interaction_female_dominant,20,GO:0016020,membrane,8559,3,0.319223752646638,1
+GO_CC,interaction_male_dominant,1,GO:0031519,PcG protein complex,46,1,0.0220788434370351,1
+GO_CC,interaction_male_dominant,2,GO:0005604,basement membrane,87,1,0.071416447064503,1
+GO_CC,interaction_male_dominant,3,GO:0098685,Schaffer collateral - CA1 synapse,94,1,0.0754276906352952,1
+GO_CC,interaction_male_dominant,4,GO:0043197,dendritic spine,171,1,0.129954430072027,1
+GO_CC,interaction_male_dominant,5,GO:0044309,neuron spine,173,1,0.130351011562201,1
+GO_CC,interaction_male_dominant,6,GO:0005654,nucleoplasm,3956,3,0.18049101527045,1
+GO_CC,interaction_male_dominant,7,GO:0005694,chromosome,1852,2,0.193035916865606,1
+GO_CC,interaction_male_dominant,8,GO:0062023,collagen-containing extracellular matrix,403,1,0.196833439364925,1
+GO_CC,interaction_male_dominant,9,GO:0031981,nuclear lumen,4606,3,0.210818237451906,1
+GO_CC,interaction_male_dominant,10,GO:0005634,nucleus,7368,4,0.219868676076966,1
+GO_CC,interaction_male_dominant,11,GO:0031012,extracellular matrix,531,1,0.25151150693777,1
+GO_CC,interaction_male_dominant,12,GO:0030312,external encapsulating structure,532,1,0.251511508490904,1
+GO_CC,interaction_male_dominant,13,GO:0005730,nucleolus,1278,1,0.26359486835911,1
+GO_CC,interaction_male_dominant,14,GO:0031974,membrane-enclosed lumen,5687,3,0.303511562319267,1
+GO_CC,interaction_male_dominant,15,GO:0043233,organelle lumen,5687,3,0.303511562319267,1
+GO_CC,interaction_male_dominant,16,GO:0070013,intracellular organelle lumen,5687,3,0.303511562319267,1
+GO_CC,interaction_male_dominant,17,GO:0098793,presynapse,612,1,0.320473572878112,1
+GO_CC,interaction_male_dominant,18,GO:0140513,nuclear protein-containing complex,1190,1,0.331748651373866,1
+GO_CC,interaction_male_dominant,19,GO:0030425,dendrite,597,1,0.351306876796276,1
+GO_CC,interaction_male_dominant,20,GO:0097447,dendritic tree,599,1,0.351306880799736,1
+GO_CC,interaction_all16,1,GO:0035097,histone methyltransferase complex,63,1,0.0312096695973515,1
+GO_CC,interaction_all16,2,GO:0031519,PcG protein complex,46,1,0.034023773813005,1
+GO_CC,interaction_all16,3,GO:0034708,methyltransferase complex,95,1,0.0403405874678596,1
+GO_CC,interaction_all16,4,GO:0060170,ciliary membrane,75,1,0.0418257435441677,1
+GO_CC,interaction_all16,5,GO:0032420,stereocilium,59,1,0.0509258955255544,1
+GO_CC,interaction_all16,6,GO:0032421,stereocilium bundle,66,1,0.053956282779032,1
+GO_CC,interaction_all16,7,GO:0030864,cortical actin cytoskeleton,77,1,0.0846638899767576,1
+GO_CC,interaction_all16,8,GO:0005604,basement membrane,87,1,0.0981110460666794,1
+GO_CC,interaction_all16,9,GO:0098685,Schaffer collateral - CA1 synapse,94,1,0.104126517063857,1
+GO_CC,interaction_all16,10,GO:0030863,cortical cytoskeleton,104,1,0.112874484907577,1
+GO_CC,interaction_all16,11,GO:0098862,cluster of actin-based cell projections,162,1,0.121789165974191,1
+GO_CC,interaction_all16,12,GO:0140513,nuclear protein-containing complex,1190,2,0.144243049606362,1
+GO_CC,interaction_all16,13,GO:0043197,dendritic spine,171,1,0.178749438915622,1
+GO_CC,interaction_all16,14,GO:0044309,neuron spine,173,1,0.179640384089763,1
+GO_CC,interaction_all16,15,GO:0098858,actin-based cell projection,224,1,0.182675651489397,1
+GO_CC,interaction_all16,16,GO:0005912,adherens junction,178,1,0.186635813835374,1
+GO_CC,interaction_all16,17,GO:0005654,nucleoplasm,3956,4,0.233517814157798,1
+GO_CC,interaction_all16,18,GO:0031253,cell projection membrane,344,1,0.251277567596954,1
+GO_CC,interaction_all16,19,GO:0062023,collagen-containing extracellular matrix,403,1,0.277165704669703,1
+GO_CC,interaction_all16,20,GO:0031981,nuclear lumen,4606,4,0.278773665220289,1
+GO_CC,sv_dmp_combined17,1,GO:0033106,cis-Golgi network membrane,11,1,0.00970274103716215,1
+GO_CC,sv_dmp_combined17,2,GO:0035102,PRC1 complex,18,1,0.0204735845050726,1
+GO_CC,sv_dmp_combined17,3,GO:0000152,nuclear ubiquitin ligase complex,45,1,0.0431704541921428,1
+GO_CC,sv_dmp_combined17,4,GO:0031519,PcG protein complex,46,1,0.0462106675922872,1
+GO_CC,sv_dmp_combined17,5,GO:0001673,male germ cell nucleus,52,1,0.047610064583027,1
+GO_CC,sv_dmp_combined17,6,GO:0005801,cis-Golgi network,57,1,0.0480795965439334,1
+GO_CC,sv_dmp_combined17,7,GO:0005759,mitochondrial matrix,486,2,0.0597045705397173,1
+GO_CC,sv_dmp_combined17,8,GO:0016607,nuclear speck,394,2,0.05998829719824,1
+GO_CC,sv_dmp_combined17,9,GO:0043073,germ cell nucleus,68,1,0.0615480405817266,1
+GO_CC,sv_dmp_combined17,10,GO:0016442,RISC complex,317,1,0.0638355669381217,1
+GO_CC,sv_dmp_combined17,11,GO:0031332,RNAi effector complex,318,1,0.0659170775549494,1
+GO_CC,sv_dmp_combined17,12,GO:0017053,transcription repressor complex,75,1,0.0894875973172903,1
+GO_CC,sv_dmp_combined17,13,GO:0016605,PML body,103,1,0.104355974968924,1
+GO_CC,sv_dmp_combined17,14,GO:0030175,filopodium,101,1,0.113471914608985,1
+GO_CC,sv_dmp_combined17,15,GO:1990904,ribonucleoprotein complex,956,2,0.119703075942132,1
+GO_CC,sv_dmp_combined17,16,GO:0016604,nuclear body,816,2,0.195919919668013,1
+GO_CC,sv_dmp_combined17,17,GO:0098858,actin-based cell projection,224,1,0.222125420488651,1
+GO_CC,sv_dmp_combined17,18,GO:0000151,ubiquitin ligase complex,319,1,0.258677266700516,1
+GO_CC,sv_dmp_combined17,19,GO:0005789,endoplasmic reticulum membrane,1145,2,0.286391547568518,1
+GO_CC,sv_dmp_combined17,20,GO:0098827,endoplasmic reticulum subcompartment,1150,2,0.288130177048653,1
+KEGG,pool_female,1,hsa05322,Systemic lupus erythematosus,112,13,1.17448788399966e-05,0.00436909492847875
+KEGG,pool_female,2,hsa04613,Neutrophil extracellular trap formation,158,16,2.71656439261913e-05,0.00505280977027158
+KEGG,pool_female,3,hsa05203,Viral carcinogenesis,184,18,0.000133039944828586,0.0164969531587446
+KEGG,pool_female,4,hsa05202,Transcriptional misregulation in cancer,180,18,0.000180264913449149,0.0165269700287729
+KEGG,pool_female,5,hsa04110,Cell cycle,152,16,0.000226582744185969,0.0165269700287729
+KEGG,pool_female,6,hsa05169,Epstein-Barr virus infection,185,18,0.000266564032722143,0.0165269700287729
+KEGG,pool_female,7,hsa04218,Cellular senescence,153,15,0.0009490171310721,0.0504334818226887
+KEGG,pool_female,8,hsa05034,Alcoholism,163,14,0.00112112766093628,0.0521324362335371
+KEGG,pool_female,9,hsa00062,Fatty acid elongation,27,5,0.00223716955091976,0.0924696747713501
+KEGG,pool_female,10,hsa01212,Fatty acid metabolism,55,7,0.00492300147650626,0.183135654926033
+KEGG,pool_female,11,hsa03082,ATP-dependent chromatin remodeling,108,10,0.00550898841643242,0.186303971901169
+KEGG,pool_female,12,hsa05215,Prostate cancer,102,10,0.00646466255576947,0.200404539228854
+KEGG,pool_female,13,hsa03010,Ribosome,167,12,0.0103522278361818,0.296232981158432
+KEGG,pool_female,14,hsa03015,mRNA surveillance pathway,84,8,0.0120827273626,0.311339691360646
+KEGG,pool_female,15,hsa05221,Acute myeloid leukemia,63,7,0.0127984399420587,0.311339691360646
+KEGG,pool_female,16,hsa01040,Biosynthesis of unsaturated fatty acids,26,4,0.0133909544671246,0.311339691360646
+KEGG,pool_female,17,hsa05219,Bladder cancer,40,5,0.0192822836802046,0.421941737002124
+KEGG,pool_female,18,hsa05222,Small cell lung cancer,88,8,0.0237823893648408,0.491502713540042
+KEGG,pool_female,19,hsa04136,Autophagy - other,29,4,0.0252017101504368,0.493422956629605
+KEGG,pool_female,20,hsa05016,Huntington disease,282,17,0.0327467646878712,0.589575456530189
+KEGG,pool_male,1,hsa04114,Oocyte meiosis,118,11,0.00165975928867237,0.228861539687012
+KEGG,pool_male,2,hsa04110,Cell cycle,152,13,0.00170684607405063,0.228861539687012
+KEGG,pool_male,3,hsa05131,Shigellosis,234,17,0.00184565757812106,0.228861539687012
+KEGG,pool_male,4,hsa04140,Autophagy - animal,156,12,0.00662845306050809,0.484794897689701
+KEGG,pool_male,5,hsa03010,Ribosome,167,11,0.00761191540852354,0.484794897689701
+KEGG,pool_male,6,hsa03440,Homologous recombination,38,5,0.00781927254338227,0.484794897689701
+KEGG,pool_male,7,hsa03040,Spliceosome,135,10,0.011295859570161,0.530568578168436
+KEGG,pool_male,8,hsa03050,Proteasome,45,5,0.0135653897098754,0.530568578168436
+KEGG,pool_male,9,hsa05212,Pancreatic cancer,73,7,0.0147280848789403,0.530568578168436
+KEGG,pool_male,10,hsa00604,Glycosphingolipid biosynthesis - ganglio series,15,3,0.0166035675206705,0.530568578168436
+KEGG,pool_male,11,hsa04730,Long-term depression,58,6,0.0166133725195901,0.530568578168436
+KEGG,pool_male,12,hsa03460,Fanconi anemia pathway,48,5,0.0171151154247882,0.530568578168436
+KEGG,pool_male,13,hsa05202,Transcriptional misregulation in cancer,180,12,0.0228607757868919,0.654169891747983
+KEGG,pool_male,14,hsa04720,Long-term potentiation,64,6,0.0252426066705174,0.670732120102319
+KEGG,pool_male,15,hsa05014,Amyotrophic lateral sclerosis,338,17,0.037207930797307,0.856704753528812
+KEGG,pool_male,16,hsa04728,Dopaminergic synapse,128,9,0.0374229045556408,0.856704753528812
+KEGG,pool_male,17,hsa01212,Fatty acid metabolism,55,5,0.0391504860483597,0.856704753528812
+KEGG,pool_male,18,hsa05012,Parkinson disease,243,13,0.0462315385903055,0.93561478479864
+KEGG,pool_male,19,hsa04520,Adherens junction,92,7,0.047980534642434,0.93561478479864
+KEGG,pool_male,20,hsa05170,Human immunodeficiency virus 1 infection,193,11,0.0530796762926154,0.93561478479864
+KEGG,majority_female,1,hsa05169,Epstein-Barr virus infection,185,4,0.0190466007811994,1
+KEGG,majority_female,2,hsa05219,Bladder cancer,40,2,0.020892164405091,1
+KEGG,majority_female,3,hsa05145,Toxoplasmosis,106,3,0.0209322268405512,1
+KEGG,majority_female,4,hsa04612,Antigen processing and presentation,66,2,0.0403836589666829,1
+KEGG,majority_female,5,hsa04218,Cellular senescence,153,3,0.0545980884059521,1
+KEGG,majority_female,6,hsa05167,Kaposi sarcoma-associated herpesvirus infection,180,3,0.0699798780378455,1
+KEGG,majority_female,7,hsa00603,Glycosphingolipid biosynthesis - globo and isoglobo series,14,1,0.0769788970984868,1
+KEGG,majority_female,8,hsa05170,Human immunodeficiency virus 1 infection,193,3,0.0815956276694289,1
+KEGG,majority_female,9,hsa00604,Glycosphingolipid biosynthesis - ganglio series,15,1,0.0869275227771191,1
+KEGG,majority_female,10,hsa00531,Glycosaminoglycan degradation,18,1,0.0946262196855344,1
+KEGG,majority_female,11,hsa00511,Other glycan degradation,18,1,0.0976045760220254,1
+KEGG,majority_female,12,hsa05163,Human cytomegalovirus infection,208,3,0.100240194195019,1
+KEGG,majority_female,13,hsa05166,Human T-cell leukemia virus 1 infection,215,3,0.114351114360371,1
+KEGG,majority_female,14,hsa00515,Mannose type O-glycan biosynthesis,22,1,0.120902975744494,1
+KEGG,majority_female,15,hsa04668,TNF signaling pathway,113,2,0.121165757278318,1
+KEGG,majority_female,16,hsa00601,Glycosphingolipid biosynthesis - lacto and neolacto series,28,1,0.134952467609075,1
+KEGG,majority_female,17,hsa04950,Maturity onset diabetes of the young,26,1,0.135642174278871,1
+KEGG,majority_female,18,hsa04613,Neutrophil extracellular trap formation,158,2,0.142816221211928,1
+KEGG,majority_female,19,hsa05332,Graft-versus-host disease,37,1,0.145103546013023,1
+KEGG,majority_female,20,hsa05330,Allograft rejection,35,1,0.148983903399698,1
+KEGG,majority_male,1,hsa05206,MicroRNAs in cancer,291,3,0.0369135419213781,1
+KEGG,majority_male,2,hsa00053,Ascorbate and aldarate metabolism,26,1,0.0423307970295504,1
+KEGG,majority_male,3,hsa04520,Adherens junction,92,2,0.0487752415588889,1
+KEGG,majority_male,4,hsa00450,Selenocompound metabolism,17,1,0.053404212153223,1
+KEGG,majority_male,5,hsa00604,Glycosphingolipid biosynthesis - ganglio series,15,1,0.0602277083747078,1
+KEGG,majority_male,6,hsa00040,Pentose and glucuronate interconversions,32,1,0.0634830846119802,1
+KEGG,majority_male,7,hsa05160,Hepatitis C,138,2,0.0805758569659275,1
+KEGG,majority_male,8,hsa00563,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,29,1,0.0845822409094902,1
+KEGG,majority_male,9,hsa03060,Protein export,30,1,0.0933716309198675,1
+KEGG,majority_male,10,hsa04110,Cell cycle,152,2,0.100811982201466,1
+KEGG,majority_male,11,hsa04934,Cushing syndrome,153,2,0.117728795631563,1
+KEGG,majority_male,12,hsa03022,Basal transcription factors,38,1,0.122456146339939,1
+KEGG,majority_male,13,hsa00620,Pyruvate metabolism,47,1,0.122829867522269,1
+KEGG,majority_male,14,hsa03440,Homologous recombination,38,1,0.125425082845103,1
+KEGG,majority_male,15,hsa05417,Lipid and atherosclerosis,194,2,0.135385426406572,1
+KEGG,majority_male,16,hsa00970,Aminoacyl-tRNA biosynthesis,43,1,0.136598063978418,1
+KEGG,majority_male,17,hsa04962,Vasopressin-regulated water reabsorption,43,1,0.136706278280549,1
+KEGG,majority_male,18,hsa04519,Cadherin signaling,393,3,0.141019660853417,1
+KEGG,majority_male,19,hsa05169,Epstein-Barr virus infection,185,2,0.143246881605919,1
+KEGG,majority_male,20,hsa05219,Bladder cancer,40,1,0.143705223751487,1
+KEGG,interaction_female_dominant,1,hsa00591,Linoleic acid metabolism,30,1,0.00312403390661102,0.709683539276685
+KEGG,interaction_female_dominant,2,hsa00592,alpha-Linolenic acid metabolism,26,1,0.00381550289933702,0.709683539276685
+KEGG,interaction_female_dominant,3,hsa00590,Arachidonic acid metabolism,62,1,0.00881036856617543,0.756479959394279
+KEGG,interaction_female_dominant,4,hsa00565,Ether lipid metabolism,51,1,0.00949777570887875,0.756479959394279
+KEGG,interaction_female_dominant,5,hsa04913,Ovarian steroidogenesis,50,1,0.0120056701480739,0.756479959394279
+KEGG,interaction_female_dominant,6,hsa04664,Fc epsilon RI signaling pathway,66,1,0.0177752345069875,0.756479959394279
+KEGG,interaction_female_dominant,7,hsa04370,VEGF signaling pathway,59,1,0.0180603739455234,0.756479959394279
+KEGG,interaction_female_dominant,8,hsa04730,Long-term depression,58,1,0.0184126889988393,0.756479959394279
+KEGG,interaction_female_dominant,9,hsa00564,Glycerophospholipid metabolism,97,1,0.0256909887170665,0.756479959394279
+KEGG,interaction_female_dominant,10,hsa04912,GnRH signaling pathway,91,1,0.0270906952375707,0.756479959394279
+KEGG,interaction_female_dominant,11,hsa04217,Necroptosis,136,1,0.0274356432896738,0.756479959394279
+KEGG,interaction_female_dominant,12,hsa04666,Fc gamma R-mediated phagosome formation,92,1,0.0280575935176438,0.756479959394279
+KEGG,interaction_female_dominant,13,hsa04726,Serotonergic synapse,108,1,0.0284304539442799,0.756479959394279
+KEGG,interaction_female_dominant,14,hsa05231,Choline metabolism in cancer,94,1,0.0298856280044684,0.756479959394279
+KEGG,interaction_female_dominant,15,hsa04750,Inflammatory mediator regulation of TRP channels,97,1,0.0315152293955308,0.756479959394279
+KEGG,interaction_female_dominant,16,hsa04611,Platelet activation,124,1,0.0354164376412191,0.756479959394279
+KEGG,interaction_female_dominant,17,hsa04722,Neurotrophin signaling pathway,114,1,0.0357625065185727,0.756479959394279
+KEGG,interaction_female_dominant,18,hsa04270,Vascular smooth muscle contraction,132,1,0.036603869002949,0.756479959394279
+KEGG,interaction_female_dominant,19,hsa04724,Glutamatergic synapse,114,1,0.0394649443273849,0.772682067883536
+KEGG,interaction_female_dominant,20,hsa04530,Tight junction,163,1,0.0440483984413135,0.81930021100843
+KEGG,interaction_male_dominant,1,hsa03083,Polycomb repressive complex,74,2,0.000922321807404971,0.343103712354649
+KEGG,interaction_male_dominant,2,hsa05143,African trypanosomiasis,36,1,0.0113620831818375,1
+KEGG,interaction_male_dominant,3,hsa05146,Amoebiasis,96,1,0.0469818290063489,1
+KEGG,interaction_male_dominant,4,hsa05145,Toxoplasmosis,106,1,0.0493680985262221,1
+KEGG,interaction_male_dominant,5,hsa05222,Small cell lung cancer,88,1,0.0540969224744451,1
+KEGG,interaction_male_dominant,6,hsa04512,ECM-receptor interaction,87,1,0.0604656857671223,1
+KEGG,interaction_male_dominant,7,hsa04518,Integrin signaling,148,1,0.108985651594168,1
+KEGG,interaction_male_dominant,8,hsa04310,Wnt signaling pathway,171,1,0.126876983432445,1
+KEGG,interaction_male_dominant,9,hsa04510,Focal adhesion,194,1,0.131617820342224,1
+KEGG,interaction_male_dominant,10,hsa04519,Cadherin signaling,393,1,0.177617681097751,1
+KEGG,interaction_male_dominant,11,hsa05165,Human papillomavirus infection,312,1,0.18887686884397,1
+KEGG,interaction_male_dominant,12,hsa04151,PI3K-Akt signaling pathway,332,1,0.192470722020465,1
+KEGG,interaction_male_dominant,13,hsa05200,Pathways in cancer,502,1,0.27062608027655,1
+KEGG,interaction_all16,1,hsa03083,Polycomb repressive complex,74,2,0.0020504257597476,0.762758382626107
+KEGG,interaction_all16,2,hsa00591,Linoleic acid metabolism,30,1,0.00530959010195625,0.987583758963862
+KEGG,interaction_all16,3,hsa00592,alpha-Linolenic acid metabolism,26,1,0.00808379086707203,1
+KEGG,interaction_all16,4,hsa05143,African trypanosomiasis,36,1,0.0177221167074973,1
+KEGG,interaction_all16,5,hsa00590,Arachidonic acid metabolism,62,1,0.0178777625702303,1
+KEGG,interaction_all16,6,hsa00565,Ether lipid metabolism,51,1,0.0186937334999561,1
+KEGG,interaction_all16,7,hsa05165,Human papillomavirus infection,312,2,0.0346466272846517,1
+KEGG,interaction_all16,8,hsa04913,Ovarian steroidogenesis,50,1,0.0375291501720518,1
+KEGG,interaction_all16,9,hsa04664,Fc epsilon RI signaling pathway,66,1,0.0484964295562983,1
+KEGG,interaction_all16,10,hsa04370,VEGF signaling pathway,59,1,0.0501913685726439,1
+KEGG,interaction_all16,11,hsa04730,Long-term depression,58,1,0.0576147903299065,1
+KEGG,interaction_all16,12,hsa04217,Necroptosis,136,1,0.05793307214687,1
+KEGG,interaction_all16,13,hsa05146,Amoebiasis,96,1,0.0697425097932024,1
+KEGG,interaction_all16,14,hsa00564,Glycerophospholipid metabolism,97,1,0.0705926952821848,1
+KEGG,interaction_all16,15,hsa04912,GnRH signaling pathway,91,1,0.0764657032294777,1
+KEGG,interaction_all16,16,hsa04666,Fc gamma R-mediated phagosome formation,92,1,0.0770235990219596,1
+KEGG,interaction_all16,17,hsa05145,Toxoplasmosis,106,1,0.0782974301596948,1
+KEGG,interaction_all16,18,hsa05222,Small cell lung cancer,88,1,0.0793553399238689,1
+KEGG,interaction_all16,19,hsa04726,Serotonergic synapse,108,1,0.0819349556839451,1
+KEGG,interaction_all16,20,hsa05231,Choline metabolism in cancer,94,1,0.0853381457855146,1
+KEGG,sv_dmp_combined17,1,hsa00120,Primary bile acid biosynthesis,17,1,0.0108973192255654,1
+KEGG,sv_dmp_combined17,2,hsa05202,Transcriptional misregulation in cancer,180,2,0.0177186559487574,1
+KEGG,sv_dmp_combined17,3,hsa05216,Thyroid cancer,37,1,0.0446744737166726,1
+KEGG,sv_dmp_combined17,4,hsa04979,Cholesterol metabolism,51,1,0.0446963769041746,1
+KEGG,sv_dmp_combined17,5,hsa03320,PPAR signaling pathway,73,1,0.0619389458762885,1
+KEGG,sv_dmp_combined17,6,hsa05213,Endometrial cancer,56,1,0.0719277590806269,1
+KEGG,sv_dmp_combined17,7,hsa05221,Acute myeloid leukemia,63,1,0.0735717604000124,1
+KEGG,sv_dmp_combined17,8,hsa05217,Basal cell carcinoma,63,1,0.0779020739003858,1
+KEGG,sv_dmp_combined17,9,hsa04115,p53 signaling pathway,75,1,0.0801575865430326,1
+KEGG,sv_dmp_combined17,10,hsa05218,Melanoma,70,1,0.0802905570244245,1
+KEGG,sv_dmp_combined17,11,hsa05212,Pancreatic cancer,73,1,0.0813525819818511,1
+KEGG,sv_dmp_combined17,12,hsa03083,Polycomb repressive complex,74,1,0.0814884822244767,1
+KEGG,sv_dmp_combined17,13,hsa05220,Chronic myeloid leukemia,74,1,0.0842430847707764,1
+KEGG,sv_dmp_combined17,14,hsa04064,NF-kappa B signaling pathway,94,1,0.0847225885875783,1
+KEGG,sv_dmp_combined17,15,hsa05214,Glioma,74,1,0.0886640917807522,1
+KEGG,sv_dmp_combined17,16,hsa05223,Non-small cell lung cancer,71,1,0.0893847578975983,1
+KEGG,sv_dmp_combined17,17,hsa05210,Colorectal cancer,84,1,0.0969286122132759,1
+KEGG,sv_dmp_combined17,18,hsa05222,Small cell lung cancer,88,1,0.0982889200921481,1
+KEGG,sv_dmp_combined17,19,hsa04520,Adherens junction,92,1,0.104957091559795,1
+KEGG,sv_dmp_combined17,20,hsa05200,Pathways in cancer,502,2,0.109189043448641,1

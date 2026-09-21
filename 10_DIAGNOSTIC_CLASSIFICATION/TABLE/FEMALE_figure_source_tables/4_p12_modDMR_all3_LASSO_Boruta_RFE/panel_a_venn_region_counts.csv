@@ -1,0 +1,8 @@
+selectors,n_cpgs
+LASSO,10
+Boruta,12
+RFE,3
+LASSO + Boruta,2
+LASSO + RFE,0
+Boruta + RFE,11
+all three,4

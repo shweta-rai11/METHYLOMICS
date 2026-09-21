@@ -1,28 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 04_mr_male.R — Mendelian randomisation on the male majority-vote panel
-# (12 CpGs, post-leakage-correction; 09_FEATURE_SELECTION/TABLE/ensemble_votes_male.csv,
-# n_votes >= 2), using the harmonised cis-mQTL/RA-GWAS dataset built by
-# 02_mr_instrument_prep.R.
-#
-# MR method applied is tiered by how many independent cis-mQTL instruments
-# survived clumping for that CpG, NOT run uniformly across all CpGs:
-#   n_snp == 1  -> Wald ratio only (no pleiotropy test is possible)
-#   n_snp == 2  -> IVW only (Egger/weighted median are not meaningfully
-#                  estimable with only 2 instruments -- reported as such,
-#                  not silently attempted and left as NA)
-#   n_snp >= 3  -> IVW (primary) + MR-Egger + weighted median + weighted mode
-#                  + simple mode, plus the full sensitivity suite (MR-Egger
-#                  intercept, Cochran's Q, leave-one-out)
-# See 03_mr_female.R for the full rationale (identical design, applied to
-# the male panel here); the male panel's weaker upstream signal throughout
-# this chapter (Section 2.EE.3: no three-way ML consensus CpG) means this
-# tiering matters at least as much here as in the female stratum -- do not
-# assume the male CpGs will have richer instrument counts just because the
-# panel itself is smaller.
-#
-# Run after 02_mr_instrument_prep.R.
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({ library(data.table); library(TwoSampleMR); library(ggplot2) })
 log <- function(...) cat(sprintf("[%s] ", format(Sys.time(), "%H:%M:%S")), ..., "\n")
@@ -34,7 +11,7 @@ SEX_LABEL <- "male"
 
 ## ---- 1. load harmonised data, subset to this sex's majority-vote panel ------
 harmonised <- readRDS(F$mr_harmonised_rds)
-ev <- fread(file.path(ROOT, "09_FEATURE_SELECTION", "TABLE", "ensemble_votes_male.csv"))
+ev <- fread(fs_tab("ensemble_votes_male.csv"))
 panel <- ev[n_votes >= 2, cpg]
 dat <- harmonised[harmonised$exposure %in% panel, ]
 stopifnot(nrow(dat) > 0)
@@ -93,18 +70,6 @@ steiger_flag <- unique(as.data.table(dat)[, .(SNP, exposure, steiger_dir, steige
 fwrite(steiger_flag, file.path(DIR$tab, sprintf("mr_steiger_%s.csv", SEX_LABEL)))
 
 ## ---- 5. forest plot (single-SNP estimates + combined estimate per CpG) --------
-# Fixed canvas (FIG$w/h/res) and no in-plot title, per this thesis's figure
-# convention (config.R) -- captions are written separately.
-## Post-submission fix: see 03_mr_female.R Section 5 for the full account
-## of why this no longer indexes forest_plots by names(forest_plots) --
-## mr_forest_plot() returns an unnamed list in the installed TwoSampleMR
-## version, so that loop previously ran zero iterations and saved nothing,
-## while still logging a false "saved N plots" success message.
-## Single-instrument fallback plot -- see 03_mr_female.R Section 5 for the
-## full rationale (mr_forest_plot() correctly shows a blank "Insufficient
-## number of SNPs" placeholder for any CpG with <2 instruments; this
-## stratum's cg27085741 hits that case, while cg01003015 (2 SNPs) and
-## cg22148115 (4 SNPs) get real forest plots as-is).
 single_snp <- mr_singlesnp(dat)
 forest_plots <- mr_forest_plot(single_snp)
 cpg_ids <- unique(single_snp$exposure)

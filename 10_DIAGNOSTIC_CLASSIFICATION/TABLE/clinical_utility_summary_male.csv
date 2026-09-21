@@ -1,2 +1,0 @@
-sex,n_train,n_test,n_cpgs,penalty,AUC_train,AUC_internal_test,calib_intercept_test,calib_slope_test,brier_test
-male,138,58,5,0,0.695,0.515,0.034,0.036,0.2852

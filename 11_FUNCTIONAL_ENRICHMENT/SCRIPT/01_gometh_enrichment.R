@@ -1,20 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 01_gometh_enrichment.R -- GO (biological process) and KEGG over-
-# representation for every CpG set this chapter reports, per sex, using
-# missMethyl::gometh, which corrects for the 450K array's per-gene probe-
-# number bias (a plain gene-list enrichment would be biased towards long,
-# probe-dense genes). Background = the probes actually tested at that stage
-# (412,492 QC-passed probes for DMP/DMR/MR/panel sets; each sex's 20,000
-# WGCNA input probes for module sets).
-# Sets (each skipped with a note if its table is absent):
-#   DMP (SVA) female significant; male suggestive; sex x group interaction
-#   (all, female-dominant, male-dominant); DMR panel CpGs per sex; top WGCNA
-#   module per sex (black / cyan); module x DMR candidates per sex; MR-
-#   prioritised FS_input per sex; final majority-vote panel per sex.
-# Outputs: enrichment_<set>_<GO|KEGG>.csv (all terms, FDR-sorted),
-# enrichment_summary.csv, and a dotplot per collection of the top terms.
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({ library(data.table); library(missMethyl); library(ggplot2) })
 log <- function(...) cat(sprintf("[%s] ", format(Sys.time(), "%H:%M:%S")), ..., "\n")
@@ -23,12 +8,10 @@ DIR$fig <- file.path(STAGE_DIR, "FIGURE"); DIR$tab <- file.path(STAGE_DIR, "TABL
 dir.create(DIR$fig, showWarnings = FALSE, recursive = TRUE); dir.create(DIR$tab, showWarnings = FALSE, recursive = TRUE)
 T03 <- file.path(ROOT, "03_DIFFERENTIAL_METHYLATION", "TABLE"); T04 <- file.path(ROOT, "04_DIFFERENTIAL_METHYLATION_SVA", "TABLE")
 T05 <- file.path(ROOT, "05_DIFFERENTIALLY_METHYLATED_REGIONS", "TABLE"); T06 <- file.path(ROOT, "06_WGCNA", "TABLE")
-T07 <- file.path(ROOT, "07_MODULE_DMR_CONVERGENCE", "TABLE"); T08 <- file.path(ROOT, "08_MENDELIAN_RANDOMISATION", "TABLE"); T09 <- file.path(ROOT, "09_FEATURE_SELECTION", "TABLE")
+T07 <- file.path(ROOT, "07_MODULE_DMR_CONVERGENCE", "TABLE"); T08 <- file.path(ROOT, "08_MENDELIAN_RANDOMISATION", "TABLE")
 dmp <- readRDS(F$dmp_sva_rds)$female; universe_all <- if ("cpg" %in% names(dmp)) dmp$cpg else rownames(dmp)
 universe_wgcna <- list(female = fread(file.path(T06, "module_assignment_female_merged10.csv"))$cpg, male = fread(file.path(T06, "module_assignment_male_merged10.csv"))$cpg)
 rd <- function(f, filt = NULL) if (file.exists(f)) { d <- fread(f); if (!is.null(filt)) d <- filt(d); unique(d$cpg) } else NULL
-# Top RA-associated consolidated module per sex, read from the module-trait table (2026-09-17: was hard-coded black / cyan,
-# which no longer exist after the leakage-corrected WGCNA rerun; now blue / darkgrey).
 top_mod <- lapply(c(female = "female", male = "male"), function(s) { mt <- fread(file.path(T06, sprintf("module_trait_%s_merged10.csv", s))); mt <- mt[module != "grey"][order(fdr_RA, p_RA)]; mt$module[1] })
 log(sprintf("top module: female=%s, male=%s", top_mod$female, top_mod$male))
 sets <- list(
@@ -45,8 +28,8 @@ sets <- list(
   module_x_dmr_male            = list(cpgs = rd(file.path(T07, sprintf("%s_module_x_dmr_common_probes_male.csv", top_mod$male))), bg = universe_all),
   mr_prioritised_female        = list(cpgs = rd(file.path(T08, "FS_input_female.csv")), bg = universe_all),
   mr_prioritised_male          = list(cpgs = rd(file.path(T08, "FS_input_male.csv")), bg = universe_all),
-  panel_female                 = list(cpgs = rd(file.path(T09, "ensemble_votes_female.csv"), function(d) d[n_votes >= 2]), bg = universe_all),
-  panel_male                   = list(cpgs = rd(file.path(T09, "ensemble_votes_male.csv"), function(d) d[n_votes >= 2]), bg = universe_all))
+  panel_female                 = list(cpgs = rd(fs_tab("ensemble_votes_female.csv"), function(d) d[n_votes >= 2]), bg = universe_all),
+  panel_male                   = list(cpgs = rd(fs_tab("ensemble_votes_male.csv"), function(d) d[n_votes >= 2]), bg = universe_all))
 summ <- list(); tops <- list()
 for (nm in names(sets)) {
   s <- sets[[nm]]

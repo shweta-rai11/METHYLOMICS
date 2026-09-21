@@ -1,0 +1,11 @@
+reference_sex,tested_in_sex,module,module_size,Zsummary,Zdensity,Zconnectivity,medianRank,preservation,top_module
+female,male,blue,1000,54.41,65.96,42.86,4,strong (Z>10),TRUE
+female,male,brown,165,19.12,27.75,10.49,3,strong (Z>10),FALSE
+female,male,yellow,94,17.52,25.09,9.94,2,strong (Z>10),FALSE
+female,male,darkturquoise,23,11.39,15.5,7.27,1,strong (Z>10),FALSE
+female,male,black,42,6.98,6.55,7.4,6,moderate (2<Z<=10),FALSE
+female,male,pink,29,3.21,2.56,3.85,8,moderate (2<Z<=10),FALSE
+female,male,greenyellow,30,3.09,1.48,4.71,10,moderate (2<Z<=10),FALSE
+female,male,royalblue,20,2.93,1.52,4.33,8,moderate (2<Z<=10),FALSE
+female,male,grey60,21,2.87,2.93,2.82,10,moderate (2<Z<=10),FALSE
+female,male,darkorange,21,2.33,1.69,2.96,10,moderate (2<Z<=10),FALSE

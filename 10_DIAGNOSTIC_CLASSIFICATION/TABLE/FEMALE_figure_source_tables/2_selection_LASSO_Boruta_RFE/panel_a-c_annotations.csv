@@ -1,0 +1,4 @@
+panel,selector,printed_on_figure,log_lambda_min,deviance_at_min,n_nonzero_at_lambda_min,n_confirmed,n_tentative,n_rejected,dashed_line_shadowMax,k_at_maximum,cv_accuracy_at_maximum,sd_at_maximum
+a,LASSO,min at -2.7 | 15 nonzero,-2.73008893155797,1.32484584639646,15,,,,,,,
+b,Boruta,29 confirmed | 8 tentative,,,,29,8,827,2.98443081147821,,,
+c,RFE,max at 18 | accuracy 0.70,,,,,,,,18,0.700878533231474,0.0735764116927822

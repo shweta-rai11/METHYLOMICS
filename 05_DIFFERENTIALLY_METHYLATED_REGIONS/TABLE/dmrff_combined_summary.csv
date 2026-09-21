@@ -1,0 +1,2 @@
+model,n,n_sv,n_cpg_fdr05,n_cpgs_nominal,pct_nominal,n_candidate_regions,n_tests,n_dmr_fdr05,n_dmr_bonferroni,n_hyper,n_hypo,n_in_mhc,n_tier_p1e3,n_tier_hyper,n_tier_hypo
+combined_sva,483,86,17,26746,6.5,1997,457208,7,1,5,2,1,502,402,100

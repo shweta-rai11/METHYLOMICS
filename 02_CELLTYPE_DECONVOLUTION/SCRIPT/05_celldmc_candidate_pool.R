@@ -1,30 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 05_celldmc_candidate_pool.R -- consolidates 04_celldmc_bacon_correction.R's
-# per-cell-type bacon-corrected results (celldmc_coef_{sex}_{ct}_bacon.csv)
-# into one candidate CpG pool per sex, for Pipeline 4 (09_FEATURE_SELECTION/
-# SCRIPT/08_feature_selection_celldmc.R): the "is this CpG cell-type-
-# specifically disease-associated" candidate set, in place of Pipeline 1's
-# module x DMR pool or Pipeline 2's MR-filtered pool.
-#
-# A CpG significant (fdr_bacon<0.05) in more than one cell type is kept
-# once, annotated with its most significant cell type and p-value (min
-# p_bacon across cell types) and the count of cell types it is significant
-# in.
-#
-# FEMALE (86 total significant CpGs across all six cell types): used in
-# full, no capping needed.
-# MALE (15,211 total, 14,881 of them via the B-cell coefficient alone,
-# Section 2.Y.10's flagged-as-needing-validation result): capped to the
-# top 1,000 CpGs by min p_bacon, the same cap and the same rationale
-# already used for the oversized DMP candidate pool (09_FEATURE_SELECTION/
-# SCRIPT/05_feature_selection_dmp.R's header): SVM-RFE's recursive
-# elimination is O(p) sequential refits and Boruta's shadow-feature
-# comparison scales even worse, so 15,211 raw candidates is not a
-# practical input to either selector; 1,000 matches this chapter's own
-# established precedent for "a reasonable ensemble-selector candidate
-# pool size" without being arbitrarily chosen for this analysis alone.
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({ library(data.table); library(ChAMPdata) })
 log <- function(...) cat(sprintf("[%s] ", format(Sys.time(), "%H:%M:%S")), ..., "\n")

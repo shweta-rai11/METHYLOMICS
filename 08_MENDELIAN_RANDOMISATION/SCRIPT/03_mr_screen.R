@@ -1,23 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 03_mr_screen.R -- two-sample MR of every instrumented candidate CpG on RA
-# risk, per sex, with within-sex BH-FDR. The FDR-surviving CpGs become the
-# feature-selection input (FS_input_{sex}.csv), exactly as the
-# transcriptomics chapter derives its FS_input from MR-causal genes.
-#
-# Method per CpG is tiered by the number of independent instruments:
-#   1 SNP  -> Wald ratio;  2 SNPs -> IVW;  >=3 -> IVW (primary) + MR-Egger,
-#   weighted median, weighted mode, simple mode + Cochran's Q, Egger
-#   intercept and leave-one-out.
-# MHC: every CpG carries an in_MHC flag (chr6:25-34 Mb). A parallel
-# FS_input_{sex}_noMHC.csv is written so feature selection can be repeated
-# without HLA-region CpGs, whose MR estimates are LD-confounded (same
-# sensitivity design as the transcriptomics chapter).
-# Fallback tier: if fewer than MIN_FS CpGs reach FDR<0.05 in a sex, the
-# nominal p<0.05 CpGs are appended with tier="nominal_p<0.05" and this is
-# reported in mr_screen_summary.csv; the FDR tier is never silently relaxed.
-# Run after 02_mr_instrument_prep.R.
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({ library(data.table); library(TwoSampleMR); library(ggplot2) })
 log <- function(...) cat(sprintf("[%s] ", format(Sys.time(), "%H:%M:%S")), ..., "\n")
@@ -82,6 +64,7 @@ for (sx in c("female", "male")) {
   log(sprintf("%s FS_input: %s", sx, paste(sprintf("%s(%s)", fs_out$cpg, ifelse(fs_out$gene == "" | is.na(fs_out$gene), "-", fs_out$gene)), collapse = ", ")))
 
   ## figures: forest of FS_input CpGs; effect-vs-significance plot of all tested CpGs
+  fig_sx <- file.path(DIR$fig, sprintf("%s_MR", toupper(sx))); dir.create(fig_sx, showWarnings = FALSE, recursive = TRUE)
   if (nrow(fs_out) > 0) {
     fd <- copy(fs_out)[, label := sprintf("%s %s", cpg, ifelse(gene == "" | is.na(gene), "", gene))]
     fd[, label := factor(label, levels = rev(label))]
@@ -89,13 +72,13 @@ for (sx in c("female", "male")) {
       geom_errorbarh(aes(xmin = b - 1.96 * se, xmax = b + 1.96 * se), height = 0) + geom_point(aes(shape = tier), size = 2.2) +
       scale_colour_manual(values = c(`FALSE` = "black", `TRUE` = "firebrick"), name = "extended MHC") +
       labs(x = "MR effect on RA risk per SD methylation (log OR, 95% CI)", y = NULL, shape = "tier") + theme_bw(base_size = 10)
-    ggsave(file.path(DIR$fig, sprintf("mr_screen_forest_%s.png", sx)), p, width = FIG$w / FIG$res, height = FIG$h / FIG$res, dpi = FIG$res)
+    ggsave(file.path(fig_sx, sprintf("mr_screen_forest_%s.png", sx)), p, width = FIG$w / FIG$res, height = FIG$h / FIG$res, dpi = FIG$res)
   }
   p2 <- ggplot(pr, aes(x = b, y = -log10(pval), colour = in_MHC)) + geom_point(alpha = 0.7, size = 1.6) +
     geom_hline(yintercept = -log10(max(pr$pval[pr$FDR_stratum < FDR_CUT], 0)), linetype = "dashed") +
     scale_colour_manual(values = c(`FALSE` = "grey30", `TRUE` = "firebrick"), name = "extended MHC") +
     labs(x = "MR effect on RA risk (log OR per SD methylation)", y = "-log10 p (primary MR estimate)") + theme_bw(base_size = 11)
-  ggsave(file.path(DIR$fig, sprintf("mr_screen_volcano_%s.png", sx)), p2, width = FIG$w / FIG$res, height = FIG$h / FIG$res, dpi = FIG$res)
+  ggsave(file.path(fig_sx, sprintf("mr_screen_volcano_%s.png", sx)), p2, width = FIG$w / FIG$res, height = FIG$h / FIG$res, dpi = FIG$res)
 }
 summ <- rbindlist(summ); fwrite(summ, file.path(DIR$tab, "mr_screen_summary.csv")); print(summ)
 log("DONE")

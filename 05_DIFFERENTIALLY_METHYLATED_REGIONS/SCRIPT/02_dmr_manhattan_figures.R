@@ -1,27 +1,4 @@
-# =============================================================================
 # 02_dmr_manhattan_figures.R -- redraw the region-level (DMR) Manhattan plots
-# from the saved DMRcate tables, one per sex.
-#
-# Why a separate script: the plots first drawn inside 01_dmr_sexstratified.R
-# put -log10(region-level BH-FDR) on the y-axis. Benjamini-Hochberg adjustment
-# is monotone and assigns the same adjusted value to long runs of regions, so
-# hundreds of regions collapsed onto one flat band and the plot showed no
-# peaks (the MHC signal on chr6 was invisible). The x-axis was the region's
-# rank rather than its genomic position, so chromosome widths were wrong.
-#
-# This version plots each region's own Stouffer p-value (DMRcate's combined
-# region statistic, before the across-region BH step) on the y-axis, against
-# genomic position on hg19 (the 450K build). Significance is still the
-# region-level BH-FDR < 0.05 rule used everywhere in this chapter: the dashed
-# line sits at the largest Stouffer p that still passes that rule, so the
-# points above the line are exactly the dmr_fdr < 0.05 regions. Point size
-# grows with the number of CpGs in the region; the extended MHC
-# (chr6:28.48-33.45 Mb, hg19) is shaded; the top regions are labelled with
-# their overlapping gene. Reads only 05/TABLE/dmr_{sex}_full.csv, so it does
-# not need the methylation matrix and re-runs in seconds.
-#
-# Run after 01_dmr_sexstratified.R. Overwrites FIGURE/dmr_manhattan_{sex}.png.
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages(library(data.table))
 log <- function(...) cat(sprintf("[%s] ", format(Sys.time(), "%H:%M:%S")), ..., "\n")

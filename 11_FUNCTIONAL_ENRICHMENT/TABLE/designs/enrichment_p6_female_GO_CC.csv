@@ -1,0 +1,1981 @@
+term_id,ONTOLOGY,term,N,DE,P.DE,FDR
+GO:1990909,CC,Wnt signalosome,13,1,0.00762253146206175,1
+GO:0005796,CC,Golgi lumen,93,1,0.0412548292834658,1
+GO:0031967,CC,organelle envelope,1194,2,0.05369832861065,1
+GO:0030666,CC,endocytic vesicle membrane,191,1,0.0774021318535034,1
+GO:0005788,CC,endoplasmic reticulum lumen,295,1,0.111457531497695,1
+GO:0005743,CC,mitochondrial inner membrane,460,1,0.118811217095041,1
+GO:0030139,CC,endocytic vesicle,333,1,0.124015769323554,1
+GO:0005759,CC,mitochondrial matrix,486,1,0.133421121280664,1
+GO:0019866,CC,organelle inner membrane,511,1,0.134070192987691,1
+GO:0005635,CC,nuclear envelope,467,1,0.161633953665122,1
+GO:0031966,CC,mitochondrial membrane,711,1,0.19686094644693,1
+GO:0031012,CC,extracellular matrix,531,1,0.198068260532206,1
+GO:0030312,CC,external encapsulating structure,532,1,0.198314187054679,1
+GO:0005740,CC,mitochondrial envelope,757,1,0.209053977890637,1
+GO:0005813,CC,centrosome,688,1,0.235164450304632,1
+GO:0005815,CC,microtubule organizing center,841,1,0.283093121229364,1
+GO:0030659,CC,cytoplasmic vesicle membrane,1182,1,0.369728615340383,1
+GO:0031090,CC,organelle membrane,3555,2,0.370351570171388,1
+GO:0012506,CC,vesicle membrane,1199,1,0.375399039595141,1
+GO:0015630,CC,microtubule cytoskeleton,1350,1,0.419878750571047,1
+GO:0005739,CC,mitochondrion,1702,1,0.434572610982085,1
+GO:0005794,CC,Golgi apparatus,1544,1,0.478434196735008,1
+GO:0043229,CC,intracellular organelle,12706,5,0.504321316292451,1
+GO:0005783,CC,endoplasmic reticulum,1922,1,0.524491947413684,1
+GO:0012505,CC,endomembrane system,4507,2,0.525704681334466,1
+GO:0070062,CC,extracellular exosome,2041,1,0.52584589120813,1
+GO:1903561,CC,extracellular vesicle,2112,1,0.532258349281957,1
+GO:0043230,CC,extracellular organelle,2113,1,0.532446283242415,1
+GO:0065010,CC,extracellular membrane-bounded organelle,2113,1,0.532446283242415,1
+GO:0098588,CC,bounding membrane of organelle,2108,1,0.575375505542779,1
+GO:0043226,CC,organelle,13497,5,0.604166632208428,1
+GO:0031410,CC,cytoplasmic vesicle,2404,1,0.615854469963269,1
+GO:0097708,CC,intracellular vesicle,2412,1,0.617490363775061,1
+GO:0005856,CC,cytoskeleton,2295,1,0.621189679345045,1
+GO:0031974,CC,membrane-enclosed lumen,5687,2,0.642127357654764,1
+GO:0043233,CC,organelle lumen,5687,2,0.642127357654764,1
+GO:0070013,CC,intracellular organelle lumen,5687,2,0.642127357654764,1
+GO:0005615,CC,extracellular space,3198,1,0.667342877261579,1
+GO:0043231,CC,intracellular membrane-bounded organelle,11661,4,0.696702511533017,1
+GO:0005622,CC,intracellular anatomical structure,14127,5,0.69989121838487,1
+GO:0005737,CC,cytoplasm,11369,4,0.700878402513985,1
+GO:0005576,CC,extracellular region,4000,1,0.753190100039332,1
+GO:0031982,CC,vesicle,3875,1,0.786661900469812,1
+GO:0043227,CC,membrane-bounded organelle,12708,4,0.793146613977766,1
+GO:0005634,CC,nucleus,7368,2,0.810367634714443,1
+GO:0016020,CC,membrane,8559,2,0.895145276145235,1
+GO:0005886,CC,plasma membrane,5173,1,0.898432038828046,1
+GO:0005829,CC,cytosol,5196,1,0.901167295619847,1
+GO:0043232,CC,intracellular non-membrane-bounded organelle,5374,1,0.903110183017255,1
+GO:0043228,CC,non-membrane-bounded organelle,5375,1,0.90313636273955,1
+GO:0032991,CC,protein-containing complex,5555,1,0.904984764000947,1
+GO:0071944,CC,cell periphery,5630,1,0.921889429304376,1
+GO:0110165,CC,cellular anatomical entity,17123,5,0.962882894558401,1
+GO:0005575,CC,cellular_component,17407,5,0.970577958399103,1
+GO:0000786,CC,nucleosome,109,0,0.999999999999999,1
+GO:0000220,CC,"vacuolar proton-transporting V-type ATPase, V0 domain",9,0,1,1
+GO:0016323,CC,basolateral plasma membrane,252,0,1,1
+GO:0016461,CC,unconventional myosin complex,9,0,1,1
+GO:0042824,CC,MHC class I peptide loading complex,8,0,1,1
+GO:0061850,CC,growth cone leading edge,1,0,1,1
+GO:0070382,CC,exocytic vesicle,240,0,1,1
+GO:0070847,CC,core mediator complex,25,0,1,1
+GO:1902495,CC,transmembrane transporter complex,455,0,1,1
+GO:1902937,CC,inward rectifier potassium channel complex,4,0,1,1
+GO:0005694,CC,chromosome,1852,0,1,1
+GO:0005858,CC,axonemal dynein complex,22,0,1,1
+GO:0005968,CC,Rab-protein geranylgeranyltransferase complex,3,0,1,1
+GO:0005971,CC,ribonucleoside-diphosphate reductase complex,3,0,1,1
+GO:0008328,CC,ionotropic glutamate receptor complex,36,0,1,1
+GO:0019773,CC,"proteasome core complex, alpha-subunit complex",8,0,1,1
+GO:0035657,CC,eRF1 methyltransferase complex,1,0,1,1
+GO:0043025,CC,neuronal cell body,476,0,1,1
+GO:0045261,CC,"proton-transporting ATP synthase complex, catalytic core F(1)",6,0,1,1
+GO:0048237,CC,rough endoplasmic reticulum lumen,3,0,1,1
+GO:0070652,CC,HAUS complex,7,0,1,1
+GO:0070821,CC,tertiary granule membrane,69,0,1,1
+GO:0071204,CC,histone pre-mRNA 3'end processing complex,6,0,1,1
+GO:0071942,CC,XPC complex,2,0,1,1
+GO:0097125,CC,cyclin B1-CDK1 complex,2,0,1,1
+GO:0099629,CC,postsynaptic specialization of symmetric synapse,3,0,1,1
+GO:0120202,CC,rod photoreceptor disc membrane,1,0,1,1
+GO:1990730,CC,VCP-NSFL1C complex,2,0,1,1
+GO:0000124,CC,SAGA complex,25,0,1,1
+GO:0000438,CC,core TFIIH complex portion of holo TFIIH complex,2,0,1,1
+GO:0000791,CC,euchromatin,59,0,1,1
+GO:0005637,CC,nuclear inner membrane,51,0,1,1
+GO:0005667,CC,transcription regulator complex,487,0,1,1
+GO:0005758,CC,mitochondrial intermembrane space,84,0,1,1
+GO:0005769,CC,early endosome,414,0,1,1
+GO:0005938,CC,cell cortex,315,0,1,1
+GO:0009361,CC,succinate-CoA ligase complex (ADP-forming),2,0,1,1
+GO:0030496,CC,midbody,200,0,1,1
+GO:0030670,CC,phagocytic vesicle membrane,74,0,1,1
+GO:0031527,CC,filopodium membrane,17,0,1,1
+GO:0034693,CC,U11/U12 snRNP,1,0,1,1
+GO:0034702,CC,monoatomic ion channel complex,342,0,1,1
+GO:0036379,CC,myofilament,26,0,1,1
+GO:0042575,CC,DNA polymerase complex,19,0,1,1
+GO:0042589,CC,zymogen granule membrane,17,0,1,1
+GO:0042827,CC,platelet dense granule,20,0,1,1
+GO:0043020,CC,NADPH oxidase complex,13,0,1,1
+GO:0043033,CC,isoamylase complex,1,0,1,1
+GO:0044613,CC,nuclear pore central transport channel,5,0,1,1
+GO:0045177,CC,apical part of cell,452,0,1,1
+GO:0045252,CC,oxoglutarate dehydrogenase complex,11,0,1,1
+GO:0060198,CC,clathrin-sculpted vesicle,12,0,1,1
+GO:0070971,CC,endoplasmic reticulum exit site,27,0,1,1
+GO:0072534,CC,perineuronal net,10,0,1,1
+GO:0072559,CC,NLRP3 inflammasome complex,8,0,1,1
+GO:0097025,CC,MPP7-DLG1-LIN7 complex,5,0,1,1
+GO:0098533,CC,ATPase dependent transmembrane transport complex,50,0,1,1
+GO:0110070,CC,cellularization cleavage furrow,1,0,1,1
+GO:0170027,CC,SKA complex,3,0,1,1
+GO:1902710,CC,GABA receptor complex,18,0,1,1
+GO:1905370,CC,serine-type endopeptidase complex,18,0,1,1
+GO:1990246,CC,uniplex complex,6,0,1,1
+GO:1990630,CC,IRE1-RACK1-PP2A complex,2,0,1,1
+GO:0000214,CC,tRNA-intron endonuclease complex,4,0,1,1
+GO:0000800,CC,lateral element,13,0,1,1
+GO:0005600,CC,collagen type XIII trimer,1,0,1,1
+GO:0005672,CC,transcription factor TFIIA complex,5,0,1,1
+GO:0005850,CC,eukaryotic translation initiation factor 2 complex,3,0,1,1
+GO:0005891,CC,voltage-gated calcium channel complex,43,0,1,1
+GO:0005945,CC,6-phosphofructokinase complex,3,0,1,1
+GO:0009898,CC,cytoplasmic side of plasma membrane,153,0,1,1
+GO:0016342,CC,catenin complex,30,0,1,1
+GO:0019815,CC,B cell receptor complex,5,0,1,1
+GO:0030936,CC,transmembrane collagen trimer,1,0,1,1
+GO:0031084,CC,BLOC-2 complex,3,0,1,1
+GO:0031314,CC,extrinsic component of mitochondrial inner membrane,6,0,1,1
+GO:0032798,CC,Swi5-Sfr1 complex,2,0,1,1
+GO:0032806,CC,carboxy-terminal domain protein kinase complex,18,0,1,1
+GO:0033018,CC,sarcoplasmic reticulum lumen,10,0,1,1
+GO:0033165,CC,interphotoreceptor matrix,6,0,1,1
+GO:0033597,CC,mitotic checkpoint complex,4,0,1,1
+GO:0034663,CC,endoplasmic reticulum chaperone complex,10,0,1,1
+GO:0036502,CC,Derlin-1-VIMP complex,2,0,1,1
+GO:0042565,CC,RNA nuclear export complex,2,0,1,1
+GO:0042588,CC,zymogen granule,19,0,1,1
+GO:0043194,CC,axon initial segment,22,0,1,1
+GO:0045273,CC,respiratory chain complex II (succinate dehydrogenase),4,0,1,1
+GO:0060077,CC,inhibitory synapse,13,0,1,1
+GO:0060199,CC,clathrin-sculpted glutamate transport vesicle,4,0,1,1
+GO:0060203,CC,clathrin-sculpted glutamate transport vesicle membrane,4,0,1,1
+GO:0060342,CC,photoreceptor inner segment membrane,4,0,1,1
+GO:0070516,CC,CAK-ERCC2 complex,4,0,1,1
+GO:0070603,CC,SWI/SNF superfamily-type complex,92,0,1,1
+GO:0070772,CC,PAS complex,1,0,1,1
+GO:0071021,CC,U2-type post-spliceosomal complex,1,0,1,1
+GO:0071797,CC,LUBAC complex,4,0,1,1
+GO:0097140,CC,BIM-BCL-xl complex,1,0,1,1
+GO:0097141,CC,BIM-BCL-2 complex,1,0,1,1
+GO:0097232,CC,lamellar body membrane,4,0,1,1
+GO:0097546,CC,ciliary base,45,0,1,1
+GO:0098837,CC,postsynaptic recycling endosome,11,0,1,1
+GO:0098862,CC,cluster of actin-based cell projections,162,0,1,1
+GO:0099012,CC,neuronal dense core vesicle membrane,5,0,1,1
+GO:1990030,CC,pericellular basket,2,0,1,1
+GO:1990713,CC,survivin complex,1,0,1,1
+GO:0000153,CC,cytoplasmic ubiquitin ligase complex,8,0,1,1
+GO:0000785,CC,chromatin,1290,0,1,1
+GO:0005673,CC,transcription factor TFIIE complex,2,0,1,1
+GO:0005689,CC,U12-type spliceosomal complex,24,0,1,1
+GO:0005744,CC,TIM23 mitochondrial import inner membrane translocase complex,12,0,1,1
+GO:0005760,CC,gamma DNA polymerase complex,3,0,1,1
+GO:0005766,CC,primary lysosome,145,0,1,1
+GO:0005795,CC,Golgi stack,127,0,1,1
+GO:0005839,CC,proteasome core complex,20,0,1,1
+GO:0005879,CC,axonemal microtubule,51,0,1,1
+GO:0005922,CC,connexin complex,19,0,1,1
+GO:0005952,CC,cAMP-dependent protein kinase complex,7,0,1,1
+GO:0009368,CC,endopeptidase Clp complex,2,0,1,1
+GO:0010370,CC,perinucleolar chromocenter,2,0,1,1
+GO:0014704,CC,intercalated disc,51,0,1,1
+GO:0016529,CC,sarcoplasmic reticulum,73,0,1,1
+GO:0016607,CC,nuclear speck,394,0,1,1
+GO:0018444,CC,translation release factor complex,2,0,1,1
+GO:0019908,CC,nuclear cyclin-dependent protein kinase holoenzyme complex,13,0,1,1
+GO:0030135,CC,coated vesicle,303,0,1,1
+GO:0030660,CC,Golgi-associated vesicle membrane,54,0,1,1
+GO:0030905,CC,"retromer, tubulation complex",4,0,1,1
+GO:0031252,CC,cell leading edge,417,0,1,1
+GO:0031371,CC,ubiquitin conjugating enzyme complex,7,0,1,1
+GO:0031416,CC,NatB complex,2,0,1,1
+GO:0031526,CC,brush border membrane,57,0,1,1
+GO:0031588,CC,nucleotide-activated protein kinase complex,11,0,1,1
+GO:0032280,CC,symmetric synapse,9,0,1,1
+GO:0032437,CC,cuticular plate,11,0,1,1
+GO:0032473,CC,cytoplasmic side of mitochondrial outer membrane,4,0,1,1
+GO:0032838,CC,plasma membrane bounded cell projection cytoplasm,261,0,1,1
+GO:0032993,CC,protein-DNA complex,211,0,1,1
+GO:0033093,CC,Weibel-Palade body,7,0,1,1
+GO:0033268,CC,node of Ranvier,20,0,1,1
+GO:0033503,CC,HULC complex,3,0,1,1
+GO:0034045,CC,phagophore assembly site membrane,20,0,1,1
+GO:0034360,CC,chylomicron remnant,2,0,1,1
+GO:0034518,CC,RNA cap binding complex,16,0,1,1
+GO:0035102,CC,PRC1 complex,18,0,1,1
+GO:0035631,CC,CD40 receptor complex,11,0,1,1
+GO:0042555,CC,MCM complex,11,0,1,1
+GO:0042582,CC,azurophil granule,145,0,1,1
+GO:0043529,CC,GET complex,3,0,1,1
+GO:0043541,CC,UDP-N-acetylglucosamine transferase complex,4,0,1,1
+GO:0043626,CC,PCNA complex,1,0,1,1
+GO:0044666,CC,MLL3/4 complex,10,0,1,1
+GO:0044796,CC,DNA polymerase processivity factor complex,1,0,1,1
+GO:0044853,CC,plasma membrane raft,115,0,1,1
+GO:0061793,CC,chromatin lock complex,3,0,1,1
+GO:0070554,CC,synaptobrevin 2-SNAP-25-syntaxin-3-complexin complex,2,0,1,1
+GO:0070557,CC,PCNA-p21 complex,2,0,1,1
+GO:0071006,CC,U2-type catalytic step 1 spliceosome,12,0,1,1
+GO:0071012,CC,catalytic step 1 spliceosome,12,0,1,1
+GO:0071142,CC,homomeric SMAD protein complex,2,0,1,1
+GO:0090535,CC,WICH complex,2,0,1,1
+GO:0097209,CC,epidermal lamellar body,4,0,1,1
+GO:0097356,CC,perinucleolar compartment,5,0,1,1
+GO:0097524,CC,sperm plasma membrane,15,0,1,1
+GO:0097598,CC,sperm cytoplasmic droplet,3,0,1,1
+GO:0098536,CC,deuterosome,6,0,1,1
+GO:0098575,CC,lumenal side of lysosomal membrane,2,0,1,1
+GO:0098576,CC,lumenal side of membrane,42,0,1,1
+GO:0098804,CC,non-motile cilium membrane,2,0,1,1
+GO:0098892,CC,extrinsic component of postsynaptic specialization membrane,4,0,1,1
+GO:0098985,CC,"asymmetric, glutamatergic, excitatory synapse",13,0,1,1
+GO:0099078,CC,BORC complex,7,0,1,1
+GO:0099147,CC,extrinsic component of postsynaptic density membrane,4,0,1,1
+GO:0106002,CC,mCRD-mediated mRNA stability complex,5,0,1,1
+GO:0106003,CC,amyloid-beta complex,1,0,1,1
+GO:0120043,CC,stereocilium shaft,2,0,1,1
+GO:0120199,CC,cone photoreceptor outer segment,8,0,1,1
+GO:1904974,CC,heparanase complex,1,0,1,1
+GO:1905369,CC,endopeptidase complex,95,0,1,1
+GO:1990572,CC,TERT-RMRP complex,1,0,1,1
+GO:1990682,CC,CSF1-CSF1R complex,2,0,1,1
+GO:1990752,CC,microtubule end,36,0,1,1
+GO:1990812,CC,growth cone filopodium,1,0,1,1
+GO:1990836,CC,lysosomal matrix,1,0,1,1
+GO:0000314,CC,organellar small ribosomal subunit,32,0,1,1
+GO:0000444,CC,MIS12/MIND type complex,4,0,1,1
+GO:0000805,CC,X chromosome,10,0,1,1
+GO:0000938,CC,GARP complex,5,0,1,1
+GO:0000974,CC,Prp19 complex,14,0,1,1
+GO:0001520,CC,outer dense fiber,6,0,1,1
+GO:0001534,CC,radial spoke,15,0,1,1
+GO:0001891,CC,phagocytic cup,28,0,1,1
+GO:0005579,CC,membrane attack complex,7,0,1,1
+GO:0005584,CC,collagen type I trimer,2,0,1,1
+GO:0005675,CC,transcription factor TFIIH holo complex,10,0,1,1
+GO:0005690,CC,U4atac snRNP,3,0,1,1
+GO:0005697,CC,telomerase holoenzyme complex,20,0,1,1
+GO:0005715,CC,late recombination nodule,1,0,1,1
+GO:0005763,CC,mitochondrial small ribosomal subunit,32,0,1,1
+GO:0005773,CC,vacuole,811,0,1,1
+GO:0005784,CC,Sec61 translocon complex,4,0,1,1
+GO:0005811,CC,lipid droplet,96,0,1,1
+GO:0005833,CC,hemoglobin complex,12,0,1,1
+GO:0005859,CC,muscle myosin complex,15,0,1,1
+GO:0005868,CC,cytoplasmic dynein complex,22,0,1,1
+GO:0005874,CC,microtubule,462,0,1,1
+GO:0005911,CC,cell-cell junction,495,0,1,1
+GO:0005921,CC,gap junction,29,0,1,1
+GO:0005953,CC,CAAX-protein geranylgeranyltransferase complex,2,0,1,1
+GO:0009925,CC,basal plasma membrane,285,0,1,1
+GO:0016507,CC,mitochondrial fatty acid beta-oxidation multienzyme complex,3,0,1,1
+GO:0017053,CC,transcription repressor complex,75,0,1,1
+GO:0018995,CC,host cellular component,9,0,1,1
+GO:0030120,CC,vesicle coat,62,0,1,1
+GO:0030126,CC,COPI vesicle coat,13,0,1,1
+GO:0030140,CC,trans-Golgi network transport vesicle,36,0,1,1
+GO:0030286,CC,dynein complex,53,0,1,1
+GO:0030667,CC,secretory granule membrane,307,0,1,1
+GO:0030686,CC,90S preribosome,25,0,1,1
+GO:0030867,CC,rough endoplasmic reticulum membrane,24,0,1,1
+GO:0030956,CC,glutamyl-tRNA(Gln) amidotransferase complex,3,0,1,1
+GO:0031004,CC,potassium ion-transporting ATPase complex,3,0,1,1
+GO:0031254,CC,cell trailing edge,14,0,1,1
+GO:0031313,CC,extrinsic component of endosome membrane,1,0,1,1
+GO:0031475,CC,myosin V complex,1,0,1,1
+GO:0031501,CC,mannosyltransferase complex,5,0,1,1
+GO:0031523,CC,Myb complex,2,0,1,1
+GO:0031533,CC,mRNA capping enzyme complex,2,0,1,1
+GO:0031931,CC,TORC1 complex,6,0,1,1
+GO:0032591,CC,dendritic spine membrane,14,0,1,1
+GO:0032807,CC,DNA ligase IV complex,3,0,1,1
+GO:0033061,CC,DNA recombinase mediator complex,7,0,1,1
+GO:0033179,CC,"proton-transporting V-type ATPase, V0 domain",11,0,1,1
+GO:0033596,CC,TSC1-TSC2 complex,3,0,1,1
+GO:0034362,CC,low-density lipoprotein particle,14,0,1,1
+GO:0034364,CC,high-density lipoprotein particle,26,0,1,1
+GO:0034455,CC,t-UTP complex,3,0,1,1
+GO:0034666,CC,integrin alpha2-beta1 complex,3,0,1,1
+GO:0034685,CC,integrin alphav-beta6 complex,2,0,1,1
+GO:0034688,CC,integrin alphaM-beta2 complex,2,0,1,1
+GO:0034704,CC,calcium channel complex,68,0,1,1
+GO:0034752,CC,cytosolic aryl hydrocarbon receptor complex,1,0,1,1
+GO:0035861,CC,site of double-strand break,95,0,1,1
+GO:0036038,CC,MKS complex,13,0,1,1
+GO:0036053,CC,glomerular endothelium fenestra,1,0,1,1
+GO:0036064,CC,ciliary basal body,170,0,1,1
+GO:0036125,CC,fatty acid beta-oxidation multienzyme complex,3,0,1,1
+GO:0036513,CC,Derlin-1 retrotranslocation complex,8,0,1,1
+GO:0042585,CC,germinal vesicle,4,0,1,1
+GO:0042719,CC,mitochondrial intermembrane space protein transporter complex,5,0,1,1
+GO:0042720,CC,mitochondrial inner membrane peptidase complex,2,0,1,1
+GO:0042825,CC,TAP complex,2,0,1,1
+GO:0043073,CC,germ cell nucleus,68,0,1,1
+GO:0043209,CC,myelin sheath,43,0,1,1
+GO:0043657,CC,host cell,9,0,1,1
+GO:0044299,CC,C-fiber,1,0,1,1
+GO:0044306,CC,neuron projection terminus,126,0,1,1
+GO:0044665,CC,MLL1/2 complex,28,0,1,1
+GO:0045267,CC,"proton-transporting ATP synthase, catalytic core",1,0,1,1
+GO:0055037,CC,recycling endosome,199,0,1,1
+GO:0055038,CC,recycling endosome membrane,101,0,1,1
+GO:0061200,CC,clathrin-sculpted gamma-aminobutyric acid transport vesicle,8,0,1,1
+GO:0061202,CC,clathrin-sculpted gamma-aminobutyric acid transport vesicle membrane,8,0,1,1
+GO:0070443,CC,Mad-Max complex,2,0,1,1
+GO:0070533,CC,BRCA1-C complex,6,0,1,1
+GO:0070691,CC,P-TEFb complex,2,0,1,1
+GO:0070702,CC,inner mucus layer,1,0,1,1
+GO:0070703,CC,outer mucus layer,1,0,1,1
+GO:0070743,CC,interleukin-23 complex,2,0,1,1
+GO:0070877,CC,microprocessor complex,2,0,1,1
+GO:0070931,CC,Golgi-associated vesicle lumen,1,0,1,1
+GO:0071339,CC,MLL1 complex,28,0,1,1
+GO:0071595,CC,Nem1-Spo7 phosphatase complex,2,0,1,1
+GO:0072379,CC,ER membrane insertion complex,11,0,1,1
+GO:0072380,CC,TRC complex,2,0,1,1
+GO:0090537,CC,CERF complex,1,0,1,1
+GO:0090576,CC,RNA polymerase III transcription regulator complex,9,0,1,1
+GO:0090665,CC,glycoprotein complex,21,0,1,1
+GO:0090733,CC,tenascin complex,4,0,1,1
+GO:0097134,CC,cyclin E1-CDK2 complex,3,0,1,1
+GO:0097138,CC,BAD-BCL-2 complex,2,0,1,1
+GO:0097165,CC,nuclear stress granule,8,0,1,1
+GO:0097196,CC,Shu complex,2,0,1,1
+GO:0097197,CC,tetraspanin-enriched microdomain,10,0,1,1
+GO:0097362,CC,MCM8-MCM9 complex,2,0,1,1
+GO:0097418,CC,neurofibrillary tangle,5,0,1,1
+GO:0097513,CC,myosin II filament,3,0,1,1
+GO:0097525,CC,spliceosomal snRNP complex,68,0,1,1
+GO:0097542,CC,ciliary tip,46,0,1,1
+GO:0097574,CC,lateral part of cell,5,0,1,1
+GO:0097629,CC,extrinsic component of omegasome membrane,2,0,1,1
+GO:0097728,CC,9+0 motile cilium,5,0,1,1
+GO:0098539,CC,cytoplasmic side of transport vesicle membrane,1,0,1,1
+GO:0098541,CC,cytoplasmic side of trans-Golgi network transport vesicle membrane,1,0,1,1
+GO:0098562,CC,cytoplasmic side of membrane,196,0,1,1
+GO:0098642,CC,network-forming collagen trimer,6,0,1,1
+GO:0098645,CC,collagen network,6,0,1,1
+GO:0098888,CC,extrinsic component of presynaptic membrane,8,0,1,1
+GO:0098894,CC,extrinsic component of presynaptic endocytic zone membrane,4,0,1,1
+GO:0098944,CC,postsynaptic recycling endosome membrane,5,0,1,1
+GO:0098981,CC,cholinergic synapse,13,0,1,1
+GO:0099081,CC,supramolecular polymer,997,0,1,1
+GO:0099523,CC,presynaptic cytosol,23,0,1,1
+GO:0120281,CC,autolysosome membrane,3,0,1,1
+GO:0140445,CC,"chromosome, telomeric repeat region",14,0,1,1
+GO:0150034,CC,distal axon,265,0,1,1
+GO:0150048,CC,cerebellar granule cell to Purkinje cell synapse,3,0,1,1
+GO:0150051,CC,postsynaptic Golgi apparatus,2,0,1,1
+GO:0160045,CC,TMEM240-body,1,0,1,1
+GO:0160130,CC,mRNA cap methyltransferase RNMT:RAMAC complex,2,0,1,1
+GO:0160167,CC,oxoadipate dehydrogenase complex,3,0,1,1
+GO:1902773,CC,GTPase activator complex,11,0,1,1
+GO:1903095,CC,ribonuclease III complex,2,0,1,1
+GO:1904949,CC,ATPase complex,121,0,1,1
+GO:1905354,CC,exoribonuclease complex,25,0,1,1
+GO:1990032,CC,parallel fiber,1,0,1,1
+GO:1990111,CC,spermatoproteasome complex,5,0,1,1
+GO:1990112,CC,RQC complex,3,0,1,1
+GO:1990150,CC,VEGF-A complex,1,0,1,1
+GO:1990228,CC,sulfurtransferase complex,7,0,1,1
+GO:1990231,CC,STING complex,1,0,1,1
+GO:1990357,CC,terminal web,4,0,1,1
+GO:1990385,CC,meiotic spindle midzone,1,0,1,1
+GO:1990454,CC,L-type voltage-gated calcium channel complex,12,0,1,1
+GO:1990584,CC,cardiac Troponin complex,3,0,1,1
+GO:1990724,CC,galectin complex,2,0,1,1
+GO:1990769,CC,proximal neuron projection,4,0,1,1
+GO:0000118,CC,histone deacetylase complex,76,0,1,1
+GO:0000152,CC,nuclear ubiquitin ligase complex,45,0,1,1
+GO:0000428,CC,DNA-directed RNA polymerase complex,92,0,1,1
+GO:0000502,CC,proteasome complex,62,0,1,1
+GO:0000781,CC,"chromosome, telomeric region",164,0,1,1
+GO:0000793,CC,condensed chromosome,265,0,1,1
+GO:0000801,CC,central element,7,0,1,1
+GO:0000806,CC,Y chromosome,2,0,1,1
+GO:0000813,CC,ESCRT I complex,11,0,1,1
+GO:0000815,CC,ESCRT III complex,11,0,1,1
+GO:0000922,CC,spindle pole,170,0,1,1
+GO:0001401,CC,SAM complex,11,0,1,1
+GO:0001673,CC,male germ cell nucleus,52,0,1,1
+GO:0001931,CC,uropod,13,0,1,1
+GO:0001939,CC,female pronucleus,10,0,1,1
+GO:0005577,CC,fibrinogen complex,8,0,1,1
+GO:0005585,CC,collagen type II trimer,1,0,1,1
+GO:0005591,CC,collagen type VIII trimer,1,0,1,1
+GO:0005592,CC,collagen type XI trimer,4,0,1,1
+GO:0005593,CC,FACIT collagen trimer,6,0,1,1
+GO:0005595,CC,collagen type XII trimer,1,0,1,1
+GO:0005596,CC,collagen type XIV trimer,1,0,1,1
+GO:0005642,CC,annulate lamellae,5,0,1,1
+GO:0005662,CC,DNA replication factor A complex,12,0,1,1
+GO:0005684,CC,U2-type spliceosomal complex,90,0,1,1
+GO:0005688,CC,U6 snRNP,7,0,1,1
+GO:0005712,CC,chiasma,2,0,1,1
+GO:0005757,CC,mitochondrial permeability transition pore complex,6,0,1,1
+GO:0005768,CC,endosome,1002,0,1,1
+GO:0005786,CC,"signal recognition particle, endoplasmic reticulum targeting",6,0,1,1
+GO:0005787,CC,signal peptidase complex,5,0,1,1
+GO:0005791,CC,rough endoplasmic reticulum,56,0,1,1
+GO:0005797,CC,Golgi medial cisterna,11,0,1,1
+GO:0005827,CC,polar microtubule,5,0,1,1
+GO:0005828,CC,kinetochore microtubule,20,0,1,1
+GO:0005840,CC,ribosome,219,0,1,1
+GO:0005852,CC,eukaryotic translation initiation factor 3 complex,15,0,1,1
+GO:0005869,CC,dynactin complex,8,0,1,1
+GO:0005871,CC,kinesin complex,47,0,1,1
+GO:0005885,CC,Arp2/3 protein complex,9,0,1,1
+GO:0005889,CC,potassium:proton exchanging ATPase complex,3,0,1,1
+GO:0005901,CC,caveola,81,0,1,1
+GO:0005902,CC,microvillus,98,0,1,1
+GO:0005916,CC,fascia adherens,9,0,1,1
+GO:0005925,CC,focal adhesion,407,0,1,1
+GO:0005955,CC,calcineurin complex,6,0,1,1
+GO:0005958,CC,DNA-dependent protein kinase-DNA ligase 4 complex,7,0,1,1
+GO:0008303,CC,caspase complex,10,0,1,1
+GO:0008537,CC,proteasome activator complex,3,0,1,1
+GO:0009360,CC,DNA polymerase III complex,1,0,1,1
+GO:0009897,CC,external side of plasma membrane,370,0,1,1
+GO:0009986,CC,cell surface,844,0,1,1
+GO:0014701,CC,junctional sarcoplasmic reticulum membrane,10,0,1,1
+GO:0014731,CC,spectrin-associated cytoskeleton,9,0,1,1
+GO:0014802,CC,terminal cisterna,4,0,1,1
+GO:0015030,CC,Cajal body,77,0,1,1
+GO:0015934,CC,large ribosomal subunit,107,0,1,1
+GO:0015935,CC,small ribosomal subunit,68,0,1,1
+GO:0016234,CC,inclusion body,72,0,1,1
+GO:0016324,CC,apical plasma membrane,389,0,1,1
+GO:0016471,CC,vacuolar proton-transporting V-type ATPase complex,24,0,1,1
+GO:0016513,CC,core-binding factor complex,3,0,1,1
+GO:0016514,CC,SWI/SNF complex,30,0,1,1
+GO:0016533,CC,protein kinase 5 complex,3,0,1,1
+GO:0016581,CC,NuRD complex,15,0,1,1
+GO:0016589,CC,NURF complex,5,0,1,1
+GO:0016600,CC,flotillin complex,9,0,1,1
+GO:0016935,CC,glycine-gated chloride channel complex,2,0,1,1
+GO:0017101,CC,aminoacyl-tRNA synthetase multienzyme complex,10,0,1,1
+GO:0019898,CC,extrinsic component of membrane,158,0,1,1
+GO:0030017,CC,sarcomere,214,0,1,1
+GO:0030054,CC,cell junction,2264,0,1,1
+GO:0030056,CC,hemidesmosome,7,0,1,1
+GO:0030057,CC,desmosome,27,0,1,1
+GO:0030061,CC,mitochondrial crista,8,0,1,1
+GO:0030118,CC,clathrin coat,50,0,1,1
+GO:0030121,CC,AP-1 adaptor complex,11,0,1,1
+GO:0030125,CC,clathrin vesicle coat,34,0,1,1
+GO:0030132,CC,clathrin coat of coated pit,18,0,1,1
+GO:0030133,CC,transport vesicle,428,0,1,1
+GO:0030134,CC,COPII-coated ER to Golgi transport vesicle,88,0,1,1
+GO:0030141,CC,secretory granule,865,0,1,1
+GO:0030175,CC,filopodium,101,0,1,1
+GO:0030526,CC,granulocyte macrophage colony-stimulating factor receptor complex,3,0,1,1
+GO:0030532,CC,small nuclear ribonucleoprotein complex,77,0,1,1
+GO:0030687,CC,"preribosome, large subunit precursor",17,0,1,1
+GO:0030688,CC,"preribosome, small subunit precursor",14,0,1,1
+GO:0030690,CC,Noc1p-Noc2p complex,1,0,1,1
+GO:0030691,CC,Noc2p-Noc3p complex,1,0,1,1
+GO:0030849,CC,autosome,3,0,1,1
+GO:0031082,CC,BLOC complex,20,0,1,1
+GO:0031256,CC,leading edge membrane,176,0,1,1
+GO:0031264,CC,death-inducing signaling complex,9,0,1,1
+GO:0031265,CC,CD95 death-inducing signaling complex,6,0,1,1
+GO:0031312,CC,extrinsic component of organelle membrane,24,0,1,1
+GO:0031389,CC,Rad17 RFC-like complex,1,0,1,1
+GO:0031417,CC,NatC complex,3,0,1,1
+GO:0031431,CC,Dbf4-dependent protein kinase complex,2,0,1,1
+GO:0031464,CC,Cul4A-RING E3 ubiquitin ligase complex,13,0,1,1
+GO:0031465,CC,Cul4B-RING E3 ubiquitin ligase complex,5,0,1,1
+GO:0031515,CC,tRNA (m1A) methyltransferase complex,3,0,1,1
+GO:0031594,CC,neuromuscular junction,75,0,1,1
+GO:0031595,CC,nuclear proteasome complex,1,0,1,1
+GO:0031672,CC,A band,40,0,1,1
+GO:0031904,CC,endosome lumen,34,0,1,1
+GO:0031906,CC,late endosome lumen,7,0,1,1
+GO:0031968,CC,organelle outer membrane,229,0,1,1
+GO:0031981,CC,nuclear lumen,4606,0,1,1
+GO:0031985,CC,Golgi cisterna,97,0,1,1
+GO:0032002,CC,interleukin-28 receptor complex,3,0,1,1
+GO:0032009,CC,early phagosome,13,0,1,1
+GO:0032153,CC,cell division site,65,0,1,1
+GO:0032156,CC,septin cytoskeleton,15,0,1,1
+GO:0032281,CC,AMPA glutamate receptor complex,21,0,1,1
+GO:0032301,CC,MutSalpha complex,2,0,1,1
+GO:0032421,CC,stereocilium bundle,66,0,1,1
+GO:0032449,CC,CBM complex,5,0,1,1
+GO:0032478,CC,heterotetrameric polyprenyl diphosphate synthase complex,2,0,1,1
+GO:0032590,CC,dendrite membrane,37,0,1,1
+GO:0033269,CC,internode region of axon,3,0,1,1
+GO:0033290,CC,eukaryotic 48S preinitiation complex,16,0,1,1
+GO:0033557,CC,Slx1-Slx4 complex,1,0,1,1
+GO:0034066,CC,Ric1-Rgp1 guanyl-nucleotide exchange factor complex,2,0,1,1
+GO:0034399,CC,nuclear periphery,148,0,1,1
+GO:0034515,CC,proteasome storage granule,2,0,1,1
+GO:0034667,CC,integrin alpha3-beta1 complex,2,0,1,1
+GO:0034669,CC,integrin alpha4-beta7 complex,2,0,1,1
+GO:0034675,CC,integrin alpha6-beta1 complex,2,0,1,1
+GO:0034677,CC,integrin alpha7-beta1 complex,1,0,1,1
+GO:0034683,CC,integrin alphav-beta3 complex,2,0,1,1
+GO:0034707,CC,chloride channel complex,51,0,1,1
+GO:0034708,CC,methyltransferase complex,95,0,1,1
+GO:0034750,CC,Scrib-APC-beta-catenin complex,2,0,1,1
+GO:0034751,CC,aryl hydrocarbon receptor complex,8,0,1,1
+GO:0035003,CC,subapical complex,3,0,1,1
+GO:0035525,CC,NF-kappaB p50/p65 complex,2,0,1,1
+GO:0035578,CC,azurophil granule lumen,85,0,1,1
+GO:0035579,CC,specific granule membrane,87,0,1,1
+GO:0035580,CC,specific granule lumen,59,0,1,1
+GO:0035749,CC,myelin sheath adaxonal region,6,0,1,1
+GO:0036284,CC,tubulobulbar complex,2,0,1,1
+GO:0036398,CC,TCR signalosome,3,0,1,1
+GO:0038039,CC,G protein-coupled receptor heterodimeric complex,3,0,1,1
+GO:0038201,CC,TOR complex,12,0,1,1
+GO:0042022,CC,interleukin-12 receptor complex,3,0,1,1
+GO:0042272,CC,nuclear RNA export factor complex,2,0,1,1
+GO:0042382,CC,paraspeckles,9,0,1,1
+GO:0042470,CC,melanosome,109,0,1,1
+GO:0042567,CC,insulin-like growth factor ternary complex,4,0,1,1
+GO:0042568,CC,insulin-like growth factor binary complex,1,0,1,1
+GO:0042641,CC,actomyosin,89,0,1,1
+GO:0042709,CC,succinate-CoA ligase complex,3,0,1,1
+GO:0043005,CC,neuron projection,1271,0,1,1
+GO:0043076,CC,megasporocyte nucleus,2,0,1,1
+GO:0043196,CC,varicosity,9,0,1,1
+GO:0043218,CC,compact myelin,15,0,1,1
+GO:0043219,CC,lateral loop,4,0,1,1
+GO:0043257,CC,laminin-8 complex,1,0,1,1
+GO:0043509,CC,activin A complex,1,0,1,1
+GO:0043564,CC,Ku70:Ku80 complex,3,0,1,1
+GO:0043679,CC,axon terminus,111,0,1,1
+GO:0044207,CC,translation initiation ternary complex,1,0,1,1
+GO:0044225,CC,apical pole of neuron,1,0,1,1
+GO:0044291,CC,cell-cell contact zone,74,0,1,1
+GO:0044294,CC,dendritic growth cone,8,0,1,1
+GO:0044326,CC,dendritic spine neck,1,0,1,1
+GO:0044327,CC,dendritic spine head,7,0,1,1
+GO:0044753,CC,amphisome,13,0,1,1
+GO:0045120,CC,pronucleus,14,0,1,1
+GO:0045121,CC,membrane raft,285,0,1,1
+GO:0045240,CC,alpha-ketoacid dehydrogenase complex,18,0,1,1
+GO:0045253,CC,pyruvate dehydrogenase (lipoamide) phosphatase complex,2,0,1,1
+GO:0045259,CC,proton-transporting ATP synthase complex,19,0,1,1
+GO:0048180,CC,activin complex,1,0,1,1
+GO:0048269,CC,methionine adenosyltransferase complex,3,0,1,1
+GO:0048471,CC,perinuclear region of cytoplasm,720,0,1,1
+GO:0048500,CC,signal recognition particle,6,0,1,1
+GO:0048770,CC,pigment granule,109,0,1,1
+GO:0055029,CC,nuclear DNA-directed RNA polymerase complex,89,0,1,1
+GO:0060053,CC,neurofilament cytoskeleton,2,0,1,1
+GO:0060171,CC,stereocilium membrane,7,0,1,1
+GO:0061574,CC,ASAP complex,4,0,1,1
+GO:0061617,CC,MICOS complex,7,0,1,1
+GO:0061695,CC,"transferase complex, transferring phosphorus-containing groups",266,0,1,1
+GO:0061696,CC,pituitary gonadotropin complex,3,0,1,1
+GO:0061700,CC,GATOR2 complex,9,0,1,1
+GO:0061773,CC,eNoSc complex,2,0,1,1
+GO:0061828,CC,apical tubulobulbar complex,1,0,1,1
+GO:0061829,CC,basal tubulobulbar complex,1,0,1,1
+GO:0070033,CC,synaptobrevin 2-SNAP-25-syntaxin-1a-complexin II complex,3,0,1,1
+GO:0070069,CC,cytochrome complex,31,0,1,1
+GO:0070160,CC,tight junction,124,0,1,1
+GO:0070161,CC,anchoring junction,868,0,1,1
+GO:0070310,CC,ATR-ATRIP complex,2,0,1,1
+GO:0070442,CC,integrin alphaIIb-beta3 complex,3,0,1,1
+GO:0070531,CC,BRCA1-A complex,7,0,1,1
+GO:0070532,CC,BRCA1-B complex,4,0,1,1
+GO:0070701,CC,mucus layer,2,0,1,1
+GO:0070820,CC,tertiary granule,157,0,1,1
+GO:0070937,CC,CRD-mediated mRNA stability complex,6,0,1,1
+GO:0071133,CC,alpha9-beta1 integrin-ADAM8 complex,2,0,1,1
+GO:0071162,CC,CMG complex,11,0,1,1
+GO:0071203,CC,WASH complex,11,0,1,1
+GO:0071541,CC,"eukaryotic translation initiation factor 3 complex, eIF3m",7,0,1,1
+GO:0071547,CC,piP-body,5,0,1,1
+GO:0071565,CC,nBAF complex,16,0,1,1
+GO:0071943,CC,Myc-Max complex,2,0,1,1
+GO:0072558,CC,NLRP1 inflammasome complex,6,0,1,1
+GO:0072588,CC,box H/ACA RNP complex,7,0,1,1
+GO:0090534,CC,calcium ion-transporting ATPase complex,2,0,1,1
+GO:0090545,CC,CHD-type complex,15,0,1,1
+GO:0097057,CC,TRAF2-GSTP1 complex,2,0,1,1
+GO:0097059,CC,CNTFR-CLCF1 complex,2,0,1,1
+GO:0097128,CC,cyclin D1-CDK4 complex,2,0,1,1
+GO:0097145,CC,BAK complex,2,0,1,1
+GO:0097169,CC,AIM2 inflammasome complex,4,0,1,1
+GO:0097179,CC,protease inhibitor complex,8,0,1,1
+GO:0097346,CC,INO80-type complex,27,0,1,1
+GO:0097361,CC,cytosolic [4Fe-4S] assembly targeting complex,5,0,1,1
+GO:0097381,CC,photoreceptor disc membrane,19,0,1,1
+GO:0097413,CC,Lewy body,8,0,1,1
+GO:0097427,CC,microtubule bundle,6,0,1,1
+GO:0097447,CC,dendritic tree,599,0,1,1
+GO:0097505,CC,Rad6-Rad18 complex,1,0,1,1
+GO:0097648,CC,G protein-coupled receptor complex,11,0,1,1
+GO:0098548,CC,cytoplasmic side of Golgi membrane,1,0,1,1
+GO:0098577,CC,inactive sex chromosome,1,0,1,1
+GO:0098591,CC,external side of apical plasma membrane,6,0,1,1
+GO:0098636,CC,protein complex involved in cell adhesion,57,0,1,1
+GO:0098644,CC,complex of collagen trimers,19,0,1,1
+GO:0098683,CC,cochlear hair cell ribbon synapse,2,0,1,1
+GO:0098686,CC,hippocampal mossy fiber to CA3 synapse,48,0,1,1
+GO:0098690,CC,glycinergic synapse,7,0,1,1
+GO:0098723,CC,skeletal muscle myofibril,1,0,1,1
+GO:0098802,CC,plasma membrane signaling receptor complex,181,0,1,1
+GO:0098835,CC,presynaptic endocytic zone membrane,7,0,1,1
+GO:0098842,CC,postsynaptic early endosome,6,0,1,1
+GO:0098844,CC,postsynaptic endocytic zone membrane,1,0,1,1
+GO:0098846,CC,podocyte foot,1,0,1,1
+GO:0098850,CC,extrinsic component of synaptic vesicle membrane,13,0,1,1
+GO:0098857,CC,membrane microdomain,286,0,1,1
+GO:0098965,CC,extracellular matrix of synaptic cleft,2,0,1,1
+GO:0099023,CC,vesicle tethering complex,65,0,1,1
+GO:0099522,CC,cytosolic region,34,0,1,1
+GO:0099572,CC,postsynaptic specialization,375,0,1,1
+GO:0099617,CC,matrix side of mitochondrial inner membrane,6,0,1,1
+GO:0101031,CC,protein folding chaperone complex,39,0,1,1
+GO:0110157,CC,reelin complex,1,0,1,1
+GO:0120095,CC,vacuole-isolation membrane contact site,1,0,1,1
+GO:0120115,CC,Lsm2-8 complex,6,0,1,1
+GO:0120200,CC,rod photoreceptor outer segment,8,0,1,1
+GO:0120206,CC,photoreceptor distal connecting cilium,3,0,1,1
+GO:0120212,CC,sperm head-tail coupling apparatus,14,0,1,1
+GO:0120220,CC,basal body patch,1,0,1,1
+GO:0120231,CC,DNA recombinase auxiliary factor complex,1,0,1,1
+GO:0120282,CC,autolysosome lumen,1,0,1,1
+GO:0120293,CC,dynein axonemal particle,20,0,1,1
+GO:0120507,CC,tRNA-guanine transglycosylase complex,2,0,1,1
+GO:0120510,CC,mitochondrial [4Fe-4S] assembly complex,2,0,1,1
+GO:0120513,CC,2-(3-amino-3-carboxypropyl)histidine synthase complex,2,0,1,1
+GO:0140275,CC,MIB complex,11,0,1,1
+GO:0140284,CC,endoplasmic reticulum-endosome membrane contact site,3,0,1,1
+GO:0140513,CC,nuclear protein-containing complex,1190,0,1,1
+GO:0140534,CC,endoplasmic reticulum protein-containing complex,108,0,1,1
+GO:0140672,CC,ATAC complex,14,0,1,1
+GO:0150014,CC,apical distal dendrite,1,0,1,1
+GO:0160056,CC,macropinosome membrane,2,0,1,1
+GO:0160064,CC,multi-pass translocon complex,7,0,1,1
+GO:0170047,CC,virus-like capsid,1,0,1,1
+GO:1902560,CC,GMP reductase complex,2,0,1,1
+GO:1904115,CC,axon cytoplasm,61,0,1,1
+GO:1904813,CC,ficolin-1-rich granule lumen,121,0,1,1
+GO:1904930,CC,amphisome membrane,11,0,1,1
+GO:1905347,CC,endodeoxyribonuclease complex,5,0,1,1
+GO:1905720,CC,cytoplasmic microtubule bundle,1,0,1,1
+GO:1990047,CC,spindle matrix,1,0,1,1
+GO:1990071,CC,TRAPPII protein complex,11,0,1,1
+GO:1990184,CC,amino acid transport complex,2,0,1,1
+GO:1990234,CC,transferase complex,829,0,1,1
+GO:1990423,CC,RZZ complex,3,0,1,1
+GO:1990508,CC,CKM complex,4,0,1,1
+GO:1990531,CC,phospholipid-translocating ATPase complex,13,0,1,1
+GO:1990566,CC,I(KACh) inward rectifier potassium channel complex,2,0,1,1
+GO:1990578,CC,perinuclear endoplasmic reticulum membrane,4,0,1,1
+GO:1990597,CC,AIP1-IRE1 complex,2,0,1,1
+GO:1990617,CC,CHOP-ATF4 complex,2,0,1,1
+GO:1990662,CC,S100A9 complex,1,0,1,1
+GO:1990665,CC,AnxA2-p11 complex,2,0,1,1
+GO:1990712,CC,HFE-transferrin receptor complex,8,0,1,1
+GO:1990745,CC,EARP complex,5,0,1,1
+GO:1990780,CC,cytoplasmic side of dendritic spine plasma membrane,1,0,1,1
+GO:1990794,CC,basolateral part of cell,2,0,1,1
+GO:1990904,CC,ribonucleoprotein complex,956,0,1,1
+GO:1990923,CC,PET complex,3,0,1,1
+GO:0000015,CC,phosphopyruvate hydratase complex,3,0,1,1
+GO:0000110,CC,nucleotide-excision repair factor 1 complex,3,0,1,1
+GO:0000120,CC,RNA polymerase I transcription regulator complex,6,0,1,1
+GO:0000126,CC,transcription factor TFIIIB complex,3,0,1,1
+GO:0000127,CC,transcription factor TFIIIC complex,6,0,1,1
+GO:0000138,CC,Golgi trans cisterna,9,0,1,1
+GO:0000139,CC,Golgi membrane,654,0,1,1
+GO:0000145,CC,exocyst,16,0,1,1
+GO:0000151,CC,ubiquitin ligase complex,319,0,1,1
+GO:0000164,CC,protein phosphatase type 1 complex,18,0,1,1
+GO:0000172,CC,ribonuclease MRP complex,9,0,1,1
+GO:0000177,CC,cytoplasmic exosome (RNase complex),16,0,1,1
+GO:0000221,CC,"vacuolar proton-transporting V-type ATPase, V1 domain",12,0,1,1
+GO:0000228,CC,nuclear chromosome,218,0,1,1
+GO:0000235,CC,astral microtubule,10,0,1,1
+GO:0000242,CC,pericentriolar material,21,0,1,1
+GO:0000243,CC,commitment complex,5,0,1,1
+GO:0000262,CC,mitochondrial chromosome,2,0,1,1
+GO:0000307,CC,cyclin-dependent protein kinase holoenzyme complex,55,0,1,1
+GO:0000315,CC,organellar large ribosomal subunit,56,0,1,1
+GO:0000322,CC,storage vacuole,2,0,1,1
+GO:0000323,CC,lytic vacuole,721,0,1,1
+GO:0000346,CC,transcription export complex,10,0,1,1
+GO:0000347,CC,THO complex,4,0,1,1
+GO:0000407,CC,phagophore assembly site,36,0,1,1
+GO:0000408,CC,EKC/KEOPS complex,4,0,1,1
+GO:0000417,CC,HIR complex,1,0,1,1
+GO:0000421,CC,autophagosome membrane,51,0,1,1
+GO:0000439,CC,transcription factor TFIIH core complex,9,0,1,1
+GO:0000445,CC,THO complex part of transcription export complex,4,0,1,1
+GO:0000506,CC,glycosylphosphatidylinositol-N-acetylglucosaminyltransferase (GPI-GnT) complex,6,0,1,1
+GO:0000775,CC,"chromosome, centromeric region",245,0,1,1
+GO:0000776,CC,kinetochore,163,0,1,1
+GO:0000779,CC,"condensed chromosome, centromeric region",174,0,1,1
+GO:0000794,CC,condensed nuclear chromosome,72,0,1,1
+GO:0000802,CC,transverse filament,1,0,1,1
+GO:0000803,CC,sex chromosome,33,0,1,1
+GO:0000808,CC,origin recognition complex,8,0,1,1
+GO:0000811,CC,GINS complex,5,0,1,1
+GO:0000814,CC,ESCRT II complex,3,0,1,1
+GO:0000839,CC,Hrd1p ubiquitin ligase ERAD-L complex,2,0,1,1
+GO:0000930,CC,gamma-tubulin complex,19,0,1,1
+GO:0000931,CC,gamma-tubulin ring complex,9,0,1,1
+GO:0000939,CC,inner kinetochore,17,0,1,1
+GO:0001405,CC,"PAM complex, Tim23 associated import motor",4,0,1,1
+GO:0001527,CC,microfibril,13,0,1,1
+GO:0001533,CC,cornified envelope,57,0,1,1
+GO:0001536,CC,radial spoke stalk,3,0,1,1
+GO:0001650,CC,fibrillar center,144,0,1,1
+GO:0001651,CC,dense fibrillar component,1,0,1,1
+GO:0001652,CC,granular component,7,0,1,1
+GO:0001674,CC,female germ cell nucleus,17,0,1,1
+GO:0001725,CC,stress fiber,83,0,1,1
+GO:0001726,CC,ruffle,180,0,1,1
+GO:0001739,CC,sex chromatin,6,0,1,1
+GO:0001740,CC,Barr body,6,0,1,1
+GO:0001741,CC,XY body,16,0,1,1
+GO:0001750,CC,photoreceptor outer segment,86,0,1,1
+GO:0001917,CC,photoreceptor inner segment,69,0,1,1
+GO:0001940,CC,male pronucleus,7,0,1,1
+GO:0002079,CC,inner acrosomal membrane,5,0,1,1
+GO:0002080,CC,acrosomal membrane,33,0,1,1
+GO:0002095,CC,caveolar macromolecular signaling complex,2,0,1,1
+GO:0002096,CC,polkadots,2,0,1,1
+GO:0002102,CC,podosome,40,0,1,1
+GO:0002116,CC,semaphorin receptor complex,12,0,1,1
+GO:0002133,CC,polycystin complex,2,0,1,1
+GO:0002139,CC,stereocilia coupling link,8,0,1,1
+GO:0002140,CC,stereocilia tip link,2,0,1,1
+GO:0002141,CC,stereocilia ankle link,6,0,1,1
+GO:0002142,CC,stereocilia ankle link complex,6,0,1,1
+GO:0002177,CC,manchette,22,0,1,1
+GO:0002178,CC,palmitoyltransferase complex,10,0,1,1
+GO:0002193,CC,MAML1-RBP-Jkappa- ICN1 complex,3,0,1,1
+GO:0002199,CC,zona pellucida receptor complex,8,0,1,1
+GO:0002944,CC,cyclin K-CDK12 complex,2,0,1,1
+GO:0002945,CC,cyclin K-CDK13 complex,2,0,1,1
+GO:0002947,CC,tumor necrosis factor receptor superfamily complex,4,0,1,1
+GO:0005582,CC,collagen type XV trimer,1,0,1,1
+GO:0005583,CC,fibrillar collagen trimer,12,0,1,1
+GO:0005586,CC,collagen type III trimer,1,0,1,1
+GO:0005588,CC,collagen type V trimer,4,0,1,1
+GO:0005590,CC,collagen type VII trimer,1,0,1,1
+GO:0005594,CC,collagen type IX trimer,4,0,1,1
+GO:0005597,CC,collagen type XVI trimer,1,0,1,1
+GO:0005598,CC,short-chain collagen trimer,2,0,1,1
+GO:0005599,CC,collagen type X trimer,1,0,1,1
+GO:0005604,CC,basement membrane,87,0,1,1
+GO:0005607,CC,laminin-2 complex,2,0,1,1
+GO:0005608,CC,laminin-3 complex,3,0,1,1
+GO:0005614,CC,interstitial matrix,11,0,1,1
+GO:0005638,CC,lamin filament,5,0,1,1
+GO:0005643,CC,nuclear pore,90,0,1,1
+GO:0005652,CC,nuclear lamina,12,0,1,1
+GO:0005654,CC,nucleoplasm,3956,0,1,1
+GO:0005655,CC,nucleolar ribonuclease P complex,7,0,1,1
+GO:0005656,CC,nuclear pre-replicative complex,2,0,1,1
+GO:0005658,CC,alpha DNA polymerase:primase complex,4,0,1,1
+GO:0005663,CC,DNA replication factor C complex,5,0,1,1
+GO:0005664,CC,nuclear origin of replication recognition complex,8,0,1,1
+GO:0005665,CC,"RNA polymerase II, core complex",13,0,1,1
+GO:0005666,CC,RNA polymerase III complex,18,0,1,1
+GO:0005668,CC,RNA polymerase transcription factor SL1 complex,5,0,1,1
+GO:0005669,CC,transcription factor TFIID complex,29,0,1,1
+GO:0005677,CC,chromatin silencing complex,12,0,1,1
+GO:0005680,CC,anaphase-promoting complex,22,0,1,1
+GO:0005681,CC,spliceosomal complex,187,0,1,1
+GO:0005683,CC,U7 snRNP,7,0,1,1
+GO:0005687,CC,U4 snRNP,10,0,1,1
+GO:0005692,CC,U11 snRNP,1,0,1,1
+GO:0005700,CC,polytene chromosome,1,0,1,1
+GO:0005721,CC,pericentric heterochromatin,29,0,1,1
+GO:0005726,CC,perichromatin fibrils,6,0,1,1
+GO:0005732,CC,sno(s)RNA-containing ribonucleoprotein complex,26,0,1,1
+GO:0005741,CC,mitochondrial outer membrane,204,0,1,1
+GO:0005742,CC,mitochondrial outer membrane translocase complex,20,0,1,1
+GO:0005745,CC,m-AAA complex,2,0,1,1
+GO:0005762,CC,mitochondrial large ribosomal subunit,56,0,1,1
+GO:0005764,CC,lysosome,721,0,1,1
+GO:0005765,CC,lysosomal membrane,419,0,1,1
+GO:0005767,CC,secondary lysosome,20,0,1,1
+GO:0005770,CC,late endosome,293,0,1,1
+GO:0005771,CC,multivesicular body,64,0,1,1
+GO:0005774,CC,vacuolar membrane,463,0,1,1
+GO:0005775,CC,vacuolar lumen,167,0,1,1
+GO:0005777,CC,peroxisome,143,0,1,1
+GO:0005785,CC,signal recognition particle receptor complex,4,0,1,1
+GO:0005790,CC,smooth endoplasmic reticulum,29,0,1,1
+GO:0005798,CC,Golgi-associated vesicle,89,0,1,1
+GO:0005801,CC,cis-Golgi network,57,0,1,1
+GO:0005802,CC,trans-Golgi network,254,0,1,1
+GO:0005814,CC,centriole,156,0,1,1
+GO:0005818,CC,aster,10,0,1,1
+GO:0005819,CC,spindle,411,0,1,1
+GO:0005832,CC,chaperonin-containing T-complex,9,0,1,1
+GO:0005846,CC,nuclear cap binding complex,3,0,1,1
+GO:0005847,CC,mRNA cleavage and polyadenylation specificity factor complex,17,0,1,1
+GO:0005849,CC,mRNA cleavage factor complex,22,0,1,1
+GO:0005851,CC,eukaryotic translation initiation factor 2B complex,5,0,1,1
+GO:0005853,CC,eukaryotic translation elongation factor 1 complex,4,0,1,1
+GO:0005854,CC,nascent polypeptide-associated complex,5,0,1,1
+GO:0005861,CC,troponin complex,8,0,1,1
+GO:0005863,CC,striated muscle myosin thick filament,3,0,1,1
+GO:0005865,CC,striated muscle thin filament,22,0,1,1
+GO:0005873,CC,plus-end kinesin complex,3,0,1,1
+GO:0005875,CC,microtubule associated complex,150,0,1,1
+GO:0005876,CC,spindle microtubule,78,0,1,1
+GO:0005880,CC,nuclear microtubule,1,0,1,1
+GO:0005881,CC,cytoplasmic microtubule,113,0,1,1
+GO:0005883,CC,neurofilament,11,0,1,1
+GO:0005884,CC,actin filament,110,0,1,1
+GO:0005893,CC,interleukin-2 receptor complex,2,0,1,1
+GO:0005896,CC,interleukin-6 receptor complex,3,0,1,1
+GO:0005899,CC,insulin receptor complex,4,0,1,1
+GO:0005903,CC,brush border,102,0,1,1
+GO:0005905,CC,clathrin-coated pit,75,0,1,1
+GO:0005914,CC,spot adherens junction,1,0,1,1
+GO:0005915,CC,zonula adherens,9,0,1,1
+GO:0005923,CC,bicellular tight junction,118,0,1,1
+GO:0005927,CC,muscle tendon junction,3,0,1,1
+GO:0005929,CC,cilium,732,0,1,1
+GO:0005940,CC,septin ring,13,0,1,1
+GO:0005942,CC,phosphatidylinositol 3-kinase complex,15,0,1,1
+GO:0005944,CC,"phosphatidylinositol 3-kinase complex, class IB",4,0,1,1
+GO:0005948,CC,acetolactate synthase complex,1,0,1,1
+GO:0005954,CC,calcium- and calmodulin-dependent protein kinase complex,5,0,1,1
+GO:0005960,CC,glycine cleavage complex,3,0,1,1
+GO:0008021,CC,synaptic vesicle,222,0,1,1
+GO:0008023,CC,transcription elongation factor complex,51,0,1,1
+GO:0008024,CC,cyclin/CDK positive transcription elongation factor complex,8,0,1,1
+GO:0008076,CC,voltage-gated potassium channel complex,87,0,1,1
+GO:0008091,CC,spectrin,9,0,1,1
+GO:0008247,CC,1-alkyl-2-acetylglycerophosphocholine esterase complex,3,0,1,1
+GO:0008250,CC,oligosaccharyltransferase complex,12,0,1,1
+GO:0008275,CC,gamma-tubulin small complex,1,0,1,1
+GO:0008278,CC,cohesin complex,8,0,1,1
+GO:0008282,CC,inward rectifying potassium channel,4,0,1,1
+GO:0008287,CC,protein serine/threonine phosphatase complex,52,0,1,1
+GO:0008352,CC,katanin complex,5,0,1,1
+GO:0008385,CC,IkappaB kinase complex,7,0,1,1
+GO:0008540,CC,"proteasome regulatory particle, base subcomplex",11,0,1,1
+GO:0008541,CC,"proteasome regulatory particle, lid subcomplex",7,0,1,1
+GO:0008622,CC,epsilon DNA polymerase complex,5,0,1,1
+GO:0008623,CC,CHRAC,4,0,1,1
+GO:0009295,CC,nucleoid,46,0,1,1
+GO:0009328,CC,phenylalanine-tRNA ligase complex,2,0,1,1
+GO:0009330,CC,"DNA topoisomerase type II (double strand cut, ATP-hydrolyzing) complex",1,0,1,1
+GO:0009841,CC,mitochondrial endopeptidase Clp complex,1,0,1,1
+GO:0009923,CC,fatty acid elongase complex,2,0,1,1
+GO:0010008,CC,endosome membrane,539,0,1,1
+GO:0010009,CC,cytoplasmic side of endosome membrane,6,0,1,1
+GO:0010369,CC,chromocenter,13,0,1,1
+GO:0010494,CC,cytoplasmic stress granule,87,0,1,1
+GO:0012510,CC,trans-Golgi network transport vesicle membrane,19,0,1,1
+GO:0014069,CC,postsynaptic density,340,0,1,1
+GO:0014705,CC,C zone,1,0,1,1
+GO:0014801,CC,longitudinal sarcoplasmic reticulum,2,0,1,1
+GO:0014804,CC,terminal cisterna lumen,1,0,1,1
+GO:0015629,CC,actin cytoskeleton,516,0,1,1
+GO:0016011,CC,dystroglycan complex,7,0,1,1
+GO:0016035,CC,zeta DNA polymerase complex,4,0,1,1
+GO:0016222,CC,procollagen-proline 4-dioxygenase complex,2,0,1,1
+GO:0016272,CC,prefoldin complex,6,0,1,1
+GO:0016281,CC,eukaryotic translation initiation factor 4F complex,13,0,1,1
+GO:0016282,CC,eukaryotic 43S preinitiation complex,17,0,1,1
+GO:0016327,CC,apicolateral plasma membrane,23,0,1,1
+GO:0016363,CC,nuclear matrix,123,0,1,1
+GO:0016442,CC,RISC complex,317,0,1,1
+GO:0016459,CC,myosin complex,57,0,1,1
+GO:0016460,CC,myosin II complex,26,0,1,1
+GO:0016469,CC,proton-transporting two-sector ATPase complex,45,0,1,1
+GO:0016528,CC,sarcoplasm,93,0,1,1
+GO:0016586,CC,RSC-type complex,15,0,1,1
+GO:0016590,CC,ACF complex,2,0,1,1
+GO:0016592,CC,mediator complex,34,0,1,1
+GO:0016593,CC,Cdc73/Paf1 complex,7,0,1,1
+GO:0016602,CC,CCAAT-binding factor complex,5,0,1,1
+GO:0016605,CC,PML body,103,0,1,1
+GO:0016914,CC,follicle-stimulating hormone complex,2,0,1,1
+GO:0016938,CC,kinesin I complex,1,0,1,1
+GO:0016939,CC,kinesin II complex,3,0,1,1
+GO:0016942,CC,insulin-like growth factor binding protein complex,5,0,1,1
+GO:0017054,CC,negative cofactor 2 complex,2,0,1,1
+GO:0017087,CC,mitochondrial processing peptidase complex,2,0,1,1
+GO:0017090,CC,meprin A complex,2,0,1,1
+GO:0017109,CC,glutamate-cysteine ligase complex,2,0,1,1
+GO:0017146,CC,NMDA selective glutamate receptor complex,9,0,1,1
+GO:0017177,CC,glucosidase II complex,2,0,1,1
+GO:0019005,CC,SCF ubiquitin ligase complex,65,0,1,1
+GO:0019185,CC,snRNA-activating protein complex,3,0,1,1
+GO:0019867,CC,outer membrane,231,0,1,1
+GO:0019897,CC,extrinsic component of plasma membrane,103,0,1,1
+GO:0020016,CC,ciliary pocket,3,0,1,1
+GO:0020018,CC,ciliary pocket membrane,3,0,1,1
+GO:0022624,CC,proteasome accessory complex,23,0,1,1
+GO:0022625,CC,cytosolic large ribosomal subunit,51,0,1,1
+GO:0022626,CC,cytosolic ribosome,106,0,1,1
+GO:0022627,CC,cytosolic small ribosomal subunit,36,0,1,1
+GO:0030008,CC,TRAPP complex,16,0,1,1
+GO:0030014,CC,CCR4-NOT complex,16,0,1,1
+GO:0030015,CC,CCR4-NOT core complex,6,0,1,1
+GO:0030016,CC,myofibril,235,0,1,1
+GO:0030018,CC,Z disc,128,0,1,1
+GO:0030027,CC,lamellipodium,196,0,1,1
+GO:0030112,CC,glycocalyx,1,0,1,1
+GO:0030117,CC,membrane coat,95,0,1,1
+GO:0030119,CC,AP-type membrane coat adaptor complex,39,0,1,1
+GO:0030122,CC,AP-2 adaptor complex,11,0,1,1
+GO:0030124,CC,AP-4 adaptor complex,4,0,1,1
+GO:0030127,CC,COPII vesicle coat,16,0,1,1
+GO:0030128,CC,clathrin coat of endocytic vesicle,11,0,1,1
+GO:0030130,CC,clathrin coat of trans-Golgi network vesicle,17,0,1,1
+GO:0030137,CC,COPI-coated vesicle,25,0,1,1
+GO:0030142,CC,COPI-coated Golgi to ER transport vesicle,1,0,1,1
+GO:0030289,CC,protein phosphatase 4 complex,5,0,1,1
+GO:0030314,CC,junctional membrane complex,6,0,1,1
+GO:0030315,CC,T-tubule,53,0,1,1
+GO:0030425,CC,dendrite,597,0,1,1
+GO:0030427,CC,site of polarized growth,162,0,1,1
+GO:0030478,CC,actin cap,4,0,1,1
+GO:0030658,CC,transport vesicle membrane,240,0,1,1
+GO:0030663,CC,COPI-coated vesicle membrane,18,0,1,1
+GO:0030669,CC,clathrin-coated endocytic vesicle membrane,68,0,1,1
+GO:0030673,CC,axolemma,15,0,1,1
+GO:0030677,CC,ribonuclease P complex,13,0,1,1
+GO:0030678,CC,mitochondrial ribonuclease P complex,2,0,1,1
+GO:0030681,CC,multimeric ribonuclease P complex,10,0,1,1
+GO:0030684,CC,preribosome,101,0,1,1
+GO:0030689,CC,Noc complex,3,0,1,1
+GO:0030692,CC,Noc4p-Nop14p complex,2,0,1,1
+GO:0030863,CC,cortical cytoskeleton,104,0,1,1
+GO:0030864,CC,cortical actin cytoskeleton,77,0,1,1
+GO:0030868,CC,smooth endoplasmic reticulum membrane,8,0,1,1
+GO:0030870,CC,Mre11 complex,5,0,1,1
+GO:0030877,CC,beta-catenin destruction complex,12,0,1,1
+GO:0030880,CC,RNA polymerase complex,95,0,1,1
+GO:0030894,CC,replisome,22,0,1,1
+GO:0030895,CC,apolipoprotein B mRNA editing enzyme complex,5,0,1,1
+GO:0030897,CC,HOPS complex,13,0,1,1
+GO:0030904,CC,retromer complex,20,0,1,1
+GO:0030906,CC,"retromer, cargo-selective complex",4,0,1,1
+GO:0030915,CC,Smc5-Smc6 complex,9,0,1,1
+GO:0030934,CC,anchoring collagen complex,3,0,1,1
+GO:0030935,CC,sheet-forming collagen trimer,2,0,1,1
+GO:0030964,CC,NADH dehydrogenase complex,36,0,1,1
+GO:0030991,CC,intraciliary transport particle A,8,0,1,1
+GO:0030992,CC,intraciliary transport particle B,17,0,1,1
+GO:0031010,CC,ISWI-type complex,12,0,1,1
+GO:0031011,CC,Ino80 complex,16,0,1,1
+GO:0031021,CC,interphase microtubule organizing center,5,0,1,1
+GO:0031045,CC,dense core granule,42,0,1,1
+GO:0031080,CC,nuclear pore outer ring,10,0,1,1
+GO:0031083,CC,BLOC-1 complex,15,0,1,1
+GO:0031085,CC,BLOC-3 complex,2,0,1,1
+GO:0031088,CC,platelet dense granule membrane,5,0,1,1
+GO:0031089,CC,platelet dense granule lumen,14,0,1,1
+GO:0031091,CC,platelet alpha granule,80,0,1,1
+GO:0031094,CC,platelet dense tubular network,11,0,1,1
+GO:0031095,CC,platelet dense tubular network membrane,9,0,1,1
+GO:0031105,CC,septin complex,13,0,1,1
+GO:0031143,CC,pseudopodium,16,0,1,1
+GO:0031201,CC,SNARE complex,49,0,1,1
+GO:0031207,CC,Sec62/Sec63 complex,1,0,1,1
+GO:0031209,CC,SCAR complex,11,0,1,1
+GO:0031213,CC,RSF complex,2,0,1,1
+GO:0031234,CC,extrinsic component of cytoplasmic side of plasma membrane,48,0,1,1
+GO:0031248,CC,protein acetyltransferase complex,92,0,1,1
+GO:0031251,CC,PAN complex,2,0,1,1
+GO:0031257,CC,cell trailing edge membrane,1,0,1,1
+GO:0031259,CC,uropod membrane,1,0,1,1
+GO:0031260,CC,pseudopodium membrane,1,0,1,1
+GO:0031261,CC,DNA replication preinitiation complex,13,0,1,1
+GO:0031262,CC,Ndc80 complex,4,0,1,1
+GO:0031298,CC,replication fork protection complex,3,0,1,1
+GO:0031332,CC,RNAi effector complex,318,0,1,1
+GO:0031372,CC,UBC13-MMS2 complex,3,0,1,1
+GO:0031391,CC,Elg1 RFC-like complex,3,0,1,1
+GO:0031414,CC,N-terminal protein acetyltransferase complex,9,0,1,1
+GO:0031428,CC,box C/D methylation guide snoRNP complex,6,0,1,1
+GO:0031429,CC,box H/ACA snoRNP complex,3,0,1,1
+GO:0031436,CC,BRCA1-BARD1 complex,2,0,1,1
+GO:0031461,CC,cullin-RING ubiquitin ligase complex,200,0,1,1
+GO:0031462,CC,Cul2-RING ubiquitin ligase complex,26,0,1,1
+GO:0031463,CC,Cul3-RING ubiquitin ligase complex,56,0,1,1
+GO:0031466,CC,Cul5-RING ubiquitin ligase complex,13,0,1,1
+GO:0031467,CC,Cul7-RING ubiquitin ligase complex,4,0,1,1
+GO:0031510,CC,SUMO activating enzyme complex,2,0,1,1
+GO:0031514,CC,motile cilium,289,0,1,1
+GO:0031519,CC,PcG protein complex,46,0,1,1
+GO:0031597,CC,cytosolic proteasome complex,5,0,1,1
+GO:0031674,CC,I band,142,0,1,1
+GO:0031680,CC,G-protein beta/gamma-subunit complex,1,0,1,1
+GO:0031838,CC,haptoglobin-hemoglobin complex,11,0,1,1
+GO:0031902,CC,late endosome membrane,164,0,1,1
+GO:0031905,CC,early endosome lumen,3,0,1,1
+GO:0031932,CC,TORC2 complex,9,0,1,1
+GO:0031941,CC,filamentous actin,32,0,1,1
+GO:0031965,CC,nuclear membrane,296,0,1,1
+GO:0031983,CC,vesicle lumen,310,0,1,1
+GO:0032010,CC,phagolysosome,7,0,1,1
+GO:0032040,CC,small-subunit processome,70,0,1,1
+GO:0032044,CC,DSIF complex,2,0,1,1
+GO:0032045,CC,guanyl-nucleotide exchange factor complex,22,0,1,1
+GO:0032116,CC,SMC loading complex,2,0,1,1
+GO:0032127,CC,dense core granule membrane,7,0,1,1
+GO:0032133,CC,chromosome passenger complex,6,0,1,1
+GO:0032144,CC,4-aminobutyrate transaminase complex,1,0,1,1
+GO:0032154,CC,cleavage furrow,51,0,1,1
+GO:0032299,CC,ribonuclease H2 complex,3,0,1,1
+GO:0032300,CC,mismatch repair complex,8,0,1,1
+GO:0032311,CC,angiogenin-PRI complex,2,0,1,1
+GO:0032391,CC,photoreceptor connecting cilium,41,0,1,1
+GO:0032398,CC,MHC class Ib protein complex,2,0,1,1
+GO:0032420,CC,stereocilium,59,0,1,1
+GO:0032426,CC,stereocilium tip,19,0,1,1
+GO:0032432,CC,actin filament bundle,90,0,1,1
+GO:0032433,CC,filopodium tip,18,0,1,1
+GO:0032444,CC,activin responsive factor complex,3,0,1,1
+GO:0032476,CC,polyprenyl diphosphate synthase complex,10,0,1,1
+GO:0032541,CC,cortical endoplasmic reticulum,7,0,1,1
+GO:0032545,CC,CURI complex,3,0,1,1
+GO:0032580,CC,Golgi cisterna membrane,73,0,1,1
+GO:0032584,CC,growth cone membrane,8,0,1,1
+GO:0032585,CC,multivesicular body membrane,28,0,1,1
+GO:0032587,CC,ruffle membrane,99,0,1,1
+GO:0032593,CC,insulin-responsive compartment,7,0,1,1
+GO:0032777,CC,piccolo histone acetyltransferase complex,4,0,1,1
+GO:0032783,CC,super elongation complex,5,0,1,1
+GO:0032797,CC,SMN complex,9,0,1,1
+GO:0032809,CC,neuronal cell body membrane,30,0,1,1
+GO:0032936,CC,SREBP-SCAP complex,1,0,1,1
+GO:0032937,CC,SREBP-SCAP-Insig complex,3,0,1,1
+GO:0032982,CC,myosin filament,24,0,1,1
+GO:0032983,CC,kainate selective glutamate receptor complex,5,0,1,1
+GO:0032994,CC,protein-lipid complex,39,0,1,1
+GO:0032996,CC,Bcl3-Bcl10 complex,1,0,1,1
+GO:0032997,CC,Fc receptor complex,5,0,1,1
+GO:0033001,CC,Fc-gamma receptor III complex,3,0,1,1
+GO:0033010,CC,paranodal junction,9,0,1,1
+GO:0033011,CC,perinuclear theca,4,0,1,1
+GO:0033017,CC,sarcoplasmic reticulum membrane,41,0,1,1
+GO:0033063,CC,Rad51B-Rad51C-Rad51D-XRCC2 complex,4,0,1,1
+GO:0033065,CC,Rad51C-XRCC3 complex,2,0,1,1
+GO:0033116,CC,endoplasmic reticulum-Golgi intermediate compartment membrane,74,0,1,1
+GO:0033150,CC,cytoskeletal calyx,2,0,1,1
+GO:0033177,CC,"proton-transporting two-sector ATPase complex, proton-transporting domain",18,0,1,1
+GO:0033178,CC,"proton-transporting two-sector ATPase complex, catalytic domain",19,0,1,1
+GO:0033180,CC,"proton-transporting V-type ATPase, V1 domain",12,0,1,1
+GO:0033181,CC,plasma membrane proton-transporting V-type ATPase complex,2,0,1,1
+GO:0033185,CC,dolichol-phosphate-mannose synthase complex,3,0,1,1
+GO:0033256,CC,I-kappaB/NF-kappaB complex,4,0,1,1
+GO:0033257,CC,Bcl3/NF-kappaB2 complex,2,0,1,1
+GO:0033270,CC,paranode region of axon,12,0,1,1
+GO:0033291,CC,eukaryotic 80S initiation complex,1,0,1,1
+GO:0033391,CC,chromatoid body,13,0,1,1
+GO:0033553,CC,rDNA heterochromatin,4,0,1,1
+GO:0033588,CC,elongator holoenzyme complex,6,0,1,1
+GO:0033593,CC,BRCA2-MAGE-D1 complex,1,0,1,1
+GO:0034098,CC,VCP-NPL4-UFD1 AAA ATPase complex,8,0,1,1
+GO:0034245,CC,mitochondrial DNA-directed RNA polymerase complex,1,0,1,1
+GO:0034271,CC,"phosphatidylinositol 3-kinase complex, class III, type I",3,0,1,1
+GO:0034272,CC,"phosphatidylinositol 3-kinase complex, class III, type II",3,0,1,1
+GO:0034274,CC,Atg12-Atg5-Atg16 complex,6,0,1,1
+GO:0034358,CC,plasma lipoprotein particle,36,0,1,1
+GO:0034361,CC,very-low-density lipoprotein particle,20,0,1,1
+GO:0034365,CC,discoidal high-density lipoprotein particle,2,0,1,1
+GO:0034385,CC,triglyceride-rich plasma lipoprotein particle,20,0,1,1
+GO:0034423,CC,autophagosome lumen,1,0,1,1
+GO:0034451,CC,centriolar satellite,116,0,1,1
+GO:0034456,CC,UTP-C complex,3,0,1,1
+GO:0034464,CC,BBSome,8,0,1,1
+GO:0034466,CC,chromaffin granule lumen,2,0,1,1
+GO:0034592,CC,synaptic vesicle lumen,1,0,1,1
+GO:0034657,CC,GID complex,5,0,1,1
+GO:0034673,CC,inhibin-betaglycan-ActRII complex,3,0,1,1
+GO:0034676,CC,integrin alpha6-beta4 complex,1,0,1,1
+GO:0034678,CC,integrin alpha8-beta1 complex,2,0,1,1
+GO:0034679,CC,integrin alpha9-beta1 complex,2,0,1,1
+GO:0034680,CC,integrin alpha10-beta1 complex,2,0,1,1
+GO:0034684,CC,integrin alphav-beta5 complex,2,0,1,1
+GO:0034686,CC,integrin alphav-beta8 complex,2,0,1,1
+GO:0034689,CC,integrin alphaX-beta2 complex,2,0,1,1
+GO:0034703,CC,cation channel complex,219,0,1,1
+GO:0034706,CC,sodium channel complex,25,0,1,1
+GO:0034709,CC,methylosome,13,0,1,1
+GO:0034715,CC,pICln-Sm protein complex,6,0,1,1
+GO:0034718,CC,SMN-Gemin2 complex,1,0,1,1
+GO:0034719,CC,SMN-Sm protein complex,16,0,1,1
+GO:0034753,CC,nuclear aryl hydrocarbon receptor complex,2,0,1,1
+GO:0034777,CC,recycling endosome lumen,1,0,1,1
+GO:0034967,CC,Set3 complex,2,0,1,1
+GO:0034974,CC,Swi5-Swi2 complex,1,0,1,1
+GO:0034992,CC,microtubule organizing center attachment site,11,0,1,1
+GO:0034993,CC,meiotic nuclear membrane microtubule tethering complex,11,0,1,1
+GO:0035032,CC,"phosphatidylinositol 3-kinase complex, class III",6,0,1,1
+GO:0035061,CC,interchromatin granule,5,0,1,1
+GO:0035097,CC,histone methyltransferase complex,63,0,1,1
+GO:0035098,CC,ESC/E(Z) complex,15,0,1,1
+GO:0035101,CC,FACT complex,4,0,1,1
+GO:0035145,CC,exon-exon junction complex,20,0,1,1
+GO:0035253,CC,ciliary rootlet,14,0,1,1
+GO:0035267,CC,NuA4 histone acetyltransferase complex,26,0,1,1
+GO:0035354,CC,Toll-like receptor 1-Toll-like receptor 2 protein complex,2,0,1,1
+GO:0035355,CC,Toll-like receptor 2-Toll-like receptor 6 protein complex,2,0,1,1
+GO:0035363,CC,histone locus body,4,0,1,1
+GO:0035371,CC,microtubule plus-end,26,0,1,1
+GO:0035517,CC,PR-DUB complex,4,0,1,1
+GO:0035577,CC,azurophil granule membrane,54,0,1,1
+GO:0035632,CC,mitochondrial prohibitin complex,2,0,1,1
+GO:0035686,CC,sperm fibrous sheath,6,0,1,1
+GO:0035692,CC,macrophage migration inhibitory factor receptor complex,2,0,1,1
+GO:0035693,CC,NOS2-CD74 complex,1,0,1,1
+GO:0035748,CC,myelin sheath abaxonal region,6,0,1,1
+GO:0035770,CC,ribonucleoprotein granule,265,0,1,1
+GO:0035805,CC,egg coat,5,0,1,1
+GO:0035838,CC,growing cell tip,2,0,1,1
+GO:0035841,CC,new growing cell tip,1,0,1,1
+GO:0035859,CC,Seh1-associated complex,13,0,1,1
+GO:0035866,CC,alphav-beta3 integrin-PKCalpha complex,3,0,1,1
+GO:0035867,CC,alphav-beta3 integrin-IGF-1-IGF1R complex,4,0,1,1
+GO:0035868,CC,alphav-beta3 integrin-HMGB1 complex,3,0,1,1
+GO:0035869,CC,ciliary transition zone,73,0,1,1
+GO:0035976,CC,transcription factor AP-1 complex,5,0,1,1
+GO:0035985,CC,senescence-associated heterochromatin focus,3,0,1,1
+GO:0036019,CC,endolysosome,25,0,1,1
+GO:0036021,CC,endolysosome lumen,5,0,1,1
+GO:0036024,CC,protein C inhibitor-TMPRSS7 complex,1,0,1,1
+GO:0036025,CC,protein C inhibitor-TMPRSS11E complex,1,0,1,1
+GO:0036026,CC,protein C inhibitor-PLAT complex,1,0,1,1
+GO:0036027,CC,protein C inhibitor-PLAU complex,1,0,1,1
+GO:0036028,CC,protein C inhibitor-thrombin complex,1,0,1,1
+GO:0036029,CC,protein C inhibitor-KLK3 complex,1,0,1,1
+GO:0036030,CC,protein C inhibitor-plasma kallikrein complex,1,0,1,1
+GO:0036117,CC,hyaluranon cable,2,0,1,1
+GO:0036126,CC,sperm flagellum,193,0,1,1
+GO:0036128,CC,CatSper complex,13,0,1,1
+GO:0036156,CC,inner dynein arm,5,0,1,1
+GO:0036157,CC,outer dynein arm,11,0,1,1
+GO:0036194,CC,muscle cell projection,3,0,1,1
+GO:0036195,CC,muscle cell projection membrane,3,0,1,1
+GO:0036387,CC,pre-replicative complex,2,0,1,1
+GO:0036396,CC,RNA N6-methyladenosine methyltransferase complex,9,0,1,1
+GO:0036409,CC,histone H3-K14 acetyltransferase complex,2,0,1,1
+GO:0036449,CC,microtubule minus-end,7,0,1,1
+GO:0036452,CC,ESCRT complex,28,0,1,1
+GO:0036454,CC,growth factor complex,8,0,1,1
+GO:0036457,CC,keratohyalin granule,4,0,1,1
+GO:0038037,CC,G protein-coupled receptor dimeric complex,7,0,1,1
+GO:0038038,CC,G protein-coupled receptor homodimeric complex,1,0,1,1
+GO:0042101,CC,T cell receptor complex,16,0,1,1
+GO:0042105,CC,alpha-beta T cell receptor complex,5,0,1,1
+GO:0042106,CC,gamma-delta T cell receptor complex,3,0,1,1
+GO:0042383,CC,sarcolemma,139,0,1,1
+GO:0042405,CC,nuclear inclusion body,12,0,1,1
+GO:0042406,CC,extrinsic component of endoplasmic reticulum membrane,1,0,1,1
+GO:0042564,CC,NLS-dependent protein nuclear import complex,10,0,1,1
+GO:0042571,CC,"immunoglobulin complex, circulating",3,0,1,1
+GO:0042579,CC,microbody,143,0,1,1
+GO:0042581,CC,specific granule,153,0,1,1
+GO:0042583,CC,chromaffin granule,14,0,1,1
+GO:0042584,CC,chromaffin granule membrane,9,0,1,1
+GO:0042611,CC,MHC protein complex,23,0,1,1
+GO:0042612,CC,MHC class I protein complex,9,0,1,1
+GO:0042613,CC,MHC class II protein complex,15,0,1,1
+GO:0042622,CC,photoreceptor outer segment membrane,16,0,1,1
+GO:0042627,CC,chylomicron,13,0,1,1
+GO:0042629,CC,mast cell granule,3,0,1,1
+GO:0042645,CC,mitochondrial nucleoid,46,0,1,1
+GO:0042721,CC,TIM22 mitochondrial import inner membrane insertion complex,7,0,1,1
+GO:0042734,CC,presynaptic membrane,178,0,1,1
+GO:0042765,CC,GPI-anchor transamidase complex,5,0,1,1
+GO:0042995,CC,cell projection,2303,0,1,1
+GO:0043034,CC,costamere,16,0,1,1
+GO:0043083,CC,synaptic cleft,25,0,1,1
+GO:0043160,CC,acrosomal lumen,1,0,1,1
+GO:0043186,CC,P granule,24,0,1,1
+GO:0043189,CC,H4/H2A histone acetyltransferase complex,26,0,1,1
+GO:0043197,CC,dendritic spine,171,0,1,1
+GO:0043198,CC,dendritic shaft,40,0,1,1
+GO:0043203,CC,axon hillock,7,0,1,1
+GO:0043204,CC,perikaryon,145,0,1,1
+GO:0043220,CC,Schmidt-Lanterman incisure,12,0,1,1
+GO:0043235,CC,receptor complex,384,0,1,1
+GO:0043256,CC,laminin complex,9,0,1,1
+GO:0043259,CC,laminin-10 complex,3,0,1,1
+GO:0043260,CC,laminin-11 complex,3,0,1,1
+GO:0043292,CC,contractile muscle fiber,245,0,1,1
+GO:0043296,CC,apical junction complex,142,0,1,1
+GO:0043505,CC,CENP-A containing nucleosome,15,0,1,1
+GO:0043511,CC,inhibin complex,2,0,1,1
+GO:0043512,CC,inhibin A complex,2,0,1,1
+GO:0043513,CC,inhibin B complex,1,0,1,1
+GO:0043527,CC,tRNA methyltransferase complex,7,0,1,1
+GO:0043528,CC,tRNA (m2G10) methyltransferase complex,1,0,1,1
+GO:0043614,CC,multi-eIF complex,2,0,1,1
+GO:0043625,CC,delta DNA polymerase complex,4,0,1,1
+GO:0044194,CC,cytolytic granule,14,0,1,1
+GO:0044217,CC,other organism part,5,0,1,1
+GO:0044218,CC,other organism cell membrane,1,0,1,1
+GO:0044224,CC,juxtaparanode region of axon,12,0,1,1
+GO:0044232,CC,organelle membrane contact site,47,0,1,1
+GO:0044233,CC,mitochondria-associated endoplasmic reticulum membrane contact site,19,0,1,1
+GO:0044284,CC,mitochondrial crista junction,6,0,1,1
+GO:0044292,CC,dendrite terminus,12,0,1,1
+GO:0044298,CC,cell body membrane,33,0,1,1
+GO:0044301,CC,climbing fiber,2,0,1,1
+GO:0044302,CC,dentate gyrus mossy fiber,1,0,1,1
+GO:0044304,CC,main axon,71,0,1,1
+GO:0044305,CC,calyx of Held,21,0,1,1
+GO:0044308,CC,axonal spine,2,0,1,1
+GO:0044309,CC,neuron spine,173,0,1,1
+GO:0044352,CC,pinosome,9,0,1,1
+GO:0044354,CC,macropinosome,9,0,1,1
+GO:0044391,CC,ribosomal subunit,173,0,1,1
+GO:0044393,CC,microspike,3,0,1,1
+GO:0044530,CC,supraspliceosomal complex,2,0,1,1
+GO:0044545,CC,NSL complex,9,0,1,1
+GO:0044599,CC,AP-5 adaptor complex,3,0,1,1
+GO:0044609,CC,DBIRD complex,2,0,1,1
+GO:0044611,CC,nuclear pore inner ring,3,0,1,1
+GO:0044614,CC,nuclear pore cytoplasmic filaments,4,0,1,1
+GO:0044615,CC,nuclear pore nuclear basket,12,0,1,1
+GO:0044754,CC,autolysosome,13,0,1,1
+GO:0045025,CC,mitochondrial degradosome,2,0,1,1
+GO:0045092,CC,interleukin-18 receptor complex,2,0,1,1
+GO:0045095,CC,keratin filament,77,0,1,1
+GO:0045178,CC,basal part of cell,304,0,1,1
+GO:0045179,CC,apical cortex,8,0,1,1
+GO:0045180,CC,basal cortex,5,0,1,1
+GO:0045202,CC,synapse,1571,0,1,1
+GO:0045211,CC,postsynaptic membrane,302,0,1,1
+GO:0045239,CC,tricarboxylic acid cycle heteromeric enzyme complex,16,0,1,1
+GO:0045244,CC,succinate-CoA ligase complex (GDP-forming),2,0,1,1
+GO:0045251,CC,electron transfer flavoprotein complex,2,0,1,1
+GO:0045254,CC,pyruvate dehydrogenase complex,7,0,1,1
+GO:0045263,CC,"proton-transporting ATP synthase complex, coupling factor F(o)",7,0,1,1
+GO:0045271,CC,respiratory chain complex I,36,0,1,1
+GO:0045277,CC,respiratory chain complex IV,18,0,1,1
+GO:0045293,CC,mRNA editing complex,7,0,1,1
+GO:0045298,CC,tubulin complex,1,0,1,1
+GO:0045334,CC,clathrin-coated endocytic vesicle,86,0,1,1
+GO:0045335,CC,phagocytic vesicle,134,0,1,1
+GO:0045495,CC,pole plasm,24,0,1,1
+GO:0046540,CC,U4/U6 x U5 tri-snRNP complex,36,0,1,1
+GO:0046581,CC,intercellular canaliculus,6,0,1,1
+GO:0046930,CC,pore complex,24,0,1,1
+GO:0048188,CC,Set1C/COMPASS complex,14,0,1,1
+GO:0048475,CC,coated membrane,95,0,1,1
+GO:0048476,CC,Holliday junction resolvase complex,4,0,1,1
+GO:0048786,CC,presynaptic active zone,86,0,1,1
+GO:0048787,CC,presynaptic active zone membrane,36,0,1,1
+GO:0048788,CC,cytoskeleton of presynaptic active zone,2,0,1,1
+GO:0051233,CC,spindle midzone,37,0,1,1
+GO:0051286,CC,cell tip,9,0,1,1
+GO:0055028,CC,cortical microtubule,3,0,1,1
+GO:0055087,CC,Ski complex,3,0,1,1
+GO:0055120,CC,striated muscle dense body,1,0,1,1
+GO:0060076,CC,excitatory synapse,63,0,1,1
+GO:0060091,CC,kinocilium,9,0,1,1
+GO:0060170,CC,ciliary membrane,75,0,1,1
+GO:0060187,CC,cell pole,11,0,1,1
+GO:0060200,CC,clathrin-sculpted acetylcholine transport vesicle,3,0,1,1
+GO:0060201,CC,clathrin-sculpted acetylcholine transport vesicle membrane,3,0,1,1
+GO:0060205,CC,cytoplasmic vesicle lumen,309,0,1,1
+GO:0060293,CC,germ plasm,24,0,1,1
+GO:0060987,CC,lipid tube,1,0,1,1
+GO:0061474,CC,phagolysosome membrane,3,0,1,1
+GO:0061638,CC,CENP-A containing chromatin,15,0,1,1
+GO:0061673,CC,mitotic spindle astral microtubule,7,0,1,1
+GO:0061689,CC,tricellular tight junction,4,0,1,1
+GO:0061702,CC,canonical inflammasome complex,17,0,1,1
+GO:0061779,CC,Tapasin-ERp57 complex,2,0,1,1
+GO:0061826,CC,podosome ring,1,0,1,1
+GO:0061827,CC,sperm head,19,0,1,1
+GO:0061845,CC,neuron projection branch point,1,0,1,1
+GO:0061846,CC,dendritic spine cytoplasm,1,0,1,1
+GO:0061851,CC,leading edge of lamellipodium,3,0,1,1
+GO:0061852,CC,"retrograde transporter complex, Golgi to ER",2,0,1,1
+GO:0061908,CC,phagophore,3,0,1,1
+GO:0062151,CC,catalase complex,1,0,1,1
+GO:0070021,CC,transforming growth factor beta ligand-receptor complex,3,0,1,1
+GO:0070032,CC,synaptobrevin 2-SNAP-25-syntaxin-1a-complexin I complex,3,0,1,1
+GO:0070044,CC,synaptobrevin 2-SNAP-25-syntaxin-1a complex,5,0,1,1
+GO:0070081,CC,clathrin-sculpted monoamine transport vesicle,5,0,1,1
+GO:0070083,CC,clathrin-sculpted monoamine transport vesicle membrane,5,0,1,1
+GO:0070195,CC,growth hormone receptor complex,1,0,1,1
+GO:0070210,CC,Rpd3L-Expanded complex,2,0,1,1
+GO:0070274,CC,RES complex,1,0,1,1
+GO:0070319,CC,Golgi to plasma membrane transport vesicle,2,0,1,1
+GO:0070369,CC,beta-catenin-TCF7L2 complex,3,0,1,1
+GO:0070381,CC,endosome to plasma membrane transport vesicle,3,0,1,1
+GO:0070390,CC,transcription export complex 2,4,0,1,1
+GO:0070418,CC,DNA-dependent protein kinase complex,5,0,1,1
+GO:0070419,CC,nonhomologous end joining complex,9,0,1,1
+GO:0070421,CC,DNA ligase III-XRCC1 complex,1,0,1,1
+GO:0070435,CC,Shc-EGFR complex,2,0,1,1
+GO:0070436,CC,Grb2-EGFR complex,2,0,1,1
+GO:0070449,CC,elongin complex,5,0,1,1
+GO:0070461,CC,SAGA-type complex,37,0,1,1
+GO:0070522,CC,ERCC4-ERCC1 complex,4,0,1,1
+GO:0070545,CC,PeBoW complex,3,0,1,1
+GO:0070552,CC,BRISC complex,5,0,1,1
+GO:0070578,CC,RISC-loading complex,8,0,1,1
+GO:0070618,CC,Grb2-Sos complex,1,0,1,1
+GO:0070685,CC,macropinocytic cup,1,0,1,1
+GO:0070695,CC,FHF complex,5,0,1,1
+GO:0070721,CC,ISGF3 complex,3,0,1,1
+GO:0070724,CC,BMP receptor complex,4,0,1,1
+GO:0070761,CC,pre-snoRNP complex,7,0,1,1
+GO:0070762,CC,nuclear pore transmembrane ring,1,0,1,1
+GO:0070765,CC,gamma-secretase complex,7,0,1,1
+GO:0070775,CC,H3 histone acetyltransferase complex,8,0,1,1
+GO:0070776,CC,MOZ/MORF histone acetyltransferase complex,7,0,1,1
+GO:0070826,CC,paraferritin complex,1,0,1,1
+GO:0070852,CC,cell body fiber,8,0,1,1
+GO:0070860,CC,RNA polymerase I core factor complex,1,0,1,1
+GO:0070939,CC,Dsl1/NZR complex,3,0,1,1
+GO:0070985,CC,transcription factor TFIIK complex,3,0,1,1
+GO:0070992,CC,translation initiation complex,1,0,1,1
+GO:0070993,CC,translation preinitiation complex,18,0,1,1
+GO:0071001,CC,U4/U6 snRNP,3,0,1,1
+GO:0071004,CC,U2-type prespliceosome,17,0,1,1
+GO:0071005,CC,U2-type precatalytic spliceosome,47,0,1,1
+GO:0071007,CC,U2-type catalytic step 2 spliceosome,30,0,1,1
+GO:0071008,CC,U2-type post-mRNA release spliceosomal complex,3,0,1,1
+GO:0071010,CC,prespliceosome,17,0,1,1
+GO:0071013,CC,catalytic step 2 spliceosome,88,0,1,1
+GO:0071014,CC,post-mRNA release spliceosomal complex,11,0,1,1
+GO:0071020,CC,post-spliceosomal complex,2,0,1,1
+GO:0071062,CC,alphav-beta3 integrin-vitronectin complex,3,0,1,1
+GO:0071065,CC,alpha9-beta1 integrin-vascular cell adhesion molecule-1 complex,1,0,1,1
+GO:0071159,CC,NF-kappaB complex,5,0,1,1
+GO:0071193,CC,Kv4.2-KChIP2 channel complex,2,0,1,1
+GO:0071196,CC,Kv4.3-KChIP1 channel complex,2,0,1,1
+GO:0071261,CC,Ssh1 translocon complex,1,0,1,1
+GO:0071439,CC,clathrin complex,8,0,1,1
+GO:0071513,CC,phosphopantothenoylcysteine decarboxylase complex,1,0,1,1
+GO:0071540,CC,"eukaryotic translation initiation factor 3 complex, eIF3e",2,0,1,1
+GO:0071546,CC,pi-body,10,0,1,1
+GO:0071561,CC,nucleus-vacuole junction,1,0,1,1
+GO:0071564,CC,npBAF complex,14,0,1,1
+GO:0071665,CC,gamma-catenin-TCF7L2 complex,1,0,1,1
+GO:0071682,CC,endocytic vesicle lumen,23,0,1,1
+GO:0071735,CC,IgG immunoglobulin complex,1,0,1,1
+GO:0071745,CC,IgA immunoglobulin complex,2,0,1,1
+GO:0071746,CC,"IgA immunoglobulin complex, circulating",2,0,1,1
+GO:0071748,CC,monomeric IgA immunoglobulin complex,1,0,1,1
+GO:0071749,CC,polymeric IgA immunoglobulin complex,2,0,1,1
+GO:0071750,CC,dimeric IgA immunoglobulin complex,1,0,1,1
+GO:0071751,CC,secretory IgA immunoglobulin complex,2,0,1,1
+GO:0071752,CC,secretory dimeric IgA immunoglobulin complex,1,0,1,1
+GO:0071754,CC,"IgM immunoglobulin complex, circulating",1,0,1,1
+GO:0071756,CC,pentameric IgM immunoglobulin complex,1,0,1,1
+GO:0071782,CC,endoplasmic reticulum tubular network,29,0,1,1
+GO:0071817,CC,MMXD complex,4,0,1,1
+GO:0071819,CC,DUBm complex,2,0,1,1
+GO:0071821,CC,FANCM-MHF complex,3,0,1,1
+GO:0071914,CC,prominosome,2,0,1,1
+GO:0071920,CC,cleavage body,1,0,1,1
+GO:0071953,CC,elastic fiber,5,0,1,1
+GO:0071986,CC,Ragulator complex,6,0,1,1
+GO:0072357,CC,PTW/PP1 phosphatase complex,7,0,1,1
+GO:0072487,CC,MSL complex,4,0,1,1
+GO:0072536,CC,interleukin-23 receptor complex,4,0,1,1
+GO:0072546,CC,EMC complex,9,0,1,1
+GO:0072557,CC,IPAF inflammasome complex,4,0,1,1
+GO:0072562,CC,blood microparticle,108,0,1,1
+GO:0072563,CC,endothelial microparticle,2,0,1,1
+GO:0072589,CC,box H/ACA scaRNP complex,3,0,1,1
+GO:0072669,CC,tRNA-splicing ligase complex,8,0,1,1
+GO:0072686,CC,mitotic spindle,174,0,1,1
+GO:0072687,CC,meiotic spindle,16,0,1,1
+GO:0089701,CC,U2AF complex,4,0,1,1
+GO:0090443,CC,FAR/SIN/STRIPAK complex,16,0,1,1
+GO:0090533,CC,cation-transporting ATPase complex,44,0,1,1
+GO:0090536,CC,NoRC complex,2,0,1,1
+GO:0090543,CC,Flemming body,32,0,1,1
+GO:0090571,CC,RNA polymerase II transcription repressor complex,15,0,1,1
+GO:0090575,CC,RNA polymerase II transcription regulator complex,235,0,1,1
+GO:0090619,CC,meiotic spindle pole,2,0,1,1
+GO:0090636,CC,outer dense plaque of desmosome,1,0,1,1
+GO:0090637,CC,inner dense plaque of desmosome,1,0,1,1
+GO:0090651,CC,apical cytoplasm,3,0,1,1
+GO:0090658,CC,cone matrix sheath,1,0,1,1
+GO:0090694,CC,Scc2-Scc4 cohesin loading complex,2,0,1,1
+GO:0090725,CC,peripheral region of growth cone,2,0,1,1
+GO:0090734,CC,site of DNA damage,126,0,1,1
+GO:0097014,CC,ciliary plasm,180,0,1,1
+GO:0097058,CC,CRLF-CLCF1 complex,2,0,1,1
+GO:0097060,CC,synaptic membrane,427,0,1,1
+GO:0097121,CC,cyclin A1-CDK1 complex,2,0,1,1
+GO:0097122,CC,cyclin A2-CDK1 complex,2,0,1,1
+GO:0097124,CC,cyclin A2-CDK2 complex,3,0,1,1
+GO:0097129,CC,cyclin D2-CDK4 complex,3,0,1,1
+GO:0097130,CC,cyclin D3-CDK4 complex,2,0,1,1
+GO:0097132,CC,cyclin D2-CDK6 complex,1,0,1,1
+GO:0097133,CC,cyclin D3-CDK6 complex,2,0,1,1
+GO:0097135,CC,cyclin E2-CDK2 complex,2,0,1,1
+GO:0097136,CC,Bcl-2 family protein complex,10,0,1,1
+GO:0097149,CC,centralspindlin complex,3,0,1,1
+GO:0097180,CC,serine protease inhibitor complex,6,0,1,1
+GO:0097181,CC,protein C inhibitor-coagulation factor V complex,1,0,1,1
+GO:0097182,CC,protein C inhibitor-coagulation factor Xa complex,1,0,1,1
+GO:0097183,CC,protein C inhibitor-coagulation factor XI complex,1,0,1,1
+GO:0097208,CC,alveolar lamellar body,8,0,1,1
+GO:0097226,CC,sperm mitochondrial sheath,6,0,1,1
+GO:0097227,CC,sperm annulus,6,0,1,1
+GO:0097233,CC,alveolar lamellar body membrane,3,0,1,1
+GO:0097234,CC,epidermal lamellar body membrane,1,0,1,1
+GO:0097255,CC,R2TP complex,5,0,1,1
+GO:0097268,CC,cytoophidium,2,0,1,1
+GO:0097342,CC,ripoptosome,6,0,1,1
+GO:0097386,CC,glial cell projection,39,0,1,1
+GO:0097409,CC,glial cytoplasmic inclusion,1,0,1,1
+GO:0097414,CC,classical Lewy body,1,0,1,1
+GO:0097422,CC,tubular endosome,5,0,1,1
+GO:0097431,CC,mitotic spindle pole,36,0,1,1
+GO:0097433,CC,dense body,5,0,1,1
+GO:0097441,CC,basal dendrite,6,0,1,1
+GO:0097442,CC,CA3 pyramidal cell dendrite,2,0,1,1
+GO:0097443,CC,sorting endosome,6,0,1,1
+GO:0097444,CC,spine apparatus,4,0,1,1
+GO:0097449,CC,astrocyte projection,21,0,1,1
+GO:0097450,CC,astrocyte end-foot,11,0,1,1
+GO:0097451,CC,glial limiting end-foot,3,0,1,1
+GO:0097452,CC,GAIT complex,4,0,1,1
+GO:0097453,CC,mesaxon,2,0,1,1
+GO:0097457,CC,hippocampal mossy fiber,6,0,1,1
+GO:0097462,CC,Lewy neurite,1,0,1,1
+GO:0097470,CC,ribbon synapse,15,0,1,1
+GO:0097471,CC,mossy fiber rosette,1,0,1,1
+GO:0097486,CC,multivesicular body lumen,5,0,1,1
+GO:0097487,CC,"multivesicular body, internal vesicle",6,0,1,1
+GO:0097489,CC,"multivesicular body, internal vesicle lumen",1,0,1,1
+GO:0097512,CC,cardiac myofibril,6,0,1,1
+GO:0097517,CC,contractile actin filament bundle,83,0,1,1
+GO:0097519,CC,DNA recombinase complex,2,0,1,1
+GO:0097526,CC,spliceosomal tri-snRNP complex,36,0,1,1
+GO:0097539,CC,ciliary transition fiber,8,0,1,1
+GO:0097541,CC,axonemal basal plate,1,0,1,1
+GO:0097543,CC,ciliary inversin compartment,3,0,1,1
+GO:0097545,CC,axonemal doublet microtubule,44,0,1,1
+GO:0097550,CC,transcription preinitiation complex,13,0,1,1
+GO:0097632,CC,extrinsic component of phagophore assembly site membrane,1,0,1,1
+GO:0097649,CC,A axonemal microtubule,40,0,1,1
+GO:0097729,CC,9+2 motile cilium,209,0,1,1
+GO:0097730,CC,non-motile cilium,156,0,1,1
+GO:0097731,CC,9+0 non-motile cilium,123,0,1,1
+GO:0097732,CC,9+2 non-motile cilium,9,0,1,1
+GO:0097733,CC,photoreceptor cell cilium,111,0,1,1
+GO:0098552,CC,side of membrane,688,0,1,1
+GO:0098553,CC,lumenal side of endoplasmic reticulum membrane,32,0,1,1
+GO:0098554,CC,cytoplasmic side of endoplasmic reticulum membrane,22,0,1,1
+GO:0098556,CC,cytoplasmic side of rough endoplasmic reticulum membrane,6,0,1,1
+GO:0098559,CC,cytoplasmic side of early endosome membrane,4,0,1,1
+GO:0098574,CC,cytoplasmic side of lysosomal membrane,12,0,1,1
+GO:0098592,CC,cytoplasmic side of apical plasma membrane,3,0,1,1
+GO:0098594,CC,mucin granule,2,0,1,1
+GO:0098595,CC,perivitelline space,1,0,1,1
+GO:0098635,CC,protein complex involved in cell-cell adhesion,6,0,1,1
+GO:0098637,CC,protein complex involved in cell-matrix adhesion,17,0,1,1
+GO:0098643,CC,banded collagen fibril,12,0,1,1
+GO:0098646,CC,collagen sheet,2,0,1,1
+GO:0098648,CC,collagen anchoring fibril,1,0,1,1
+GO:0098652,CC,collagen type VII anchoring fibril,1,0,1,1
+GO:0098654,CC,CENP-A recruiting complex,1,0,1,1
+GO:0098674,CC,extrinsic component of neuronal dense core vesicle membrane,1,0,1,1
+GO:0098684,CC,photoreceptor ribbon synapse,9,0,1,1
+GO:0098687,CC,chromosomal region,382,0,1,1
+GO:0098691,CC,dopaminergic synapse,15,0,1,1
+GO:0098791,CC,Golgi apparatus subcompartment,354,0,1,1
+GO:0098793,CC,presynapse,612,0,1,1
+GO:0098794,CC,postsynapse,742,0,1,1
+GO:0098796,CC,membrane protein complex,1180,0,1,1
+GO:0098797,CC,plasma membrane protein complex,575,0,1,1
+GO:0098798,CC,mitochondrial protein-containing complex,169,0,1,1
+GO:0098800,CC,inner mitochondrial membrane protein complex,45,0,1,1
+GO:0098803,CC,respiratory chain complex,91,0,1,1
+GO:0098826,CC,endoplasmic reticulum tubular network membrane,5,0,1,1
+GO:0098827,CC,endoplasmic reticulum subcompartment,1150,0,1,1
+GO:0098830,CC,presynaptic endosome,8,0,1,1
+GO:0098831,CC,presynaptic active zone cytoplasmic component,18,0,1,1
+GO:0098833,CC,presynaptic endocytic zone,8,0,1,1
+GO:0098839,CC,postsynaptic density membrane,120,0,1,1
+GO:0098845,CC,postsynaptic endosome,23,0,1,1
+GO:0098852,CC,lytic vacuole membrane,419,0,1,1
+GO:0098855,CC,HCN channel complex,4,0,1,1
+GO:0098858,CC,actin-based cell projection,224,0,1,1
+GO:0098878,CC,neurotransmitter receptor complex,41,0,1,1
+GO:0098890,CC,extrinsic component of postsynaptic membrane,11,0,1,1
+GO:0098895,CC,postsynaptic endosome membrane,7,0,1,1
+GO:0098898,CC,dense core granule lumen,5,0,1,1
+GO:0098922,CC,extrinsic component of dense core granule membrane,1,0,1,1
+GO:0098954,CC,presynaptic endosome membrane,1,0,1,1
+GO:0098966,CC,perisynaptic extracellular matrix,11,0,1,1
+GO:0098978,CC,glutamatergic synapse,552,0,1,1
+GO:0098982,CC,GABA-ergic synapse,97,0,1,1
+GO:0098984,CC,neuron to neuron synapse,391,0,1,1
+GO:0098992,CC,neuronal dense core vesicle,29,0,1,1
+GO:0099013,CC,neuronal dense core vesicle lumen,5,0,1,1
+GO:0099020,CC,perinuclear endoplasmic reticulum lumen,1,0,1,1
+GO:0099073,CC,mitochondrion-derived vesicle,3,0,1,1
+GO:0099092,CC,"postsynaptic density, intracellular component",19,0,1,1
+GO:0099115,CC,"chromosome, subtelomeric region",1,0,1,1
+GO:0099128,CC,mitochondrial [2Fe-2S] assembly complex,5,0,1,1
+GO:0099154,CC,serotonergic synapse,2,0,1,1
+GO:0099160,CC,postsynaptic intermediate filament cytoskeleton,4,0,1,1
+GO:0099189,CC,postsynaptic spectrin-associated cytoskeleton,1,0,1,1
+GO:0099192,CC,cerebellar Golgi cell to granule cell synapse,1,0,1,1
+GO:0099503,CC,secretory vesicle,1046,0,1,1
+GO:0099512,CC,supramolecular fiber,991,0,1,1
+GO:0099535,CC,synapse-associated extracellular matrix,12,0,1,1
+GO:0099568,CC,cytoplasmic region,297,0,1,1
+GO:0099569,CC,presynaptic cytoskeleton,5,0,1,1
+GO:0099571,CC,postsynaptic cytoskeleton,14,0,1,1
+GO:0099573,CC,glutamatergic postsynaptic density,1,0,1,1
+GO:0099631,CC,postsynaptic endocytic zone cytoplasmic component,2,0,1,1
+GO:0099738,CC,cell cortex region,36,0,1,1
+GO:0101002,CC,ficolin-1-rich granule,180,0,1,1
+GO:0101004,CC,cytolytic granule membrane,4,0,1,1
+GO:0101019,CC,nucleolar exosome (RNase complex),10,0,1,1
+GO:0106083,CC,nuclear membrane protein complex,11,0,1,1
+GO:0106094,CC,nuclear membrane microtubule tethering complex,11,0,1,1
+GO:0106139,CC,symbiont cell surface,4,0,1,1
+GO:0106143,CC,tRNA (m7G46) methyltransferase complex,2,0,1,1
+GO:0110142,CC,ubiquinone biosynthesis complex,6,0,1,1
+GO:0110158,CC,calpain complex,4,0,1,1
+GO:0120001,CC,apical plasma membrane urothelial plaque,3,0,1,1
+GO:0120025,CC,plasma membrane bounded cell projection,2187,0,1,1
+GO:0120044,CC,stereocilium base,8,0,1,1
+GO:0120098,CC,procentriole,3,0,1,1
+GO:0120103,CC,centriolar subdistal appendage,9,0,1,1
+GO:0120111,CC,neuron projection cytoplasm,83,0,1,1
+GO:0120114,CC,Sm-like protein family complex,87,0,1,1
+GO:0120134,CC,proximal portion of axoneme,1,0,1,1
+GO:0120135,CC,distal portion of axoneme,1,0,1,1
+GO:0120216,CC,matrilin complex,4,0,1,1
+GO:0120219,CC,subapical part of cell,2,0,1,1
+GO:0120228,CC,outer dynein arm docking complex,3,0,1,1
+GO:0120234,CC,stereocilium coat,1,0,1,1
+GO:0120249,CC,lateral wall of outer hair cell,1,0,1,1
+GO:0120259,CC,7SK snRNP,3,0,1,1
+GO:0120330,CC,rixosome complex,1,0,1,1
+GO:0120333,CC,radial spoke 1,3,0,1,1
+GO:0120334,CC,radial spoke 2,1,0,1,1
+GO:0120335,CC,radial spoke 3,3,0,1,1
+GO:0120336,CC,radial spoke head 1,3,0,1,1
+GO:0120337,CC,radial spoke head 2,1,0,1,1
+GO:0120338,CC,radial spoke head 3,3,0,1,1
+GO:0120508,CC,GDP-mannose pyrophosphorylase complex,2,0,1,1
+GO:0140007,CC,KICSTOR complex,4,0,1,1
+GO:0140092,CC,bBAF complex,10,0,1,1
+GO:0140240,CC,perforant pathway to dendrate granule cell synapse,2,0,1,1
+GO:0140268,CC,endoplasmic reticulum-plasma membrane contact site,12,0,1,1
+GO:0140494,CC,migrasome,5,0,1,1
+GO:0140535,CC,intracellular protein-containing complex,876,0,1,1
+GO:0140552,CC,TEAD-YAP complex,3,0,1,1
+GO:0140634,CC,CARD8 inflammasome complex,1,0,1,1
+GO:0150001,CC,primary dendrite,2,0,1,1
+GO:0150002,CC,distal dendrite,2,0,1,1
+GO:0150005,CC,enzyme activator complex,14,0,1,1
+GO:0150053,CC,cerebellar climbing fiber to Purkinje cell synapse,8,0,1,1
+GO:0150058,CC,amylin receptor complex 3,2,0,1,1
+GO:0160074,CC,non-canonical inflammasome complex,1,0,1,1
+GO:0160110,CC,axonemal microtubule doublet inner sheath,41,0,1,1
+GO:0160157,CC,branched-chain alpha-ketoacid dehydrogenase complex,4,0,1,1
+GO:0170014,CC,ankyrin-1 complex,7,0,1,1
+GO:0170049,CC,box C/D RNP complex,6,0,1,1
+GO:0180019,CC,Knl1/Spc105 complex,2,0,1,1
+GO:0180022,CC,RQC-trigger complex,1,0,1,1
+GO:1902493,CC,acetyltransferase complex,93,0,1,1
+GO:1902494,CC,catalytic complex,1642,0,1,1
+GO:1902554,CC,serine/threonine protein kinase complex,127,0,1,1
+GO:1902555,CC,endoribonuclease complex,32,0,1,1
+GO:1902562,CC,H4 histone acetyltransferase complex,37,0,1,1
+GO:1902687,CC,glucosidase complex,2,0,1,1
+GO:1902711,CC,GABA-A receptor complex,16,0,1,1
+GO:1902737,CC,dendritic filopodium,2,0,1,1
+GO:1902912,CC,pyruvate kinase complex,1,0,1,1
+GO:1903143,CC,adrenomedullin receptor complex,3,0,1,1
+GO:1903293,CC,phosphatase complex,52,0,1,1
+GO:1903349,CC,omegasome membrane,4,0,1,1
+GO:1903440,CC,amylin receptor complex,2,0,1,1
+GO:1903503,CC,ATPase inhibitor complex,3,0,1,1
+GO:1903767,CC,sweet taste receptor complex,2,0,1,1
+GO:1903768,CC,taste receptor complex,2,0,1,1
+GO:1903958,CC,nitric-oxide synthase complex,3,0,1,1
+GO:1904423,CC,dehydrodolichyl diphosphate synthase complex,2,0,1,1
+GO:1904724,CC,tertiary granule lumen,53,0,1,1
+GO:1904856,CC,cytolytic granule lumen,2,0,1,1
+GO:1905286,CC,serine-type peptidase complex,20,0,1,1
+GO:1905348,CC,endonuclease complex,37,0,1,1
+GO:1905360,CC,GTPase complex,38,0,1,1
+GO:1905379,CC,beta-N-acetylhexosaminidase complex,2,0,1,1
+GO:1905721,CC,mitotic spindle astral microtubule end,3,0,1,1
+GO:1990015,CC,ensheathing process,2,0,1,1
+GO:1990026,CC,hippocampal mossy fiber expansion,2,0,1,1
+GO:1990031,CC,pinceau fiber,1,0,1,1
+GO:1990037,CC,Lewy body core,3,0,1,1
+GO:1990038,CC,Lewy body corona,1,0,1,1
+GO:1990062,CC,RPAP3/R2TP/prefoldin-like complex,10,0,1,1
+GO:1990070,CC,TRAPPI protein complex,1,0,1,1
+GO:1990075,CC,periciliary membrane compartment,5,0,1,1
+GO:1990077,CC,primosome complex,2,0,1,1
+GO:1990140,CC,molybdopterin synthase complex,1,0,1,1
+GO:1990204,CC,oxidoreductase complex,126,0,1,1
+GO:1990221,CC,L-cysteine desulfurase complex,5,0,1,1
+GO:1990229,CC,iron-sulfur cluster assembly complex,17,0,1,1
+GO:1990265,CC,platelet-derived growth factor complex,2,0,1,1
+GO:1990298,CC,bub1-bub3 complex,1,0,1,1
+GO:1990316,CC,Atg1/ULK1 kinase complex,9,0,1,1
+GO:1990324,CC,collagen type XXVI trimer,1,0,1,1
+GO:1990332,CC,Ire1 complex,1,0,1,1
+GO:1990350,CC,glucose transporter complex,1,0,1,1
+GO:1990351,CC,transporter complex,480,0,1,1
+GO:1990391,CC,DNA repair complex,23,0,1,1
+GO:1990393,CC,3M complex,5,0,1,1
+GO:1990406,CC,CGRP receptor complex,2,0,1,1
+GO:1990425,CC,ryanodine receptor complex,2,0,1,1
+GO:1990427,CC,stereocilia tip-link density,2,0,1,1
+GO:1990452,CC,Parkin-FBXW7-Cul1 ubiquitin ligase complex,3,0,1,1
+GO:1990462,CC,omegasome,5,0,1,1
+GO:1990501,CC,exon-exon junction subcomplex mago-y14,3,0,1,1
+GO:1990512,CC,Cry-Per complex,2,0,1,1
+GO:1990513,CC,CLOCK-BMAL transcription complex,4,0,1,1
+GO:1990529,CC,glycosylphosphatidylinositol-mannosyltransferase I complex,1,0,1,1
+GO:1990565,CC,HSP90-CDC37 chaperone complex,2,0,1,1
+GO:1990589,CC,ATF4-CREB1 transcription factor complex,4,0,1,1
+GO:1990590,CC,ATF1-ATF4 transcription factor complex,2,0,1,1
+GO:1990604,CC,IRE1-TRAF2-ASK1 complex,4,0,1,1
+GO:1990620,CC,ANPR-A receptor complex,1,0,1,1
+GO:1990622,CC,CHOP-ATF3 complex,2,0,1,1
+GO:1990635,CC,proximal dendrite,7,0,1,1
+GO:1990660,CC,calprotectin complex,2,0,1,1
+GO:1990664,CC,Nkx-2.5 complex,1,0,1,1
+GO:1990666,CC,PCSK9-LDLR complex,2,0,1,1
+GO:1990667,CC,PCSK9-AnxA2 complex,2,0,1,1
+GO:1990674,CC,Golgi cis cisterna membrane,3,0,1,1
+GO:1990675,CC,Golgi medial cisterna membrane,1,0,1,1
+GO:1990676,CC,Golgi trans cisterna membrane,1,0,1,1
+GO:1990706,CC,MAD1 complex,1,0,1,1
+GO:1990716,CC,axonemal central apparatus,4,0,1,1
+GO:1990718,CC,axonemal central pair projection,1,0,1,1
+GO:1990722,CC,DAPK1-calmodulin complex,1,0,1,1
+GO:1990723,CC,cytoplasmic periphery of the nuclear pore complex,2,0,1,1
+GO:1990728,CC,mitotic spindle assembly checkpoint MAD1-MAD2 complex,2,0,1,1
+GO:1990742,CC,microvesicle,8,0,1,1
+GO:1990777,CC,lipoprotein particle,36,0,1,1
+GO:1990779,CC,glycoprotein Ib-IX-V complex,4,0,1,1
+GO:1990788,CC,GLI-SUFU complex,4,0,1,1
+GO:1990851,CC,Wnt-Frizzled-LRP5/6 complex,4,0,1,1
+GO:1990876,CC,cytoplasmic side of nuclear pore,1,0,1,1
+GO:1990907,CC,beta-catenin-TCF complex,13,0,1,1
+GO:1990917,CC,ooplasm,2,0,1,1
+GO:1990971,CC,EMILIN complex,2,0,1,1
+GO:1990972,CC,multimerin complex,2,0,1,1
+GO:0000123,CC,histone acetyltransferase complex,83,0,1,1
+GO:0000137,CC,Golgi cis cisterna,14,0,1,1
+GO:0000159,CC,protein phosphatase type 2A complex,17,0,1,1
+GO:0000176,CC,nuclear exosome (RNase complex),16,0,1,1
+GO:0000792,CC,heterochromatin,78,0,1,1
+GO:0000796,CC,condensin complex,8,0,1,1
+GO:0000835,CC,ER ubiquitin ligase complex,5,0,1,1
+GO:0001518,CC,voltage-gated sodium channel complex,15,0,1,1
+GO:0001535,CC,radial spoke head,5,0,1,1
+GO:0002144,CC,cytosolic tRNA wobble base thiouridylase complex,1,0,1,1
+GO:0005587,CC,collagen type IV trimer,4,0,1,1
+GO:0005610,CC,laminin-5 complex,3,0,1,1
+GO:0005640,CC,nuclear outer membrane,27,0,1,1
+GO:0005657,CC,replication fork,72,0,1,1
+GO:0005685,CC,U1 snRNP,18,0,1,1
+GO:0005691,CC,U6atac snRNP,2,0,1,1
+GO:0005713,CC,recombination nodule,2,0,1,1
+GO:0005730,CC,nucleolus,1278,0,1,1
+GO:0005736,CC,RNA polymerase I complex,13,0,1,1
+GO:0005789,CC,endoplasmic reticulum membrane,1145,0,1,1
+GO:0005912,CC,adherens junction,178,0,1,1
+GO:0005943,CC,"phosphatidylinositol 3-kinase complex, class IA",9,0,1,1
+GO:0005956,CC,protein kinase CK2 complex,4,0,1,1
+GO:0005969,CC,serine-pyruvate aminotransferase complex,1,0,1,1
+GO:0008290,CC,F-actin capping protein complex,8,0,1,1
+GO:0016012,CC,sarcoglycan complex,6,0,1,1
+GO:0016013,CC,syntrophin complex,3,0,1,1
+GO:0016235,CC,aggresome,33,0,1,1
+GO:0016591,CC,"RNA polymerase II, holoenzyme",66,0,1,1
+GO:0016604,CC,nuclear body,816,0,1,1
+GO:0030131,CC,clathrin adaptor complex,26,0,1,1
+GO:0030136,CC,clathrin-coated vesicle,207,0,1,1
+GO:0030424,CC,axon,627,0,1,1
+GO:0030426,CC,growth cone,157,0,1,1
+GO:0030485,CC,smooth muscle contractile fiber,3,0,1,1
+GO:0030672,CC,synaptic vesicle membrane,138,0,1,1
+GO:0030892,CC,mitotic cohesin complex,4,0,1,1
+GO:0030896,CC,checkpoint clamp complex,5,0,1,1
+GO:0030990,CC,intraciliary transport particle,24,0,1,1
+GO:0031093,CC,platelet alpha granule lumen,58,0,1,1
+GO:0031232,CC,extrinsic component of external side of plasma membrane,2,0,1,1
+GO:0031258,CC,lamellipodium membrane,22,0,1,1
+GO:0031422,CC,RecQ family helicase-topoisomerase III complex,4,0,1,1
+GO:0031430,CC,M band,27,0,1,1
+GO:0031528,CC,microvillus membrane,32,0,1,1
+GO:0031616,CC,spindle pole centrosome,12,0,1,1
+GO:0031673,CC,H zone,2,0,1,1
+GO:0031901,CC,early endosome membrane,185,0,1,1
+GO:0031984,CC,organelle subcompartment,1443,0,1,1
+GO:0032039,CC,integrator complex,17,0,1,1
+GO:0032589,CC,neuron projection membrane,58,0,1,1
+GO:0032998,CC,Fc-epsilon receptor I complex,3,0,1,1
+GO:0033186,CC,CAF-1 complex,3,0,1,1
+GO:0033202,CC,DNA helicase complex,4,0,1,1
+GO:0033263,CC,CORVET complex,7,0,1,1
+GO:0034359,CC,mature chylomicron,1,0,1,1
+GO:0034363,CC,intermediate-density lipoprotein particle,5,0,1,1
+GO:0034366,CC,spherical high-density lipoprotein particle,8,0,1,1
+GO:0034388,CC,Pwp2p-containing subcomplex of 90S preribosome,5,0,1,1
+GO:0034506,CC,"chromosome, centromeric core domain",16,0,1,1
+GO:0034668,CC,integrin alpha4-beta1 complex,3,0,1,1
+GO:0034681,CC,integrin alpha11-beta1 complex,2,0,1,1
+GO:0034774,CC,secretory granule lumen,304,0,1,1
+GO:0035060,CC,brahma complex,14,0,1,1
+GO:0036056,CC,filtration diaphragm,9,0,1,1
+GO:0036057,CC,slit diaphragm,9,0,1,1
+GO:0036464,CC,cytoplasmic ribonucleoprotein granule,246,0,1,1
+GO:0036488,CC,CHOP-C/EBP complex,3,0,1,1
+GO:0036501,CC,UFD1-NPL4 complex,2,0,1,1
+GO:0042175,CC,nuclear outer membrane-endoplasmic reticulum membrane network,1165,0,1,1
+GO:0042587,CC,glycogen granule,6,0,1,1
+GO:0042599,CC,lamellar body,18,0,1,1
+GO:0043159,CC,acrosomal matrix,3,0,1,1
+GO:0043293,CC,apoptosome,3,0,1,1
+GO:0043514,CC,interleukin-12 complex,2,0,1,1
+GO:0043596,CC,nuclear replication fork,39,0,1,1
+GO:0044297,CC,cell body,541,0,1,1
+GO:0044307,CC,dendritic branch,3,0,1,1
+GO:0044316,CC,cone cell pedicle,2,0,1,1
+GO:0044322,CC,endoplasmic reticulum quality control compartment,24,0,1,1
+GO:0045098,CC,type III intermediate filament,3,0,1,1
+GO:0045171,CC,intercellular bridge,90,0,1,1
+GO:0045275,CC,respiratory chain complex III,10,0,1,1
+GO:0046696,CC,lipopolysaccharide receptor complex,5,0,1,1
+GO:0060473,CC,cortical granule,6,0,1,1
+GO:0062023,CC,collagen-containing extracellular matrix,403,0,1,1
+GO:0062157,CC,mitochondrial ATP-gated potassium channel complex,2,0,1,1
+GO:0070110,CC,ciliary neurotrophic factor receptor complex,3,0,1,1
+GO:0070187,CC,shelterin complex,7,0,1,1
+GO:0070622,CC,UDP-N-acetylglucosamine-lysosomal-enzyme N-acetylglucosaminephosphotransferase complex,1,0,1,1
+GO:0070822,CC,Sin3-type complex,20,0,1,1
+GO:0070876,CC,SOSS complex,4,0,1,1
+GO:0071254,CC,cytoplasmic U snRNP body,1,0,1,1
+GO:0071256,CC,translocon complex,5,0,1,1
+GO:0071664,CC,catenin-TCF7L2 complex,4,0,1,1
+GO:0071753,CC,IgM immunoglobulin complex,3,0,1,1
+GO:0071818,CC,BAT3 complex,2,0,1,1
+GO:0090661,CC,box H/ACA telomerase RNP complex,4,0,1,1
+GO:0097038,CC,perinuclear endoplasmic reticulum,20,0,1,1
+GO:0097123,CC,cyclin A1-CDK2 complex,2,0,1,1
+GO:0097144,CC,BAX complex,1,0,1,1
+GO:0097575,CC,lateral cell cortex,2,0,1,1
+GO:0097651,CC,"phosphatidylinositol 3-kinase complex, class I",9,0,1,1
+GO:0098560,CC,cytoplasmic side of late endosome membrane,2,0,1,1
+GO:0098590,CC,plasma membrane region,1272,0,1,1
+GO:0098651,CC,basement membrane collagen trimer,6,0,1,1
+GO:0098665,CC,serotonin receptor complex,5,0,1,1
+GO:0098666,CC,G protein-coupled serotonin receptor complex,3,0,1,1
+GO:0098685,CC,Schaffer collateral - CA1 synapse,94,0,1,1
+GO:0098799,CC,outer mitochondrial membrane protein complex,21,0,1,1
+GO:0098875,CC,epididymosome,1,0,1,1
+GO:0098983,CC,"symmetric, GABA-ergic, inhibitory synapse",1,0,1,1
+GO:0099053,CC,activating signal cointegrator 1 complex,3,0,1,1
+GO:0099164,CC,postsynaptic specialization membrane of symmetric synapse,1,0,1,1
+GO:0099501,CC,exocytic vesicle membrane,138,0,1,1
+GO:0099544,CC,perisynaptic space,2,0,1,1
+GO:0099634,CC,postsynaptic specialization membrane,150,0,1,1
+GO:0106068,CC,SUMO ligase complex,13,0,1,1
+GO:0110016,CC,B-WICH complex,8,0,1,1
+GO:0110078,CC,TTT Hsp90 cochaperone complex,3,0,1,1
+GO:0120003,CC,hinge region between urothelial plaques of apical plasma membrane,1,0,1,1
+GO:0120157,CC,PAR polarity complex,6,0,1,1
+GO:0140225,CC,DNA topoisomerase III-beta-TDRD3 complex,2,0,1,1
+GO:0140596,CC,TOM complex,7,0,1,1
+GO:0150056,CC,amylin receptor complex 1,1,0,1,1
+GO:0150057,CC,amylin receptor complex 2,1,0,1,1
+GO:0160111,CC,axonemal A tubule inner sheath,26,0,1,1
+GO:1902500,CC,vacuolar HOPS complex,2,0,1,1
+GO:1902501,CC,lysosomal HOPS complex,2,0,1,1
+GO:1902911,CC,protein kinase complex,140,0,1,1
+GO:1903754,CC,cortical microtubule plus-end,2,0,1,1
+GO:1904090,CC,peptidase inhibitor complex,11,0,1,1
+GO:1904511,CC,cytoplasmic microtubule plus-end,2,0,1,1
+GO:1904602,CC,serotonin-activated cation-selective channel complex,5,0,1,1
+GO:1905368,CC,peptidase complex,124,0,1,1
+GO:1990005,CC,granular vesicle,1,0,1,1
+GO:1990023,CC,mitotic spindle midzone,13,0,1,1
+GO:1990072,CC,TRAPPIII protein complex,11,0,1,1
+GO:1990130,CC,GATOR1 complex,5,0,1,1
+GO:1990533,CC,Dom34-Hbs1 complex,2,0,1,1
+GO:1990647,CC,C/EBP complex,2,0,1,1
+GO:1990726,CC,Lsm1-7-Pat1 complex,5,0,1,1
+GO:1990879,CC,CST complex,3,0,1,1
+GO:0000109,CC,nucleotide-excision repair complex,11,0,1,1
+GO:0000111,CC,nucleotide-excision repair factor 2 complex,1,0,1,1
+GO:0000112,CC,nucleotide-excision repair factor 3 complex,1,0,1,1
+GO:0000178,CC,exosome (RNase complex),23,0,1,1
+GO:0000308,CC,cytoplasmic cyclin-dependent protein kinase holoenzyme complex,2,0,1,1
+GO:0000313,CC,organellar ribosome,88,0,1,1
+GO:0000333,CC,telomerase catalytic core complex,2,0,1,1
+GO:0000782,CC,telomere cap complex,13,0,1,1
+GO:0000783,CC,nuclear telomere cap complex,13,0,1,1
+GO:0000795,CC,synaptonemal complex,33,0,1,1
+GO:0000812,CC,Swr1 complex,13,0,1,1
+GO:0000836,CC,Hrd1p ubiquitin ligase complex,4,0,1,1
+GO:0000932,CC,P-body,99,0,1,1
+GO:0000940,CC,outer kinetochore,20,0,1,1
+GO:0001669,CC,acrosomal vesicle,143,0,1,1
+GO:0001772,CC,immunological synapse,48,0,1,1
+GO:0002081,CC,outer acrosomal membrane,4,0,1,1
+GO:0005581,CC,collagen trimer,83,0,1,1
+GO:0005589,CC,collagen type VI trimer,2,0,1,1
+GO:0005602,CC,complement component C1 complex,3,0,1,1
+GO:0005606,CC,laminin-1 complex,3,0,1,1
+GO:0005641,CC,nuclear envelope lumen,11,0,1,1
+GO:0005674,CC,transcription factor TFIIF complex,2,0,1,1
+GO:0005682,CC,U5 snRNP,21,0,1,1
+GO:0005731,CC,nucleolus organizer region,1,0,1,1
+GO:0005761,CC,mitochondrial ribosome,88,0,1,1
+GO:0005776,CC,autophagosome,111,0,1,1
+GO:0005778,CC,peroxisomal membrane,62,0,1,1
+GO:0005782,CC,peroxisomal matrix,52,0,1,1
+GO:0005793,CC,endoplasmic reticulum-Golgi intermediate compartment,125,0,1,1
+GO:0005826,CC,actomyosin contractile ring,4,0,1,1
+GO:0005834,CC,heterotrimeric G-protein complex,33,0,1,1
+GO:0005838,CC,proteasome regulatory particle,20,0,1,1
+GO:0005848,CC,mRNA cleavage stimulating factor complex,2,0,1,1
+GO:0005862,CC,muscle thin filament tropomyosin,4,0,1,1
+GO:0005882,CC,intermediate filament,189,0,1,1
+GO:0005895,CC,interleukin-5 receptor complex,1,0,1,1
+GO:0005900,CC,oncostatin-M receptor complex,2,0,1,1
+GO:0005930,CC,axoneme,179,0,1,1
+GO:0005965,CC,protein farnesyltransferase complex,2,0,1,1
+GO:0008180,CC,COP9 signalosome,34,0,1,1
+GO:0008305,CC,integrin complex,30,0,1,1
+GO:0012507,CC,ER to Golgi transport vesicle membrane,59,0,1,1
+GO:0016010,CC,dystrophin-associated glycoprotein complex,17,0,1,1
+GO:0016328,CC,lateral plasma membrane,66,0,1,1
+GO:0017059,CC,serine palmitoyltransferase complex,8,0,1,1
+GO:0017071,CC,intracellular cyclic nucleotide activated cation channel complex,5,0,1,1
+GO:0017119,CC,Golgi transport complex,10,0,1,1
+GO:0019774,CC,"proteasome core complex, beta-subunit complex",11,0,1,1
+GO:0019814,CC,immunoglobulin complex,11,0,1,1
+GO:0030055,CC,cell-substrate junction,415,0,1,1
+GO:0030123,CC,AP-3 adaptor complex,11,0,1,1
+GO:0030662,CC,coated vesicle membrane,193,0,1,1
+GO:0030665,CC,clathrin-coated vesicle membrane,128,0,1,1
+GO:0030874,CC,nucleolar chromatin,1,0,1,1
+GO:0030891,CC,VCB complex,3,0,1,1
+GO:0030893,CC,meiotic cohesin complex,6,0,1,1
+GO:0031074,CC,nucleocytoplasmic transport complex,12,0,1,1
+GO:0031205,CC,endoplasmic reticulum Sec complex,2,0,1,1
+GO:0031253,CC,cell projection membrane,344,0,1,1
+GO:0031380,CC,nuclear RNA-directed RNA polymerase complex,2,0,1,1
+GO:0031415,CC,NatA complex,4,0,1,1
+GO:0031477,CC,myosin VII complex,1,0,1,1
+GO:0031499,CC,TRAMP complex,5,0,1,1
+GO:0031511,CC,Mis6-Sim4 complex,1,0,1,1
+GO:0031592,CC,centrosomal corona,1,0,1,1
+GO:0031903,CC,microbody membrane,62,0,1,1
+GO:0031907,CC,microbody lumen,52,0,1,1
+GO:0032021,CC,NELF complex,4,0,1,1
+GO:0032059,CC,bleb,9,0,1,1
+GO:0032279,CC,asymmetric synapse,355,0,1,1
+GO:0032302,CC,MutSbeta complex,2,0,1,1
+GO:0032389,CC,MutLalpha complex,3,0,1,1
+GO:0032588,CC,trans-Golgi network membrane,107,0,1,1
+GO:0032839,CC,dendrite cytoplasm,25,0,1,1
+GO:0033106,CC,cis-Golgi network membrane,11,0,1,1
+GO:0033162,CC,melanosome membrane,21,0,1,1
+GO:0033176,CC,proton-transporting V-type ATPase complex,25,0,1,1
+GO:0033276,CC,transcription factor TFTC complex,17,0,1,1
+GO:0034665,CC,integrin alpha1-beta1 complex,2,0,1,1
+GO:0034674,CC,integrin alpha5-beta1 complex,2,0,1,1
+GO:0034682,CC,integrin alphav-beta1 complex,2,0,1,1
+GO:0034687,CC,integrin alphaL-beta2 complex,2,0,1,1
+GO:0035189,CC,Rb-E2F complex,4,0,1,1
+GO:0035658,CC,Mon1-Ccz1 complex,4,0,1,1
+GO:0036020,CC,endolysosome membrane,16,0,1,1
+GO:0036186,CC,early phagosome membrane,3,0,1,1
+GO:0036477,CC,somatodendritic compartment,817,0,1,1
+GO:0038143,CC,ERBB3:ERBB2 complex,2,0,1,1
+GO:0043190,CC,ATP-binding cassette (ABC) transporter complex,6,0,1,1
+GO:0043195,CC,terminal bouton,44,0,1,1
+GO:0043202,CC,lysosomal lumen,92,0,1,1
+GO:0043240,CC,Fanconi anaemia nuclear complex,11,0,1,1
+GO:0043291,CC,RAVE complex,3,0,1,1
+GO:0043601,CC,nuclear replisome,20,0,1,1
+GO:0044295,CC,axonal growth cone,28,0,1,1
+GO:0044300,CC,cerebellar mossy fiber,7,0,1,1
+GO:0045009,CC,chitosome,21,0,1,1
+GO:0045242,CC,isocitrate dehydrogenase complex (NAD+),2,0,1,1
+GO:0046691,CC,intracellular canaliculus,3,0,1,1
+GO:0046695,CC,SLIK (SAGA-like) complex,2,0,1,1
+GO:0048179,CC,activin receptor complex,6,0,1,1
+GO:0062073,CC,histone mRNA stem-loop binding complex,2,0,1,1
+GO:0062167,CC,complement component C1q complex,3,0,1,1
+GO:0070288,CC,ferritin complex,2,0,1,1
+GO:0070938,CC,contractile ring,11,0,1,1
+GO:0071011,CC,precatalytic spliceosome,49,0,1,1
+GO:0071141,CC,SMAD protein complex,9,0,1,1
+GO:0071144,CC,heteromeric SMAD protein complex,8,0,1,1
+GO:0071598,CC,neuronal ribonucleoprotein granule,3,0,1,1
+GO:0071755,CC,IgM B cell receptor complex,2,0,1,1
+GO:0080008,CC,Cul4-RING E3 ubiquitin ligase complex,33,0,1,1
+GO:0090741,CC,pigment granule membrane,21,0,1,1
+GO:0097013,CC,phagocytic vesicle lumen,5,0,1,1
+GO:0097131,CC,cyclin D1-CDK6 complex,2,0,1,1
+GO:0097225,CC,sperm midpiece,55,0,1,1
+GO:0097228,CC,sperm principal piece,32,0,1,1
+GO:0097440,CC,apical dendrite,16,0,1,1
+GO:0097504,CC,Gemini of coiled bodies,11,0,1,1
+GO:0098647,CC,collagen beaded filament,2,0,1,1
+GO:0098688,CC,parallel fiber to Purkinje cell synapse,23,0,1,1
+GO:0098843,CC,postsynaptic endocytic zone,11,0,1,1
+GO:0098871,CC,postsynaptic actin cytoskeleton,9,0,1,1
+GO:0099080,CC,supramolecular complex,1350,0,1,1
+GO:0099086,CC,synaptonemal structure,33,0,1,1
+GO:0099182,CC,presynaptic intermediate filament cytoskeleton,2,0,1,1
+GO:0099243,CC,extrinsic component of synaptic membrane,18,0,1,1
+GO:0099400,CC,caveola neck,1,0,1,1
+GO:0099513,CC,polymeric cytoskeletal fiber,751,0,1,1
+GO:0099524,CC,postsynaptic cytosol,23,0,1,1
+GO:0101003,CC,ficolin-1-rich granule membrane,59,0,1,1
+GO:0106333,CC,subcortical maternal complex,4,0,1,1
+GO:0120099,CC,procentriole replication complex,6,0,1,1
+GO:0140288,CC,GBAF complex,14,0,1,1
+GO:0140738,CC,NLRP6 inflammasome complex,2,0,1,1
+GO:0160112,CC,axonemal B tubule inner sheath,13,0,1,1
+GO:1901588,CC,dendritic microtubule,3,0,1,1
+GO:1902636,CC,kinociliary basal body,3,0,1,1
+GO:1902712,CC,G protein-coupled GABA receptor complex,2,0,1,1
+GO:1903439,CC,calcitonin family receptor complex,5,0,1,1
+GO:1905202,CC,methylcrotonoyl-CoA carboxylase complex,2,0,1,1
+GO:1990131,CC,Gtr1-Gtr2 GTPase complex,3,0,1,1
+GO:1990429,CC,peroxisomal importomer complex,3,0,1,1
+GO:1990435,CC,upper tip-link density,1,0,1,1
+GO:1990498,CC,mitotic spindle microtubule,15,0,1,1
+GO:1990696,CC,USH2 complex,4,0,1,1
+GO:1990711,CC,beta-catenin-ICAT complex,2,0,1,1
+GO:1990811,CC,MWP complex,1,0,1,1
+GO:1990877,CC,FNIP-folliculin RagC/D GAP,10,0,1,1
+GO:1990913,CC,sperm head plasma membrane,6,0,1,1
+GO:0005686,CC,U2 snRNP,24,0,1,1
+GO:0005890,CC,sodium:potassium-exchanging ATPase complex,11,0,1,1
+GO:0005892,CC,acetylcholine-gated channel complex,16,0,1,1
+GO:0005964,CC,phosphorylase kinase complex,3,0,1,1
+GO:0008074,CC,"guanylate cyclase complex, soluble",3,0,1,1
+GO:0031092,CC,platelet alpha granule membrane,16,0,1,1
+GO:0031379,CC,RNA-directed RNA polymerase complex,3,0,1,1
+GO:0031390,CC,Ctf18 RFC-like complex,8,0,1,1
+GO:0031970,CC,organelle envelope lumen,95,0,1,1
+GO:0033565,CC,ESCRT-0 complex,3,0,1,1
+GO:0034457,CC,Mpp10 complex,3,0,1,1
+GO:0070176,CC,DRM complex,1,0,1,1
+GO:0099091,CC,"postsynaptic specialization, intracellular component",23,0,1,1
+GO:0030981,CC,cortical microtubule cytoskeleton,5,0,1,1
+GO:0034705,CC,potassium channel complex,98,0,1,1
+GO:0045111,CC,intermediate filament cytoskeleton,224,0,1,1
+GO:0090724,CC,central region of growth cone,4,0,1,1

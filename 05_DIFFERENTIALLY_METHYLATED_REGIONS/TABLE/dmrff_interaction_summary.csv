@@ -1,0 +1,3 @@
+model,n,n_cpg_fdr05,n_cpgs_nominal,n_candidate_regions,n_tests,n_regions_fdr05,n_regions_bonferroni,n_regions_p1e3,min_region_p,min_region_q
+noSV,483,16,38304,4039,473649,1,0,880,2.54268436603844e-07,0.0401446635763247
+SVA,483,1,21895,1037,441708,0,0,181,5.71726062116048e-07,0.1045945860256

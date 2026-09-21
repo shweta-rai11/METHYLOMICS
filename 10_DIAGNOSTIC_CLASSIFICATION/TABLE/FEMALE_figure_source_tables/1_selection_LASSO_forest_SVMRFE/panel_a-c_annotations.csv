@@ -1,0 +1,4 @@
+panel,selector,printed_on_figure,log_lambda_min,deviance_at_min,n_nonzero_at_lambda_min,threshold_mean_gini,threshold_relative,n_kept,k_at_minimum,cv_error_at_minimum
+a,LASSO,min at -2.7 | 15 nonzero,-2.73008893155797,1.32484584639646,15,,,,,
+b,Random forest,256 kept,,,,0.198899503488996,0.0804035308613917,256,,
+c,SVM-RFE,min at 182 | error 0.17,,,,,,,182,0.171014492753623

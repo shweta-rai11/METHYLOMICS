@@ -1,0 +1,16 @@
+sex,power,mean_connectivity,power_used
+male,1,10500,FALSE
+male,2,6210,FALSE
+male,3,3980,FALSE
+male,4,2690,FALSE
+male,5,1900,FALSE
+male,6,1380,FALSE
+male,7,1030,FALSE
+male,8,780,FALSE
+male,9,600,FALSE
+male,10,468,FALSE
+male,12,292,FALSE
+male,14,187,FALSE
+male,16,122,FALSE
+male,18,81.5,FALSE
+male,20,55,TRUE

@@ -1,18 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # diagnostic_eval_helpers.R -- shared six-algorithm fit + train/internal-test/
-# external-test AUC evaluation, reused by the alternative male-panel
-# constructions in 10_DIAGNOSTIC_CLASSIFICATION (20_wgcna_eigengene_...,
-# 21_dmr_composite_..., 22_interaction_panel_...), which otherwise duplicate
-# ~150 near-identical lines from 05/07/16/17_*.R three times over. Sourced
-# after config.R, not standalone.
-#
-# fit_panel_algorithms() auto-selects the SAME per-feature-count convention
-# already established elsewhere in this chapter: a single-column X uses glm
-# for the "logreg" slot (glmnet needs >=2 predictor columns to regularise,
-# 07/17_diagnostic_perprobe_*.R), a multi-column X uses glmnet (05/16_*.R).
-# No behaviour introduced here is new; this only removes duplication.
-# =============================================================================
 suppressMessages({
   library(caret); library(pROC); library(randomForest); library(glmnet)
   library(kernlab); library(nnet); library(xgboost)
@@ -96,17 +83,6 @@ cluster_boot_ci <- function(probs, truth, fam_vec, family_ids, B = 2000) {
   c(lo = unname(quantile(boot_auc, 0.025)), hi = unname(quantile(boot_auc, 0.975)))
 }
 
-# Loads GSE42861's genome-wide GEO-submitted beta matrix (data/processed/
-# beta_raw.rds, 412492 probes x 689 samples -- NOT the panel-only
-# gse42861_internal_panel_celltype_adjusted.rds, which was deliberately
-# restricted to the 11-CpG union of the female+male majority-vote panels by
-# 02_process_internal_gse42861_frozen.R and therefore does not contain
-# WGCNA/DMR/interaction CpGs outside that panel), restricted to a given CpG
-# set and applying the SAME per-CpG granulocyte-fraction adjustment as
-# 03_celltype_adjust_internal.R (M ~ Neutro + Eosino, subtract fitted
-# component). Returns list(m_train, m_itest, y_train, y_itest, train_idx,
-# ph) where m_* are CpGs-in-columns M-value data.frames, matching this
-# stage's X_train/X_itest convention.
 load_internal_male_cpgset <- function(cpg_set) {
   b <- readRDS(F$beta_rds)
   pheno_ct <- as.data.table(readRDS(F$pheno_celltype_rds))
@@ -131,12 +107,6 @@ load_internal_male_cpgset <- function(cpg_set) {
   list(M_adj = M_adj, present = present, ph = ph, train_idx = train_idx)
 }
 
-# Female counterpart of load_internal_male_cpgset(), identical method
-# (genome-wide beta_raw.rds, sex == "F", same granulocyte-fraction
-# adjustment, F$split_female_rds for the train/internal-test fold). Added
-# for Pipeline 3 (Section 3.4.3c, the 16-CpG sex x RA interaction panel),
-# which -- unlike the male-only 22_interaction_panel_external_male.R this
-# mirrors -- needs a female stratum loader too.
 load_internal_female_cpgset <- function(cpg_set) {
   b <- readRDS(F$beta_rds)
   pheno_ct <- as.data.table(readRDS(F$pheno_celltype_rds))

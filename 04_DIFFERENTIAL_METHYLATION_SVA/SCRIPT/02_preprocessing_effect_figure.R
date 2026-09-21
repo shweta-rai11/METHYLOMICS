@@ -1,43 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 02_preprocessing_effect_figure.R -- preprocessing-summary figure for this
-# chapter, in the same 4-panel composite style as the transcriptomics sibling
-# chapter's fig_data_preprocessing_composite (A/B/C/D, 2x2, 10x9.5in @300dpi),
-# adapted to what preprocessing actually happens in THIS pipeline:
-#
-#   A) per-sex M-value boxplots, before vs after the SVA/covariate
-#      (age + smoking + cell-type + surrogate variables) adjustment fitted in
-#      04_DIFFERENTIAL_METHYLATION_SVA/SCRIPT/01_dmp_sva_sexstratified.R --
-#      the closest analogue this pipeline has to the transcriptomics chapter's
-#      "before/after normalization" boxplots, since GSE42861 is analysed on
-#      GEO's author-normalized beta values throughout (Section 3.3.1) and this
-#      project performs no independent normalization of its own.
-#   B) / C) PCA before vs after that same adjustment, one panel per sex
-#      (Female / Male), coloured by RA/Control group -- the analogue of the
-#      transcriptomics "PCA before/after ComBat" panel. There, PCA showed two
-#      pooled GEO series collapsing onto each other after cross-study batch
-#      correction; here there is only one series (GSE42861), so the pooled
-#      "Study" batch does not exist and PC1/PC2 instead reflect the same
-#      latent structure the surrogate variables were estimated to absorb.
-#      Kept as two panels, not one, because the SVA fit -- like every other
-#      analysis in this chapter -- is fitted independently per sex
-#      (Section 3.3.4), so a single pooled PCA would mix two different
-#      corrections into one picture.
-#   (No panel C-as-Venn: this chapter analyses a single GEO series, GSE42861,
-#   so there is no second dataset to intersect probes/genes against -- the
-#   transcriptomics Venn panel does not have an analogue here.)
-#   D) train/test split composition, by sex -- the analogue of the
-#      transcriptomics single 70:30 training/testing bar chart. Here the
-#      stratified split is drawn independently within each sex ahead of
-#      feature selection (09_FEATURE_SELECTION/SCRIPT/01,02), so it is shown
-#      as two sex-specific bars rather than one pooled bar.
-#
-# Inputs: data/processed/beta_raw.rds, pheno_celltype.rds (01/02), the
-# per-sex null-model residuals saved by 01_dmp_sva_sexstratified.R
-# (resid_female_sva.rds / resid_male_sva.rds), and the per-sex train/test
-# splits saved by 09_FEATURE_SELECTION (traintest_split_female/male.rds).
-# Run after both of those stages.
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({
   library(data.table); library(ggplot2); library(patchwork); library(cowplot); library(matrixStats)
@@ -62,6 +24,7 @@ stopifnot(identical(colnames(beta), pheno$gsm))
 
 keep_smoke <- !is.na(pheno$smoking) & !(pheno$smoking %in% c("", "na", "NA", "N/A", "n/a"))
 pheno <- pheno[keep_smoke]
+pheno <- pheno[gsm %in% train_gsms()]
 beta  <- beta[, pheno$gsm]
 pheno[, group := factor(group, levels = c("Control", "RA"))]
 
@@ -92,10 +55,6 @@ rm(M); gc()
 sex_lab <- c(F = "Female", M = "Male")
 
 ## ---- 2. panel A: per-sex, per-sample M-value boxplots, before vs after -----
-# Per-sample five-number summaries (not a full probe x sample melt, which at
-# 20,000 probes would be ~7-10M cells per stage): visually identical boxplots,
-# computed with matrixStats::colQuantiles for tractability on a shared 16GB
-# machine while 06_WGCNA runs concurrently.
 box_summary <- function(mat, stage, sx) {
   q <- matrixStats::colQuantiles(mat, probs = c(0, .25, .5, .75, 1))
   data.table(sample = colnames(mat), stage = stage, sex = sex_lab[[sx]],
@@ -167,11 +126,15 @@ mk_panel <- function(pc, title, xlim, ylim) {
   top + plot_spacer() + main + right + plot_layout(ncol = 2, widths = c(4, 1), heights = c(1, 4))
 }
 pad <- function(r) r + c(-1, 1) * diff(r) * 0.04
+pca_scores <- list()
 
 make_sex_pca <- function(sx) {
   log(sprintf("%s: PCA before/after (prcomp on 20,000 x %d)", sx, ncol(sex_data[[sx]]$before)))
   pc_before <- pcp(sex_data[[sx]]$before, sex_data[[sx]]$group)
   pc_after  <- pcp(sex_data[[sx]]$after,  sex_data[[sx]]$group)
+  pca_scores[[sx]] <<- rbindlist(lapply(list(before = pc_before, after = pc_after), function(pc)
+    data.table(sex = sex_lab[[sx]], gsm = rownames(pc$df), group = pc$df$group, PC1 = pc$df$PC1, PC2 = pc$df$PC2, var1 = pc$v1, var2 = pc$v2)),
+    idcol = "stage")
   xlim <- pad(range(c(pc_before$df$PC1, pc_after$df$PC1)))
   ylim <- pad(range(c(pc_before$df$PC2, pc_after$df$PC2)))
   (mk_panel(pc_before, sprintf("%s -- Before adjustment", sex_lab[[sx]]), xlim, ylim) |
@@ -180,6 +143,7 @@ make_sex_pca <- function(sx) {
 }
 panel_B <- make_sex_pca("F")
 panel_C <- make_sex_pca("M")
+fwrite(rbindlist(pca_scores), file.path(DIR$tab, "preprocessing_effect_pca_scores.csv"))
 ggsave(file.path(DIR$fig, "fig_preprocessing_pca_female.png"), panel_B, width = 7.1, height = 3.9, dpi = 300, bg = "white")
 ggsave(file.path(DIR$fig, "fig_preprocessing_pca_male.png"),   panel_C, width = 7.1, height = 3.9, dpi = 300, bg = "white")
 
@@ -211,10 +175,7 @@ panel_D <- ggplot(d, aes(xlab, pct, fill = fold)) +
   theme(panel.grid = element_blank(), axis.title = element_text(face = "bold"), legend.position = "bottom")
 ggsave(file.path(DIR$fig, "fig_traintest_split_bysex.png"), panel_D, width = 5.5, height = 5, dpi = 300, bg = "white")
 
-## ---- 5. composite: A / B / C / D stacked in one column, each row sized to
-## its own image's aspect ratio (avoids the blank-space padding that results
-## from forcing images of different aspect ratios into equal-height grid
-## cells, e.g. via a 2-column layout) --------------------------------------
+## ---- 5. composite: A / B / C / D stacked in one column -------------------
 panel_paths <- c(A = "fig_preprocessing_boxplot_bysex.png", B = "fig_preprocessing_pca_female.png",
                   C = "fig_preprocessing_pca_male.png",     D = "fig_traintest_split_bysex.png")
 panels <- lapply(panel_paths, function(f) {

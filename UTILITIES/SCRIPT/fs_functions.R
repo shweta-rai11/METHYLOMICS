@@ -1,16 +1,4 @@
-# =============================================================================
 # fs_functions.R -- shared feature-selection functions (LASSO, Random Forest,
-# SVM-RFE) used by 09_FEATURE_SELECTION/SCRIPT/01_feature_selection.R,
-# 03_nested_cv.R and 04_feature_selection_noMHC.R. Sourced after config.R.
-#
-# Selector definitions mirror the transcriptomics chapter (LASSO / RF /
-# SVM-RFE consensus): RF importance = MeanDecreaseGini above its mean,
-# SVM-RFE = linear-kernel recursive elimination ranked by squared weight
-# with the subset size chosen at minimum cross-validated error. LASSO keeps
-# this chapter's stability rule (selection frequency >= 50% over repeated
-# cross-validation at lambda.min) because a single cv.glmnet path on a few
-# dozen correlated CpGs is unstable at these sample sizes.
-# =============================================================================
 suppressMessages({ library(data.table); library(limma); library(glmnet); library(randomForest); library(e1071); library(caret) })
 
 CELLTYPES <- c("B", "NK", "CD4T", "CD8T", "Mono", "Neutro", "Eosino")
@@ -25,17 +13,14 @@ load_pheno_fs <- function() {
   ph
 }
 
-# samples x CpGs matrix of M-values residualised on age, smoking and six
-# cell-type fractions (largest fraction is the reference), as in every
-# earlier stage of this chapter
-build_feature_matrix <- function(beta, ph, cpgs) {
+build_feature_matrix <- function(beta, ph, cpgs, extra = NULL) {
   cpgs <- cpgs[cpgs %in% rownames(beta)]
   b <- beta[cpgs, ph$gsm, drop = FALSE]
   eps <- 1e-6; b <- pmin(pmax(b, eps), 1 - eps)
   M <- log2(b / (1 - b))
   ref_ct <- names(which.max(sapply(CELLTYPES, function(ct) mean(ph[[ct]]))))
   adj_ct <- setdiff(CELLTYPES, ref_ct)
-  mod0 <- model.matrix(as.formula(paste("~ age + smoking +", paste(adj_ct, collapse = " + "))), data = ph)
+  mod0 <- model.matrix(as.formula(paste("~ age + smoking +", paste(c(extra, adj_ct), collapse = " + "))), data = ph)
   fit0 <- limma::lmFit(M, mod0)
   X <- t(M - fit0$coefficients %*% t(mod0))
   stopifnot(identical(rownames(X), ph$gsm))
@@ -55,15 +40,6 @@ sel_lasso <- function(X, y, repeats = 100, freq_cut = 0.5, seed = 42, s = "lambd
 }
 
 # ---- Elastic net (alpha < 1): same repeated-CV selection-frequency rule as --
-# sel_lasso, but a mixed L1/L2 penalty. Pure LASSO (alpha = 1) is known to be
-# unstable under strong predictor collinearity -- with p >> n and correlated
-# candidates (e.g. CpGs drawn from a single co-methylation module), it tends
-# to pick an arbitrary one of several correlated features per CV fold rather
-# than a consistent one, so no single CpG reaches a stable selection
-# frequency across repeats. The L2 component lets correlated predictors
-# share weight instead of competing for the same slot, which is the standard
-# remedy for this failure mode (Zou & Hastie 2005). Purely additive: does not
-# replace sel_lasso, which every existing caller keeps using unchanged.
 sel_enet <- function(X, y, repeats = 100, freq_cut = 0.5, seed = 42, s = "lambda.min", alpha = 0.5) {
   sel <- matrix(FALSE, repeats, ncol(X), dimnames = list(NULL, colnames(X)))
   for (i in seq_len(repeats)) {
@@ -128,33 +104,8 @@ sel_svmrfe <- function(X, y, seed = 42, tune = TRUE, cross = 10) {
 }
 
 # ---- RFE: caret::rfe recursive feature elimination (RF-wrapped, ROC) ---------
-# Added for the LASSO/Boruta/RFE alternative selector ensemble (09_FEATURE_
-# SELECTION/SCRIPT/09_feature_selection_lbr.R, 10_feature_selection_lbr_
-# moduledmr.R), run ALONGSIDE (not replacing) the current LASSO/RF/SVM-RFE
-# trio so the two ensembles' downstream diagnostic AUC can be compared
-# head-to-head. Distinct from sel_rf()'s single-pass Gini-importance
-# threshold: RFE repeatedly refits a classifier, drops the lowest-ranked
-# predictors, and cross-validates every candidate subset size, choosing the
-# size with the best resampled ROC. Uses caret's caretFuncs + method="rf"
-# (not the package default rfFuncs) specifically so classProbs/ROC tuning is
-# available -- rfFuncs's plain-randomForest fit/rank has no probability
-# output to score by ROC. SVM-RFE (sel_svmrfe(), above) is deliberately NOT
-# used as the RFE wrapper here, per this ensemble's design.
-# Candidate subset sizes: exhaustive (1:p) for small pools (the ~20-30-CpG
-# MR-filtered input), but capped at ~15 log-spaced sizes for the much larger
-# module x DMR pools (733-864 CpGs) -- an exhaustive 1:p grid there would be
-# several hundred caret::train() calls per outer fold and is not tractable.
 sel_rfe <- function(X, y, sizes = NULL, seed = 42, repeats = 1) {
   if (is.null(sizes)) {
-    ## base::log(), not log() -- every calling script in this chapter defines
-    ## a custom log <- function(...) cat(...) timestamped logger, which,
-    ## because fs_functions.R is source()d into that same global environment
-    ## rather than loaded as a package with its own namespace, shadows
-    ## base::log() here too. A bare log(1) silently calls the logger (return
-    ## value NULL) instead of computing 0, breaking seq()'s `from` argument.
-    ## This chapter has hit this exact log()-shadowing hazard once before
-    ## (see 09_FEATURE_SELECTION/METHODS_ml_feature_selection.md provenance
-    ## note); base::log() sidesteps it regardless of what any caller defines.
     sizes <- if (ncol(X) <= 30) seq_len(ncol(X))
              else sort(unique(pmin(ncol(X), round(exp(seq(base::log(1), base::log(ncol(X)), length.out = 15))))))
   }
@@ -166,17 +117,6 @@ sel_rfe <- function(X, y, sizes = NULL, seed = 42, repeats = 1) {
 }
 
 # ---- Boruta: all-relevant wrapper feature selection (shadow-feature RF) ------
-# Re-added for Pipeline 4 (09_FEATURE_SELECTION/SCRIPT/08_feature_selection_
-# celldmc.R): the original pipeline design (before the transcriptomics-
-# matching redesign) used LASSO/Boruta/SVM-RFE; Boruta was dropped in
-# favour of Random Forest for that redesign (see the chapter's pipeline-
-# redesign note) but is reinstated here as a FOURTH selector alongside the
-# current LASSO/RF/SVM-RFE trio, not a replacement for Random Forest, so
-# the two tree-based methods (RF's Gini-importance threshold vs Boruta's
-# shadow-feature permutation test) can be compared directly on the same
-# candidate pool. "Confirmed" CpGs only are selected; "Tentative" CpGs
-# (Boruta could not decide within maxRuns) are treated as not selected,
-# the conventional, conservative reading of Boruta's own output.
 sel_boruta <- function(X, y, seed = 42, maxRuns = 200, ntree = 500) {
   set.seed(seed)
   bo <- Boruta::Boruta(x = X, y = y, maxRuns = maxRuns, ntree = ntree)
@@ -216,9 +156,6 @@ select_infold <- function(X, y, seed = 42) {
 }
 
 # ---- votes (LASSO/Boruta/RFE): majority (>=2 of 3), same rule as vote_table --
-# Companion to vote_table() for the alternative selector ensemble: LASSO +
-# Boruta + RFE, in place of the LASSO/RF/SVM-RFE trio. Same majority-vote
-# (>=2 of 3) / strict-consensus (3/3) convention.
 vote_table_lbr <- function(lasso, boruta, rfe) {
   all <- unique(c(lasso, boruta, rfe))
   v <- data.table(cpg = all, in_LASSO = all %in% lasso, in_Boruta = all %in% boruta, in_RFE = all %in% rfe)
@@ -227,10 +164,6 @@ vote_table_lbr <- function(lasso, boruta, rfe) {
 }
 
 # ---- fast in-fold LASSO/Boruta/RFE selector for nested CV (LBR ensemble) -----
-# Companion to select_infold() (above) for the LASSO/Boruta/RFE ensemble:
-# same fast, untuned-per-fold design (reduced Boruta maxRuns/ntree, rfFuncs
-# instead of the slower caretFuncs-based sel_rfe(), 5-fold instead of
-# repeated 10-fold inner CV) so a full outer nested-CV loop stays tractable.
 select_infold_lbr <- function(X, y, seed = 42) {
   set.seed(seed)
   lasso <- character(0)

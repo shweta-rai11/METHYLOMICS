@@ -1,0 +1,3 @@
+sex,n_cpgs_tested,n_cpgs_nominal,n_candidate_regions,n_tests_bonferroni,n_dmr,n_dmr_bonferroni,n_dmr_hyper,n_dmr_hypo,n_dmr_cpgs,n_dmr_overlapping_other_sex,n_dmrcate_fdr_seeded
+F,412492,25883,1685,450332,3,0,3,0,6,0,2
+M,412492,24925,1614,453354,6,1,6,0,21,0,0

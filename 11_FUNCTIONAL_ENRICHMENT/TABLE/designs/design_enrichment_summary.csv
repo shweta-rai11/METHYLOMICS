@@ -1,0 +1,49 @@
+set,collection,n_cpgs,n_genes_mapped,n_terms,n_p05,n_fdr05,top_term,top_P,top_FDR
+p1_female,GO_BP,84,89,15310,155,0,RNA modification,0.00118,1
+p1_female,GO_MF,84,89,4963,67,0,TAP binding,0.000679,1
+p1_female,GO_CC,84,89,1980,19,0,CENP-A recruiting complex,0.00587,1
+p1_female,KEGG,84,89,372,4,0,Epstein-Barr virus infection,0.019,1
+p1_male,GO_BP,54,56,15310,217,0,positive regulation of actin nucleation,0.00138,1
+p1_male,GO_MF,54,56,4963,55,0,glucuronolactone reductase activity,0.00379,1
+p1_male,GO_CC,54,56,1980,30,0,DSIF complex,0.00724,1
+p1_male,KEGG,54,56,372,3,0,MicroRNAs in cancer,0.0369,1
+p2_female,GO_BP,7,7,15310,32,0,viral translational termination-reinitiation,0.00212,1
+p2_female,GO_MF,7,7,4963,8,0,translation initiation factor binding,0.00932,1
+p2_female,GO_CC,7,7,1980,8,0,"eukaryotic translation initiation factor 3 complex, eIF3m",0.00243,1
+p2_female,KEGG,7,7,372,1,0,Systemic lupus erythematosus,0.0463,1
+p2_male,GO_BP,5,5,15310,18,0,oligosaccharide biosynthetic process,0.00637,1
+p2_male,GO_MF,5,5,4963,10,0,ganglioside galactosyltransferase activity,0.001,1
+p2_male,GO_CC,5,5,1980,7,0,sex chromatin,0.00262,1
+p2_male,KEGG,5,5,372,5,0,Glycosphingolipid biosynthesis - ganglio series,0.00499,1
+p3_all16,GO_BP,16,10,15310,87,0,orthogonal dichotomous subdivision of terminal units involved in lung branching morphogenesis,0.00284,1
+p3_all16,GO_MF,16,10,4963,18,0,calcium-dependent phospholipase A2 activity,0.00204,1
+p3_all16,GO_CC,16,10,1980,4,0,histone methyltransferase complex,0.0312,1
+p3_all16,KEGG,16,10,372,9,0,Polycomb repressive complex,0.00205,0.763
+p4_dmr29,GO_BP,29,8,15310,89,0,chromatin organization,0.000545,1
+p4_dmr29,GO_MF,29,8,4963,18,0,structural constituent of chromatin,0.000373,1
+p4_dmr29,GO_CC,29,8,1980,12,0,nucleosome,0.000897,1
+p4_dmr29,KEGG,29,8,372,7,0,Systemic lupus erythematosus,0.000975,0.288
+p5_female,GO_BP,9,4,15310,35,0,regulation of Notch signaling pathway,0.000347,1
+p5_female,GO_MF,9,4,4963,13,0,calcium-dependent phospholipase A2 activity,0.00169,1
+p5_female,GO_CC,9,4,1980,8,0,histone methyltransferase complex,0.0145,1
+p5_female,KEGG,9,4,372,22,0,Linoleic acid metabolism,0.00312,0.71
+p5_male,GO_BP,7,6,15310,95,0,neural tube closure,0.00153,1
+p5_male,GO_MF,7,6,4963,12,0,histone H3K36me/H3K36me2 demethylase activity,0.00407,1
+p5_male,GO_CC,7,6,1980,1,0,PcG protein complex,0.0221,1
+p5_male,KEGG,7,6,372,4,0,Polycomb repressive complex,0.000922,0.343
+p6_female,GO_BP,7,6,15310,91,1,Spemann organizer formation,1.32e-06,0.0294
+p6_female,GO_MF,7,6,4963,13,0,cholesterol 26-hydroxylase activity,0.00038,1
+p6_female,GO_CC,7,6,1980,2,0,Wnt signalosome,0.00762,1
+p6_female,KEGG,7,6,372,5,0,Primary bile acid biosynthesis,0.00327,1
+p7_sv17,GO_BP,17,16,15310,97,0,negative regulation of peptidyl-serine phosphorylation of STAT protein,0.000765,1
+p7_sv17,GO_MF,17,16,4963,19,0,cholesterol 26-hydroxylase activity,0.000766,1
+p7_sv17,GO_CC,17,16,1980,6,0,cis-Golgi network membrane,0.0097,1
+p7_sv17,KEGG,17,16,372,4,0,Primary bile acid biosynthesis,0.0109,1
+p8_female,GO_BP,11,7,15310,45,0,mast cell secretory granule organization,0.000773,1
+p8_female,GO_MF,11,7,4963,23,0,peptide-O-fucosyltransferase activity,0.00136,1
+p8_female,GO_CC,11,7,1980,9,0,distal portion of axoneme,0.00111,1
+p8_female,KEGG,11,7,372,4,0,Nicotine addiction,0.0244,1
+p8_male,GO_BP,5,4,15310,86,0,positive regulation of calcium ion transmembrane transport via high voltage-gated calcium channel,0.000621,1
+p8_male,GO_MF,5,4,4963,23,0,NAD+-protein-arginine ADP-ribosyltransferase activity,0.000676,1
+p8_male,GO_CC,5,4,1980,7,0,photoreceptor ribbon synapse,0.00308,1
+p8_male,KEGG,5,4,372,10,0,MAPK signaling pathway,0.00329,1

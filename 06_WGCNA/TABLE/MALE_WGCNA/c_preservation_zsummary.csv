@@ -1,0 +1,8 @@
+reference_sex,tested_in_sex,module,module_size,Zsummary,Zdensity,Zconnectivity,medianRank,preservation,top_module
+male,female,darkgrey,1000,43.7,54.79,32.61,5,strong (Z>10),TRUE
+male,female,blue,1000,41.8,59.59,24.01,4,strong (Z>10),FALSE
+male,female,yellow,91,18.88,22.8,14.96,2,strong (Z>10),FALSE
+male,female,sienna3,23,10.38,15.14,5.62,1,strong (Z>10),FALSE
+male,female,mediumpurple3,18,7.02,9.05,4.99,3,moderate (2<Z<=10),FALSE
+male,female,orange,15,2.29,1.12,3.46,7,moderate (2<Z<=10),FALSE
+male,female,darkgreen,16,0.39,-0.63,1.41,8,none (Z<=2),FALSE

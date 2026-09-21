@@ -1,0 +1,16 @@
+stratum,method,n_selected,n_tentative,n_input,n_train
+female,LASSO,16,,864,345
+female,Boruta,29,8,864,345
+female,RFE,18,,864,345
+female,Majority (>=2 of 3),17,,864,345
+female,Consensus (all three),4,,864,345
+male,LASSO,0,,733,138
+male,Boruta,13,11,733,138
+male,RFE,733,,733,138
+male,Majority (>=2 of 3),13,,733,138
+male,Consensus (all three),0,,733,138
+combined,LASSO,14,,1527,483
+combined,Boruta,38,3,1527,483
+combined,RFE,188,,1527,483
+combined,Majority (>=2 of 3),40,,1527,483
+combined,Consensus (all three),4,,1527,483

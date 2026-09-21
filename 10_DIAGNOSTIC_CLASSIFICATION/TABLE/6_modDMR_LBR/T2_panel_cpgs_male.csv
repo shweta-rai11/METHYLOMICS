@@ -1,0 +1,14 @@
+cpg,gene,panel,in_LASSO,in_Boruta,in_RFE,n_votes,lasso_frequency,boruta_decision,boruta_median_importance,rfe_importance
+cg24955114,RAD54L,two of three (majority only),FALSE,TRUE,TRUE,2,0,Confirmed,6.39788221563539,0.816257047748074
+cg17262328,"",two of three (majority only),FALSE,TRUE,TRUE,2,0.02,Confirmed,6.08955990658092,0.258866969843876
+cg11460820,RPS24,two of three (majority only),FALSE,TRUE,TRUE,2,0,Confirmed,5.49345686689738,0.279577808338813
+cg01003015,VIM,two of three (majority only),FALSE,TRUE,TRUE,2,0.2,Confirmed,5.28284071840945,0.283135554798829
+cg11125589,DGUOK,two of three (majority only),FALSE,TRUE,TRUE,2,0,Confirmed,5.17011646074314,0.347161186904618
+cg18676229,YWHAG,two of three (majority only),FALSE,TRUE,TRUE,2,0.02,Confirmed,4.72445759194595,0.235400192002024
+cg27085741,CLCN1,two of three (majority only),FALSE,TRUE,TRUE,2,0,Confirmed,4.70881587994653,0.286047927058954
+cg15831653,DNAJC1,two of three (majority only),FALSE,TRUE,TRUE,2,0,Confirmed,4.53816237245052,0.126536678267153
+cg05313261,MAPK3,two of three (majority only),FALSE,TRUE,TRUE,2,0,Confirmed,4.38482820395861,0.278160294668784
+cg24684739,ZFP91,two of three (majority only),FALSE,TRUE,TRUE,2,0,Confirmed,4.36772986711698,0.198517619727417
+cg00240653,KIAA0748,two of three (majority only),FALSE,TRUE,TRUE,2,0,Confirmed,4.21452065880298,0.173700375022079
+cg03098515,BAT3,two of three (majority only),FALSE,TRUE,TRUE,2,0,Confirmed,4.13384036642561,0.572456872643526
+cg26760793,BRD2,two of three (majority only),FALSE,TRUE,TRUE,2,0,Confirmed,4.02702796394094,0.106406670361031

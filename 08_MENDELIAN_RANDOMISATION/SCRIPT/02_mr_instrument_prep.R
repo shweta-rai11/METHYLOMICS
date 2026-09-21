@@ -1,31 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 02_mr_instrument_prep.R -- cis-mQTL instruments for EVERY module x DMR
-# candidate CpG of both sexes (07_MODULE_DMR_CONVERGENCE), harmonised against
-# the Ishigaki et al. 2022 European RA GWAS. Output feeds 03_mr_screen.R,
-# which produces the MR-prioritised feature-selection input (FS_input_*.csv).
-#
-# Position in the pipeline: MR is a SCREEN that runs before feature selection
-# and filters its input, matching the transcriptomics chapter (candidates ->
-# MR -> LASSO/RF/SVM-RFE -> classifiers). The earlier design (MR run after
-# feature selection on the ~30 final-panel CpGs) is kept under
-# LEGACY_posthoc_panel_mr/ for reference only.
-#
-# Instrument selection, per CpG (all offline; no OpenGWAS call is needed):
-#   1. GoDMC rows flagged cistrans=TRUE with p < 5e-8, and independently
-#      confirmed cis (SNP within +/-1 Mb of this project's own CpG position);
-#   2. rows without a true dbSNP rsid dropped (indels coded chr:pos:I/D);
-#   3. instrument strength F = (beta/se)^2 >= 10;
-#   4. LD independence: GoDMC's own per-CpG clumping flag (`clumped` column of
-#      the release) selects the independent lead SNPs. A CpG with significant
-#      cis rows but no clumped-flagged row keeps its single lowest-p SNP
-#      (source recorded as "lead_snp"). This replaces the OpenGWAS ld_clump()
-#      API call of the earlier 30-CpG design, which does not scale to ~2,000
-#      CpGs and needs a network token.
-# Outcome: local GWAS Catalog file GCST90132223 (22,350 cases / 74,823
-# controls). Harmonisation action=2 (palindromic SNPs with intermediate
-# allele frequency dropped), Steiger directionality test recorded.
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({ library(data.table); library(TwoSampleMR) })
 log <- function(...) cat(sprintf("[%s] ", format(Sys.time(), "%H:%M:%S")), ..., "\n")
@@ -37,12 +11,6 @@ CIS_PVAL <- 5e-8; CIS_WINDOW_BP <- 1e6; MIN_F_STAT <- 10
 MHC_CHR <- "chr6"; MHC_START <- 25e6; MHC_END <- 34e6     # extended MHC, GRCh37
 
 ## ---- 1. candidate CpGs with sex membership ---------------------------------
-## Module color is not hardcoded: 07_MODULE_DMR_CONVERGENCE identifies each
-## sex's top module dynamically (lowest fdr_RA), so its name can change
-## between reruns (e.g. after the train-fold leakage fix, female's top
-## module moved from black to blue and male's from cyan to darkgrey).
-## Picking the single matching file by suffix avoids silently reading a
-## stale file left over from a module whose name has since changed.
 conv_dir <- file.path(ROOT, "07_MODULE_DMR_CONVERGENCE", "TABLE")
 find_cand_file <- function(sex_sfx) {
   f <- list.files(conv_dir, pattern = sprintf("^.+_module_x_dmr_common_probes_%s\\.csv$", sex_sfx), full.names = TRUE)

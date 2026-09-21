@@ -1,65 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 03_wgcna_pooled_network.R -- pooled (all-sample) weighted co-methylation
-# network, disease-module detection, hub CpGs, per-sex networks and the
-# disease-module x sex-stratified-DMR candidate step, in one script.
-#
-# PURPOSE. Produces, for the methylomics chapter, the same WGCNA figure set
-# the transcriptomics chapter reports from its pooled network
-# (Research_Q2_TRANSCRIPTOMICS_sexstratified_COPY/03_WGCNA/SCRIPT/01_WGCNA.R
-# and 04_CANDIDATE_GENE/SCRIPT/01-03), with the same panel layouts, so the
-# two chapters can be read side by side. The sex-stratified networks of
-# 01_wgcna_sexstratified.R / 02_module_preservation_hubs.R remain the
-# chapter's primary WGCNA analysis; this script adds the pooled view.
-#
-# INPUT (built here, Section 1, same rules as 01_wgcna_sexstratified.R):
-# M-values residualised for the KNOWN covariates only (age, smoking, six
-# blood cell-type fractions; largest pooled fraction is the reference), NOT
-# for sex and NOT for RA status, so that both remain available as traits
-# for the module-trait step; then the top CFG$ntop CpGs by residual MAD.
-# Sex-chromosome probes were removed at QC (01_DATA_PREPROCESSING), so the
-# pooled network contains autosomal CpGs only.
-#
-# WHY ntop = 12,000 AND ONE BLOCK. The reference figure set shows the whole
-# network in a single dendrogram, which requires blockwiseModules() to run
-# in one block (maxBlockSize >= number of CpGs). A 12,000 x 12,000 signed
-# TOM (about 1.2 GB per copy, ~4 GB peak) fits the 16 GB machine this
-# pipeline runs on; the 20,000-probe input of 01_wgcna_sexstratified.R does
-# not fit in one block (that script uses 5,000-CpG blocks instead, see its
-# header). The transcriptomics pooled network had 15,763 genes in one block.
-#
-# SOFT POWER. pickSoftThreshold()'s own estimate (first power with signed
-# scale-free R^2 >= 0.85) when it exists; otherwise the best-fitting power
-# actually observed, as in 01_wgcna_sexstratified.R (Section 2.CC.3 of
-# METHODS_wgcna_sexstratified.md). The same power is reused for the per-sex
-# networks so the three dendrograms are comparable.
-#
-# DISEASE-MODULE RULE (data-driven, not colour-based): real (non-grey)
-# modules with |cor(ME, RA)| >= CFG$dm_min_abs_cor and p < CFG$dm_max_p;
-# if none qualifies, the single most RA-correlated real module. The
-# thresholds are lower than the transcriptomics chapter's (0.50, 1e-8)
-# because module-eigengene / RA correlations in blood methylation are
-# smaller than in blood transcriptomes (Section 2.CC.5: r <= 0.30 in the
-# sex-stratified networks); p < 1e-8 is retained unchanged.
-#
-# CANDIDATE STEP (methylation analogue of "disease-module genes n
-# sex-stratified DEGs"): the sex-stratified DMP tables carry too few
-# FDR-significant CpGs for set overlap (18 female, 0 male; Section 2.BB), so
-# the sex-stratified DMR CpG sets already used by 07_MODULE_DMR_CONVERGENCE
-# are the second set: every array CpG whose position falls inside a
-# region-level FDR < 0.05 DMR of that sex (05_DIFFERENTIALLY_METHYLATED_
-# REGIONS), direction = sign of the DMR's mean beta difference (hyper /
-# hypomethylated in RA). Per-CpG effect sizes on the candidate figure are
-# the sex-stratified limma M-value logFC of 04_DIFFERENTIAL_METHYLATION_SVA.
-#
-# OUTPUTS. 06_WGCNA/TABLE/WGCNA_pooled_*.csv, data/processed/
-# wgcna_pooled_results.rds (consumed by 04-06 of this stage), and the
-# individual figure panels 06_WGCNA/FIGURE/fig_wgcna_*.png (native aspect,
-# 300 dpi; the thesis-canvas composites are assembled by
-# 06_wgcna_pooled_composites.R).
-#
-# Run after 05_DIFFERENTIALLY_METHYLATED_REGIONS/SCRIPT/01_dmr_sexstratified.R.
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({
   library(data.table); library(WGCNA); library(ggplot2); library(pheatmap)
@@ -116,12 +56,6 @@ say("disease-module rule  : |cor(ME, %s)| >= %.2f  AND  p < %g", CFG$disease_tra
 hdr("STEP 1  LOAD DATA AND BUILD THE POOLED NETWORK INPUT")
 pheno <- readRDS(F$pheno_celltype_rds)
 pheno <- pheno[!is.na(smoking) & !(smoking %in% c("", "na", "NA", "N/A", "n/a"))]
-## restrict to the training fold, both sexes (leakage fix, see
-## 03_DIFFERENTIAL_METHYLATION/SCRIPT/01's Section 2b). NOTE: delete stale
-## data/processed/wgcna_pooled_input_top*.rds and wgcna_pooled_*_net.rds /
-## _sexnet.rds cache files before re-running -- they are keyed by config
-## (net_key/key_hash below), not by sample identity, so a pre-fix cache will
-## silently serve full-cohort-fitted results.
 pheno <- pheno[gsm %in% train_gsms()]
 pheno[, group := factor(group, levels = c("Control", "RA"))]
 pheno[, sex := factor(sex, levels = c("F", "M"))]

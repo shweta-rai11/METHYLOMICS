@@ -1,14 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 02_venn_module_vs_dmr_male.R -- male equivalent of 01_venn_module_vs_dmr_female.R: identify the
-# single most significant male WGCNA module (post-hoc-consolidated network),
-# then build a proper two-CpG-set Venn against "falls inside a significant
-# male DMR" (dmr_fdr < 0.05, 05_DIFFERENTIALLY_METHYLATED_REGIONS), following the same
-# methodology as the female black-module analysis.
-#
-# Run after 05_DIFFERENTIALLY_METHYLATED_REGIONS/SCRIPT/01_dmr_sexstratified.R and
-# 06_WGCNA/SCRIPT/01_wgcna_sexstratified.R (Section 3c).
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({ library(data.table); library(ChAMPdata); library(VennDiagram) })
 log <- function(...) cat(sprintf("[%s] ", format(Sys.time(), "%H:%M:%S")), ..., "\n")
@@ -67,14 +58,6 @@ log(sprintf("array-wide CpGs falling inside a significant male DMR: %d (of %d ar
 common <- intersect(top_set, dmr_set)
 stopifnot(length(common) == n_module_cpg_in_dmr)
 
-# scaled = FALSE, ext.text = FALSE: with scaled = TRUE the overlap slice
-# (557/9776, a thin sliver relative to the two similarly-sized circles) was
-# too narrow to hold its own count, so VennDiagram fell back to an external
-# leader-line callout floating above the diagram -- not acceptable for a
-# thesis figure. Schematic (non-proportional, equal-circle) rendering with
-# leader lines disabled guarantees every count renders inside its own
-# region, consistent with the other Venn diagrams in this chapter (e.g.
-# venn_female_dmp_vs_modules.png, venn_female_dmp_vs_black.png).
 venn_path <- file.path(DIR$fig, sprintf("venn_male_%s_module_vs_dmr.png", top_module$module))
 png(venn_path, FIG$w, FIG$h, res = FIG$res)
 grid::grid.newpage()

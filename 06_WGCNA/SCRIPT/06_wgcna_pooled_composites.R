@@ -1,28 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 06_wgcna_pooled_composites.R -- assemble the pooled-network WGCNA panels
-# (03-05 of this stage) into the thesis-canvas composite figures, one per
-# figure of the transcriptomics chapter's WGCNA figure set, at the fixed
-# FIG canvas (3000 x 2850 px, 300 dpi, i.e. 10 x 9.5 in / 25.4 x 24.1 cm;
-# UTILITIES/SCRIPT/config.R). Each panel is drawn at its native aspect ratio
-# (cowplot::draw_image), never stretched, exactly as the transcriptomics
-# composite scripts do. Every panel within a composite is labelled A), B),
-# C), ... (top-left corner, cowplot::plot_grid's `labels` argument) in
-# reading order, so each sub-panel can be referenced individually in the
-# thesis text.
-#
-# Composites written to 06_WGCNA/FIGURE:
-#   fig_wgcna_soft_threshold_composite.png           A) CpG variability  B) sample clustering  C) scale independence / mean connectivity
-#   fig_wgcna_female_dendro_moduletrait_composite.png A) female CpG dendrogram  B) module-trait (female samples)
-#   fig_wgcna_male_dendro_moduletrait_composite.png   A) male CpG dendrogram    B) module-trait (male samples)
-#   fig_wgcna_dendro_moduletrait_composite.png        A) pooled CpG dendrogram  B) module-trait (disease, sex)
-#   fig_wgcna_disease_heatmap_moduletrait_composite.png  A) disease-module heatmap  B) module-trait (all samples)
-#   fig_wgcna_candidates_composite.png               A) candidates scatter  B) disease-module eigengene by group x sex
-#   fig_wgcna_hubs_correlation_composite.png         A) hub CpGs  B) kME vs GS  C) module eigengene correlation
-#   fig_diseasemod_venn_<module>_composite.png       A) male hypo  B) male hyper  C) female hypo  D) female hyper, one composite per disease module
-#   fig_venn_disease_candidates_composite.png        A) male candidates  B) female candidates
-#   fig_module_trait_disease_selection_composite.png single-panel heatmap (All / Female / Male columns already inside the one image; not sub-labelled)
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({ library(cowplot); library(magick) })
 STAGE_DIR <- file.path(ROOT, "06_WGCNA"); DIR$fig <- file.path(STAGE_DIR, "FIGURE")
@@ -80,7 +57,6 @@ save_comp(plot_grid(left, P("fig_wgcna_07_ME_correlation.png"), ncol = 2, rel_wi
                     labels = c("", "C)"), label_size = LBL_SIZE),
           "fig_wgcna_hubs_correlation_composite.png")
 
-# 8-9. directional Venns per disease module: A) male hypo  B) male hyper  C) female hypo  D) female hyper
 for (m in dis_mods) {
   g <- plot_grid(P(sprintf("fig_diseasemod_venn_%s_male_hypo.png", m)),   P(sprintf("fig_diseasemod_venn_%s_male_hyper.png", m)),
                  P(sprintf("fig_diseasemod_venn_%s_female_hypo.png", m)), P(sprintf("fig_diseasemod_venn_%s_female_hyper.png", m)),

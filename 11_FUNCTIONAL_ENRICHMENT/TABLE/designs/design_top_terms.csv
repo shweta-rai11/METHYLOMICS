@@ -1,0 +1,312 @@
+design,sex,cat,term_id,term,N,DE,ratio,P.DE,FDR
+p1,female,GO:BP,GO:0009451,RNA modification,163,5,0.0561797752808989,0.00117791900025893,1
+p1,female,GO:BP,GO:0043412,macromolecule modification,2718,25,0.280898876404494,0.00410946010764603,1
+p1,female,GO:BP,GO:0098530,positive regulation of strand invasion,1,1,0.0112359550561798,0.00584365488360265,1
+p1,female,GO:BP,GO:0060542,regulation of strand invasion,1,1,0.0112359550561798,0.00584365488360265,1
+p1,female,GO:BP,GO:2000276,negative regulation of oxidative phosphorylation uncoupler activity,1,1,0.0112359550561798,0.00584874926223063,1
+p1,female,GO:MF,GO:0046977,TAP binding,7,2,0.0224719101123596,0.000678944195641851,1
+p1,female,GO:MF,GO:0016740,transferase activity,2072,20,0.224719101123596,0.00574884081671894,1
+p1,female,GO:MF,GO:0047378,acetylalkylglycerol acetylhydrolase activity,1,1,0.0112359550561798,0.00578183682045901,1
+p1,female,GO:MF,GO:0070337,3'-flap-structured DNA binding,1,1,0.0112359550561798,0.00584365488360265,1
+p1,female,GO:MF,GO:0071424,rRNA (cytosine-N4-)-methyltransferase activity,1,1,0.0112359550561798,0.00585442771306077,1
+p1,female,GO:CC,GO:0098654,CENP-A recruiting complex,1,1,0.0112359550561798,0.00586713462897819,1
+p1,female,GO:CC,GO:0061779,Tapasin-ERp57 complex,2,1,0.0112359550561798,0.00732369794541901,1
+p1,female,GO:CC,GO:0106143,tRNA (m7G46) methyltransferase complex,2,1,0.0112359550561798,0.0107512454677595,1
+p1,female,GO:CC,GO:0044530,supraspliceosomal complex,2,1,0.0112359550561798,0.0115528813362584,1
+p1,female,GO:CC,GO:1905379,beta-N-acetylhexosaminidase complex,2,1,0.0112359550561798,0.0119532479755853,1
+p1,female,KEGG,hsa05169,Epstein-Barr virus infection,185,4,0.0449438202247191,0.0190466007811994,1
+p1,female,KEGG,hsa05219,Bladder cancer,40,2,0.0224719101123596,0.020892164405091,1
+p1,female,KEGG,hsa05145,Toxoplasmosis,106,3,0.0337078651685393,0.0209322268405512,1
+p1,female,KEGG,hsa04612,Antigen processing and presentation,66,2,0.0224719101123596,0.0403836589666829,1
+p1,female,KEGG,hsa04218,Cellular senescence,153,3,0.0337078651685393,0.0545980884059521,1
+p1,male,GO:BP,GO:0051127,positive regulation of actin nucleation,14,2,0.0357142857142857,0.00137951151434706,1
+p1,male,GO:BP,GO:1901334,lactone metabolic process,16,2,0.0357142857142857,0.00161731862306096,1
+p1,male,GO:BP,GO:0045056,transcytosis,21,2,0.0357142857142857,0.00267117629201805,1
+p1,male,GO:BP,GO:0016226,iron-sulfur cluster assembly,26,2,0.0357142857142857,0.00283446136366746,1
+p1,male,GO:BP,GO:0031163,metallo-sulfur cluster assembly,26,2,0.0357142857142857,0.00283446136366746,1
+p1,male,GO:MF,GO:0047941,glucuronolactone reductase activity,1,1,0.0178571428571429,0.00379438275910208,1
+p1,male,GO:MF,GO:0098621,O-phosphoseryl-tRNA(Sec) selenium transferase activity,1,1,0.0178571428571429,0.00397099500652149,1
+p1,male,GO:MF,GO:0016785,selenotransferase activity,1,1,0.0178571428571429,0.00397099500652149,1
+p1,male,GO:MF,GO:0050785,advanced glycation end-product receptor activity,1,1,0.0178571428571429,0.00482734104890283,1
+p1,male,GO:MF,GO:0047915,ganglioside galactosyltransferase activity,1,1,0.0178571428571429,0.00484492826426095,1
+p1,male,GO:CC,GO:0032044,DSIF complex,2,1,0.0178571428571429,0.00723929621655893,1
+p1,male,GO:CC,GO:0031416,NatB complex,2,1,0.0178571428571429,0.008040778864268,1
+p1,male,GO:CC,GO:0070985,transcription factor TFIIK complex,3,1,0.0178571428571429,0.00965735476146868,1
+p1,male,GO:CC,GO:0071818,BAT3 complex,2,1,0.0178571428571429,0.00969812090569879,1
+p1,male,GO:CC,GO:0036398,TCR signalosome,3,1,0.0178571428571429,0.0112560069316287,1
+p1,male,KEGG,hsa05206,MicroRNAs in cancer,291,3,0.0535714285714286,0.0369135419213781,1
+p1,male,KEGG,hsa00053,Ascorbate and aldarate metabolism,26,1,0.0178571428571429,0.0423307970295504,1
+p1,male,KEGG,hsa04520,Adherens junction,92,2,0.0357142857142857,0.0487752415588889,1
+p1,male,KEGG,hsa00450,Selenocompound metabolism,17,1,0.0178571428571429,0.053404212153223,1
+p1,male,KEGG,hsa00604,Glycosphingolipid biosynthesis - ganglio series,15,1,0.0178571428571429,0.0602277083747078,1
+p2,female,GO:BP,GO:0075525,viral translational termination-reinitiation,5,1,0.142857142857143,0.00212234083419687,1
+p2,female,GO:BP,GO:0075522,IRES-dependent viral translational initiation,9,1,0.142857142857143,0.00279543443750525,1
+p2,female,GO:BP,GO:0001732,formation of cytoplasmic translation initiation complex,15,1,0.142857142857143,0.00458900282606517,1
+p2,female,GO:BP,GO:0098880,maintenance of postsynaptic specialization structure,11,1,0.142857142857143,0.00621991315757486,1
+p2,female,GO:BP,GO:0019081,viral translation,23,1,0.142857142857143,0.0070012926203251,1
+p2,female,GO:MF,GO:0031369,translation initiation factor binding,29,1,0.142857142857143,0.00931848345413804,1
+p2,female,GO:MF,GO:0003743,translation initiation factor activity,45,1,0.142857142857143,0.0132847594181169,1
+p2,female,GO:MF,GO:0030695,GTPase regulator activity,441,2,0.285714285714286,0.014629166342454,1
+p2,female,GO:MF,GO:0060589,nucleoside-triphosphatase regulator activity,441,2,0.285714285714286,0.014629166342454,1
+p2,female,GO:MF,GO:0008135,"translation factor activity, RNA binding",73,1,0.142857142857143,0.0228292860905956,1
+p2,female,GO:CC,GO:0071541,"eukaryotic translation initiation factor 3 complex, eIF3m",7,1,0.142857142857143,0.00242560622674884,1
+p2,female,GO:CC,GO:0005852,eukaryotic translation initiation factor 3 complex,15,1,0.142857142857143,0.00447940062362437,1
+p2,female,GO:CC,GO:0016282,eukaryotic 43S preinitiation complex,17,1,0.142857142857143,0.00471577816718142,1
+p2,female,GO:CC,GO:0033290,eukaryotic 48S preinitiation complex,16,1,0.142857142857143,0.00501036892162634,1
+p2,female,GO:CC,GO:0070993,translation preinitiation complex,18,1,0.142857142857143,0.00524389225957446,1
+p2,female,KEGG,hsa05322,Systemic lupus erythematosus,112,1,0.142857142857143,0.0463410338365192,1
+p2,female,KEGG,hsa04621,NOD-like receptor signaling pathway,163,1,0.142857142857143,0.0552016941126635,1
+p2,female,KEGG,hsa04613,Neutrophil extracellular trap formation,158,1,0.142857142857143,0.063149199892783,1
+p2,female,KEGG,hsa05034,Alcoholism,163,1,0.142857142857143,0.0658021432048998,1
+p2,female,KEGG,hsa04014,Ras signaling pathway,227,1,0.142857142857143,0.0934585942047385,1
+p2,male,GO:BP,GO:0009312,oligosaccharide biosynthetic process,27,1,0.2,0.00637223068474522,1
+p2,male,GO:BP,GO:0001574,ganglioside biosynthetic process,17,1,0.2,0.00675068927437644,1
+p2,male,GO:BP,GO:0006688,glycosphingolipid biosynthetic process,39,1,0.2,0.00935398769430478,1
+p2,male,GO:BP,GO:0001573,ganglioside metabolic process,28,1,0.2,0.0101141853154049,1
+p2,male,GO:BP,GO:0009311,oligosaccharide metabolic process,59,1,0.2,0.0139754239200194,1
+p2,male,GO:MF,GO:0047915,ganglioside galactosyltransferase activity,1,1,0.2,0.00100475101157035,1
+p2,male,GO:MF,GO:0097027,ubiquitin-protein transferase activator activity,16,1,0.2,0.0030661935998221,1
+p2,male,GO:MF,GO:0008499,"UDP-galactose:beta-N-acetylglucosamine beta-1,3-galactosyltransferase
+activity",12,1,0.2,0.0035159885506241,1
+p2,male,GO:MF,GO:0048531,"beta-1,3-galactosyltransferase activity",13,1,0.2,0.00351598857010619,1
+p2,male,GO:MF,GO:0035250,UDP-galactosyltransferase activity,28,1,0.2,0.00701795428537875,1
+p2,male,GO:CC,GO:0001739,sex chromatin,6,1,0.2,0.00261847818951618,1
+p2,male,GO:CC,GO:0035102,PRC1 complex,18,1,0.2,0.00655481756509542,1
+p2,male,GO:CC,GO:0000803,sex chromosome,33,1,0.2,0.00802575288384223,1
+p2,male,GO:CC,GO:0000152,nuclear ubiquitin ligase complex,45,1,0.2,0.0112403036241234,1
+p2,male,GO:CC,GO:0031519,PcG protein complex,46,1,0.2,0.011930517212973,1
+p2,male,KEGG,hsa00604,Glycosphingolipid biosynthesis - ganglio series,15,1,0.2,0.00499063012686511,1
+p2,male,KEGG,hsa00563,Glycosylphosphatidylinositol (GPI)-anchor biosynthesis,29,1,0.2,0.00763816093541737,1
+p2,male,KEGG,hsa03083,Polycomb repressive complex,74,1,0.2,0.0249378668480826,1
+p2,male,KEGG,hsa05322,Systemic lupus erythematosus,112,1,0.2,0.0349240652211139,1
+p2,male,KEGG,hsa04613,Neutrophil extracellular trap formation,158,1,0.2,0.0466084284365857,1
+p3,female,GO:BP,GO:0060490,lateral sprouting involved in lung morphogenesis,1,1,0.1,0.00283609344225766,1
+p3,female,GO:BP,GO:0060488,"orthogonal dichotomous subdivision of terminal units involved in lung
+branching morphogenesis",1,1,0.1,0.00283609344225766,1
+p3,female,GO:BP,GO:0060489,"planar dichotomous subdivision of terminal units involved in lung
+branching morphogenesis",1,1,0.1,0.00283609344225766,1
+p3,female,GO:BP,GO:0071348,cellular response to interleukin-11,1,1,0.1,0.0028429436771311,1
+p3,female,GO:BP,GO:0071105,response to interleukin-11,1,1,0.1,0.0028429436771311,1
+p3,female,GO:MF,GO:0047498,calcium-dependent phospholipase A2 activity,17,1,0.1,0.00204184625517228,1
+p3,female,GO:MF,GO:0008970,phospholipase A1 activity,18,1,0.1,0.00328479695488961,1
+p3,female,GO:MF,GO:0140680,histone H3K36me/H3K36me2 demethylase activity,3,1,0.1,0.00501082252008296,1
+p3,female,GO:MF,GO:0045159,myosin II binding,12,1,0.1,0.00788508161494849,1
+p3,female,GO:MF,GO:0004623,phospholipase A2 activity,34,1,0.1,0.00833387231226218,1
+p3,female,GO:CC,GO:0035097,histone methyltransferase complex,63,1,0.1,0.0312096695973515,1
+p3,female,GO:CC,GO:0031519,PcG protein complex,46,1,0.1,0.034023773813005,1
+p3,female,GO:CC,GO:0034708,methyltransferase complex,95,1,0.1,0.0403405874678596,1
+p3,female,GO:CC,GO:0060170,ciliary membrane,75,1,0.1,0.0418257435441677,1
+p3,female,GO:CC,GO:0032420,stereocilium,59,1,0.1,0.0509258955255544,1
+p3,female,KEGG,hsa03083,Polycomb repressive complex,74,2,0.2,0.0020504257597476,0.762758382626107
+p3,female,KEGG,hsa00591,Linoleic acid metabolism,30,1,0.1,0.00530959010195625,0.987583758963862
+p3,female,KEGG,hsa00592,alpha-Linolenic acid metabolism,26,1,0.1,0.00808379086707203,1
+p3,female,KEGG,hsa05143,African trypanosomiasis,36,1,0.1,0.0177221167074973,1
+p3,female,KEGG,hsa00590,Arachidonic acid metabolism,62,1,0.1,0.0178777625702303,1
+p3,male,GO:BP,GO:0060490,lateral sprouting involved in lung morphogenesis,1,1,0.1,0.00283609344225766,1
+p3,male,GO:BP,GO:0060488,"orthogonal dichotomous subdivision of terminal units involved in lung
+branching morphogenesis",1,1,0.1,0.00283609344225766,1
+p3,male,GO:BP,GO:0060489,"planar dichotomous subdivision of terminal units involved in lung
+branching morphogenesis",1,1,0.1,0.00283609344225766,1
+p3,male,GO:BP,GO:0071348,cellular response to interleukin-11,1,1,0.1,0.0028429436771311,1
+p3,male,GO:BP,GO:0071105,response to interleukin-11,1,1,0.1,0.0028429436771311,1
+p3,male,GO:MF,GO:0047498,calcium-dependent phospholipase A2 activity,17,1,0.1,0.00204184625517228,1
+p3,male,GO:MF,GO:0008970,phospholipase A1 activity,18,1,0.1,0.00328479695488961,1
+p3,male,GO:MF,GO:0140680,histone H3K36me/H3K36me2 demethylase activity,3,1,0.1,0.00501082252008296,1
+p3,male,GO:MF,GO:0045159,myosin II binding,12,1,0.1,0.00788508161494849,1
+p3,male,GO:MF,GO:0004623,phospholipase A2 activity,34,1,0.1,0.00833387231226218,1
+p3,male,GO:CC,GO:0035097,histone methyltransferase complex,63,1,0.1,0.0312096695973515,1
+p3,male,GO:CC,GO:0031519,PcG protein complex,46,1,0.1,0.034023773813005,1
+p3,male,GO:CC,GO:0034708,methyltransferase complex,95,1,0.1,0.0403405874678596,1
+p3,male,GO:CC,GO:0060170,ciliary membrane,75,1,0.1,0.0418257435441677,1
+p3,male,GO:CC,GO:0032420,stereocilium,59,1,0.1,0.0509258955255544,1
+p3,male,KEGG,hsa03083,Polycomb repressive complex,74,2,0.2,0.0020504257597476,0.762758382626107
+p3,male,KEGG,hsa00591,Linoleic acid metabolism,30,1,0.1,0.00530959010195625,0.987583758963862
+p3,male,KEGG,hsa00592,alpha-Linolenic acid metabolism,26,1,0.1,0.00808379086707203,1
+p3,male,KEGG,hsa05143,African trypanosomiasis,36,1,0.1,0.0177221167074973,1
+p3,male,KEGG,hsa00590,Arachidonic acid metabolism,62,1,0.1,0.0178777625702303,1
+p4,female,GO:BP,GO:0006325,chromatin organization,975,4,0.5,0.000544680521418439,1
+p4,female,GO:BP,GO:0043007,maintenance of rDNA,2,1,0.125,0.000661843283405858,1
+p4,female,GO:BP,GO:0099041,vesicle tethering to Golgi,5,1,0.125,0.00189091626368482,1
+p4,female,GO:BP,GO:0045814,"negative regulation of gene expression, epigenetic",170,2,0.25,0.00252690532028412,1
+p4,female,GO:BP,GO:0071139,resolution of DNA recombination intermediates,6,1,0.125,0.00280253204841651,1
+p4,female,GO:MF,GO:0030527,structural constituent of chromatin,73,2,0.25,0.000373002670684613,1
+p4,female,GO:MF,GO:0052731,phosphocholine phosphatase activity,1,1,0.125,0.000429960822122672,1
+p4,female,GO:MF,GO:0141180,dsDNA-RNA triple helix-forming chromatin adaptor activity,1,1,0.125,0.000930798605139809,1
+p4,female,GO:MF,GO:0052732,phosphoethanolamine phosphatase activity,2,1,0.125,0.00115252095406455,1
+p4,female,GO:MF,GO:0008160,protein tyrosine phosphatase activator activity,4,1,0.125,0.00230966960663367,1
+p4,female,GO:CC,GO:0000786,nucleosome,109,2,0.25,0.000896734724190528,1
+p4,female,GO:CC,GO:0033202,DNA helicase complex,4,1,0.125,0.00169110111391903,1
+p4,female,GO:CC,GO:0031422,RecQ family helicase-topoisomerase III complex,4,1,0.125,0.00169110111391903,1
+p4,female,GO:CC,GO:0042567,insulin-like growth factor ternary complex,4,1,0.125,0.00220240733011154,1
+p4,female,GO:CC,GO:0016942,insulin-like growth factor binding protein complex,5,1,0.125,0.00266722352241898,1
+p4,female,KEGG,hsa05322,Systemic lupus erythematosus,112,2,0.25,0.000974896604321073,0.28774424491664
+p4,female,KEGG,hsa04613,Neutrophil extracellular trap formation,158,2,0.25,0.00193365382544172,0.28774424491664
+p4,female,KEGG,hsa05034,Alcoholism,163,2,0.25,0.00232051810416646,0.28774424491664
+p4,female,KEGG,hsa03460,Fanconi anemia pathway,48,1,0.125,0.0187921537668567,1
+p4,female,KEGG,hsa04115,p53 signaling pathway,75,1,0.125,0.0350351942179999,1
+p4,male,GO:BP,GO:0006325,chromatin organization,975,4,0.5,0.000544680521418439,1
+p4,male,GO:BP,GO:0043007,maintenance of rDNA,2,1,0.125,0.000661843283405858,1
+p4,male,GO:BP,GO:0099041,vesicle tethering to Golgi,5,1,0.125,0.00189091626368482,1
+p4,male,GO:BP,GO:0045814,"negative regulation of gene expression, epigenetic",170,2,0.25,0.00252690532028412,1
+p4,male,GO:BP,GO:0071139,resolution of DNA recombination intermediates,6,1,0.125,0.00280253204841651,1
+p4,male,GO:MF,GO:0030527,structural constituent of chromatin,73,2,0.25,0.000373002670684613,1
+p4,male,GO:MF,GO:0052731,phosphocholine phosphatase activity,1,1,0.125,0.000429960822122672,1
+p4,male,GO:MF,GO:0141180,dsDNA-RNA triple helix-forming chromatin adaptor activity,1,1,0.125,0.000930798605139809,1
+p4,male,GO:MF,GO:0052732,phosphoethanolamine phosphatase activity,2,1,0.125,0.00115252095406455,1
+p4,male,GO:MF,GO:0008160,protein tyrosine phosphatase activator activity,4,1,0.125,0.00230966960663367,1
+p4,male,GO:CC,GO:0000786,nucleosome,109,2,0.25,0.000896734724190528,1
+p4,male,GO:CC,GO:0033202,DNA helicase complex,4,1,0.125,0.00169110111391903,1
+p4,male,GO:CC,GO:0031422,RecQ family helicase-topoisomerase III complex,4,1,0.125,0.00169110111391903,1
+p4,male,GO:CC,GO:0042567,insulin-like growth factor ternary complex,4,1,0.125,0.00220240733011154,1
+p4,male,GO:CC,GO:0016942,insulin-like growth factor binding protein complex,5,1,0.125,0.00266722352241898,1
+p4,male,KEGG,hsa05322,Systemic lupus erythematosus,112,2,0.25,0.000974896604321073,0.28774424491664
+p4,male,KEGG,hsa04613,Neutrophil extracellular trap formation,158,2,0.25,0.00193365382544172,0.28774424491664
+p4,male,KEGG,hsa05034,Alcoholism,163,2,0.25,0.00232051810416646,0.28774424491664
+p4,male,KEGG,hsa03460,Fanconi anemia pathway,48,1,0.125,0.0187921537668567,1
+p4,male,KEGG,hsa04115,p53 signaling pathway,75,1,0.125,0.0350351942179999,1
+p5,female,GO:BP,GO:0008593,regulation of Notch signaling pathway,101,2,0.5,0.000346535912280278,1
+p5,female,GO:BP,GO:0007219,Notch signaling pathway,181,2,0.5,0.00104031149128622,1
+p5,female,GO:BP,GO:0036149,phosphatidylinositol acyl-chain remodeling,6,1,0.25,0.00172506670801649,1
+p5,female,GO:BP,GO:0036148,phosphatidylglycerol acyl-chain remodeling,9,1,0.25,0.00197721819821096,1
+p5,female,GO:BP,GO:0015820,L-leucine transport,10,1,0.25,0.00406313064866325,1
+p5,female,GO:MF,GO:0047498,calcium-dependent phospholipase A2 activity,17,1,0.25,0.0016930430203187,1
+p5,female,GO:MF,GO:0008970,phospholipase A1 activity,18,1,0.25,0.00256350437616302,1
+p5,female,GO:MF,GO:0045159,myosin II binding,12,1,0.25,0.00304373666374889,1
+p5,female,GO:MF,GO:1990226,histone methyltransferase binding,15,1,0.25,0.00507088165499298,1
+p5,female,GO:MF,GO:0004623,phospholipase A2 activity,34,1,0.25,0.00513222648251368,1
+p5,female,GO:CC,GO:0035097,histone methyltransferase complex,63,1,0.25,0.0144813990569369,1
+p5,female,GO:CC,GO:0060170,ciliary membrane,75,1,0.25,0.0169509302764009,1
+p5,female,GO:CC,GO:0032420,stereocilium,59,1,0.25,0.0178993905897402,1
+p5,female,GO:CC,GO:0032421,stereocilium bundle,66,1,0.25,0.0192037594003624,1
+p5,female,GO:CC,GO:0034708,methyltransferase complex,95,1,0.25,0.0206703649691807,1
+p5,female,KEGG,hsa00591,Linoleic acid metabolism,30,1,0.25,0.00312403390661102,0.709683539276685
+p5,female,KEGG,hsa00592,alpha-Linolenic acid metabolism,26,1,0.25,0.00381550289933702,0.709683539276685
+p5,female,KEGG,hsa00590,Arachidonic acid metabolism,62,1,0.25,0.00881036856617543,0.756479959394279
+p5,female,KEGG,hsa00565,Ether lipid metabolism,51,1,0.25,0.00949777570887875,0.756479959394279
+p5,female,KEGG,hsa04913,Ovarian steroidogenesis,50,1,0.25,0.0120056701480739,0.756479959394279
+p5,male,GO:BP,GO:0001843,neural tube closure,81,2,0.333333333333333,0.00152538073979733,1
+p5,male,GO:BP,GO:0060606,tube closure,82,2,0.333333333333333,0.00152566937451217,1
+p5,male,GO:BP,GO:0014020,primary neural tube formation,86,2,0.333333333333333,0.00161734175712312,1
+p5,male,GO:BP,GO:0001841,neural tube formation,93,2,0.333333333333333,0.00164377926623183,1
+p5,male,GO:BP,GO:0009790,embryo development,1092,4,0.666666666666667,0.00197323500351743,1
+p5,male,GO:MF,GO:0140680,histone H3K36me/H3K36me2 demethylase activity,3,1,0.166666666666667,0.00406982503333344,1
+p5,male,GO:MF,GO:0019843,rRNA binding,61,1,0.166666666666667,0.00763911996655673,1
+p5,male,GO:MF,GO:0045322,unmethylated CpG binding,8,1,0.166666666666667,0.00764528650799752,1
+p5,male,GO:MF,GO:0051864,histone H3K36 demethylase activity,9,1,0.166666666666667,0.00779189276230441,1
+p5,male,GO:MF,GO:0141052,histone H3 demethylase activity,22,1,0.166666666666667,0.0117535850427996,1
+p5,male,GO:CC,GO:0031519,PcG protein complex,46,1,0.166666666666667,0.0220788434370351,1
+p5,male,GO:CC,GO:0005604,basement membrane,87,1,0.166666666666667,0.071416447064503,1
+p5,male,GO:CC,GO:0098685,Schaffer collateral - CA1 synapse,94,1,0.166666666666667,0.0754276906352952,1
+p5,male,GO:CC,GO:0043197,dendritic spine,171,1,0.166666666666667,0.129954430072027,1
+p5,male,GO:CC,GO:0044309,neuron spine,173,1,0.166666666666667,0.130351011562201,1
+p5,male,KEGG,hsa03083,Polycomb repressive complex,74,2,0.333333333333333,0.000922321807404971,0.343103712354649
+p5,male,KEGG,hsa05143,African trypanosomiasis,36,1,0.166666666666667,0.0113620831818375,1
+p5,male,KEGG,hsa05146,Amoebiasis,96,1,0.166666666666667,0.0469818290063489,1
+p5,male,KEGG,hsa05145,Toxoplasmosis,106,1,0.166666666666667,0.0493680985262221,1
+p5,male,KEGG,hsa05222,Small cell lung cancer,88,1,0.166666666666667,0.0540969224744451,1
+p6,female,GO:BP,GO:0060061,Spemann organizer formation,4,2,0.333333333333333,1.32016286182068e-06,0.0293775841640956
+p6,female,GO:BP,GO:0031128,developmental induction,33,2,0.333333333333333,0.000146132867109409,1
+p6,female,GO:BP,GO:0060064,Spemann organizer formation at the anterior end of the primitive streak,1,1,0.166666666666667,0.000947175265084972,1
+p6,female,GO:BP,GO:0036378,calcitriol biosynthetic process from calciol,4,1,0.166666666666667,0.00103349970281954,1
+p6,female,GO:BP,GO:0060332,positive regulation of response to type II interferon,6,1,0.166666666666667,0.0012654101143651,1
+p6,female,GO:MF,GO:0047748,cholestanetetraol 26-dehydrogenase activity,1,1,0.166666666666667,0.000380109622341318,1
+p6,female,GO:MF,GO:0031073,cholesterol 26-hydroxylase activity,1,1,0.166666666666667,0.000380109622341318,1
+p6,female,GO:MF,GO:0030343,vitamin D3 25-hydroxylase activity,3,1,0.166666666666667,0.000653561922459608,1
+p6,female,GO:MF,GO:0016713,"oxidoreductase activity, acting on paired donors, with incorporation or
+reduction of molecular oxygen, reduced iron-sulfur protein as one donor,
+and incorporation of one atom of oxygen",9,1,0.166666666666667,0.000699838608120281,1
+p6,female,GO:MF,GO:0070643,vitamin D 25-hydroxylase activity,4,1,0.166666666666667,0.00091977300691958,1
+p6,female,GO:CC,GO:1990909,Wnt signalosome,13,1,0.166666666666667,0.00762253146206175,1
+p6,female,GO:CC,GO:0005796,Golgi lumen,93,1,0.166666666666667,0.0412548292834658,1
+p6,female,GO:CC,GO:0031967,organelle envelope,1194,2,0.333333333333333,0.05369832861065,1
+p6,female,GO:CC,GO:0030666,endocytic vesicle membrane,191,1,0.166666666666667,0.0774021318535034,1
+p6,female,GO:CC,GO:0005788,endoplasmic reticulum lumen,295,1,0.166666666666667,0.111457531497695,1
+p6,female,KEGG,hsa00120,Primary bile acid biosynthesis,17,1,0.166666666666667,0.00326654498137455,1
+p6,female,KEGG,hsa04979,Cholesterol metabolism,51,1,0.166666666666667,0.0164471122202007,1
+p6,female,KEGG,hsa03320,PPAR signaling pathway,73,1,0.166666666666667,0.0243561042377152,1
+p6,female,KEGG,hsa05217,Basal cell carcinoma,63,1,0.166666666666667,0.0347220645690679,1
+p6,female,KEGG,hsa04916,Melanogenesis,101,1,0.166666666666667,0.0495219513996074,1
+p7,female,GO:BP,GO:0033140,negative regulation of peptidyl-serine phosphorylation of STAT protein,1,1,0.0625,0.000764656029426049,1
+p7,female,GO:BP,GO:0030072,peptide hormone secretion,241,3,0.1875,0.00210333535256764,1
+p7,female,GO:BP,GO:0033139,regulation of peptidyl-serine phosphorylation of STAT protein,3,1,0.0625,0.00211736180391364,1
+p7,female,GO:BP,GO:0042501,serine phosphorylation of STAT protein,3,1,0.0625,0.00211736180391364,1
+p7,female,GO:BP,GO:0036378,calcitriol biosynthetic process from calciol,4,1,0.0625,0.00221682540171162,1
+p7,female,GO:MF,GO:0047748,cholestanetetraol 26-dehydrogenase activity,1,1,0.0625,0.00076587089153401,1
+p7,female,GO:MF,GO:0031073,cholesterol 26-hydroxylase activity,1,1,0.0625,0.00076587089153401,1
+p7,female,GO:MF,GO:0030343,vitamin D3 25-hydroxylase activity,3,1,0.0625,0.00145211894846659,1
+p7,female,GO:MF,GO:0141180,dsDNA-RNA triple helix-forming chromatin adaptor activity,1,1,0.0625,0.00209863122859597,1
+p7,female,GO:MF,GO:0070643,vitamin D 25-hydroxylase activity,4,1,0.0625,0.00213342296077182,1
+p7,female,GO:CC,GO:0033106,cis-Golgi network membrane,11,1,0.0625,0.00970274103716215,1
+p7,female,GO:CC,GO:0035102,PRC1 complex,18,1,0.0625,0.0204735845050726,1
+p7,female,GO:CC,GO:0000152,nuclear ubiquitin ligase complex,45,1,0.0625,0.0431704541921428,1
+p7,female,GO:CC,GO:0031519,PcG protein complex,46,1,0.0625,0.0462106675922872,1
+p7,female,GO:CC,GO:0001673,male germ cell nucleus,52,1,0.0625,0.047610064583027,1
+p7,female,KEGG,hsa00120,Primary bile acid biosynthesis,17,1,0.0625,0.0108973192255654,1
+p7,female,KEGG,hsa05202,Transcriptional misregulation in cancer,180,2,0.125,0.0177186559487574,1
+p7,female,KEGG,hsa05216,Thyroid cancer,37,1,0.0625,0.0446744737166726,1
+p7,female,KEGG,hsa04979,Cholesterol metabolism,51,1,0.0625,0.0446963769041746,1
+p7,female,KEGG,hsa03320,PPAR signaling pathway,73,1,0.0625,0.0619389458762885,1
+p7,male,GO:BP,GO:0033140,negative regulation of peptidyl-serine phosphorylation of STAT protein,1,1,0.0625,0.000764656029426049,1
+p7,male,GO:BP,GO:0030072,peptide hormone secretion,241,3,0.1875,0.00210333535256764,1
+p7,male,GO:BP,GO:0033139,regulation of peptidyl-serine phosphorylation of STAT protein,3,1,0.0625,0.00211736180391364,1
+p7,male,GO:BP,GO:0042501,serine phosphorylation of STAT protein,3,1,0.0625,0.00211736180391364,1
+p7,male,GO:BP,GO:0036378,calcitriol biosynthetic process from calciol,4,1,0.0625,0.00221682540171162,1
+p7,male,GO:MF,GO:0047748,cholestanetetraol 26-dehydrogenase activity,1,1,0.0625,0.00076587089153401,1
+p7,male,GO:MF,GO:0031073,cholesterol 26-hydroxylase activity,1,1,0.0625,0.00076587089153401,1
+p7,male,GO:MF,GO:0030343,vitamin D3 25-hydroxylase activity,3,1,0.0625,0.00145211894846659,1
+p7,male,GO:MF,GO:0141180,dsDNA-RNA triple helix-forming chromatin adaptor activity,1,1,0.0625,0.00209863122859597,1
+p7,male,GO:MF,GO:0070643,vitamin D 25-hydroxylase activity,4,1,0.0625,0.00213342296077182,1
+p7,male,GO:CC,GO:0033106,cis-Golgi network membrane,11,1,0.0625,0.00970274103716215,1
+p7,male,GO:CC,GO:0035102,PRC1 complex,18,1,0.0625,0.0204735845050726,1
+p7,male,GO:CC,GO:0000152,nuclear ubiquitin ligase complex,45,1,0.0625,0.0431704541921428,1
+p7,male,GO:CC,GO:0031519,PcG protein complex,46,1,0.0625,0.0462106675922872,1
+p7,male,GO:CC,GO:0001673,male germ cell nucleus,52,1,0.0625,0.047610064583027,1
+p7,male,KEGG,hsa00120,Primary bile acid biosynthesis,17,1,0.0625,0.0108973192255654,1
+p7,male,KEGG,hsa05202,Transcriptional misregulation in cancer,180,2,0.125,0.0177186559487574,1
+p7,male,KEGG,hsa05216,Thyroid cancer,37,1,0.0625,0.0446744737166726,1
+p7,male,KEGG,hsa04979,Cholesterol metabolism,51,1,0.0625,0.0446963769041746,1
+p7,male,KEGG,hsa03320,PPAR signaling pathway,73,1,0.0625,0.0619389458762885,1
+p8,female,GO:BP,GO:0033364,mast cell secretory granule organization,2,1,0.142857142857143,0.000773403189455878,1
+p8,female,GO:BP,GO:1903334,positive regulation of protein folding,3,1,0.142857142857143,0.0017899796806613,1
+p8,female,GO:BP,GO:1903332,regulation of protein folding,9,1,0.142857142857143,0.00282427038708142,1
+p8,female,GO:BP,GO:0036066,protein O-linked fucosylation,5,1,0.142857142857143,0.00330186305523744,1
+p8,female,GO:BP,GO:0120197,mucociliary clearance,10,1,0.142857142857143,0.00482823537494113,1
+p8,female,GO:MF,GO:0046922,peptide-O-fucosyltransferase activity,2,1,0.142857142857143,0.00136138127579559,1
+p8,female,GO:MF,GO:0008417,fucosyltransferase activity,13,1,0.142857142857143,0.00411079698293386,1
+p8,female,GO:MF,GO:0016594,glycine binding,10,1,0.142857142857143,0.00571897054988739,1
+p8,female,GO:MF,GO:0004972,NMDA glutamate receptor activity,7,1,0.142857142857143,0.00645494321822269,1
+p8,female,GO:MF,GO:0004970,glutamate-gated receptor activity,15,1,0.142857142857143,0.0122501429626106,1
+p8,female,GO:CC,GO:0120135,distal portion of axoneme,1,1,0.142857142857143,0.00110779663953494,1
+p8,female,GO:CC,GO:0036157,outer dynein arm,11,1,0.142857142857143,0.00499009633149054,1
+p8,female,GO:CC,GO:0017146,NMDA selective glutamate receptor complex,9,1,0.142857142857143,0.0087554496838841,1
+p8,female,GO:CC,GO:0005858,axonemal dynein complex,22,1,0.142857142857143,0.00938322316191709,1
+p8,female,GO:CC,GO:0030286,dynein complex,53,1,0.142857142857143,0.0219769705870573,1
+p8,female,KEGG,hsa05033,Nicotine addiction,36,1,0.142857142857143,0.0244388590832999,1
+p8,female,KEGG,hsa00514,Other types of O-glycan biosynthesis,45,1,0.142857142857143,0.0267197661969692,1
+p8,female,KEGG,hsa05030,Cocaine addiction,47,1,0.142857142857143,0.0325462284575239,1
+p8,female,KEGG,hsa05031,Amphetamine addiction,66,1,0.142857142857143,0.0414303643608597,1
+p8,female,KEGG,hsa05034,Alcoholism,163,1,0.142857142857143,0.0657380675634493,1
+p8,male,GO:BP,GO:1904879,"positive regulation of calcium ion transmembrane transport via high
+voltage-gated calcium channel",2,1,0.25,0.000621039356645344,1
+p8,male,GO:BP,GO:1901843,positive regulation of high voltage-gated calcium channel activity,3,1,0.25,0.000912740394010136,1
+p8,male,GO:BP,GO:0051464,positive regulation of cortisol secretion,4,1,0.25,0.0010151448583096,1
+p8,male,GO:BP,GO:2000851,positive regulation of glucocorticoid secretion,5,1,0.25,0.00115757645408091,1
+p8,male,GO:BP,GO:0043400,cortisol secretion,5,1,0.25,0.0011936053213095,1
+p8,male,GO:MF,GO:0106274,NAD+-protein-arginine ADP-ribosyltransferase activity,6,1,0.25,0.000676245067903002,1
+p8,male,GO:MF,GO:0004966,galanin receptor activity,4,1,0.25,0.00108900154252302,1
+p8,male,GO:MF,GO:0099511,"voltage-gated calcium channel activity involved in regulation of
+cytosolic calcium levels",4,1,0.25,0.00164741162665493,1
+p8,male,GO:MF,GO:0099626,"voltage-gated calcium channel activity involved in regulation of
+presynaptic cytosolic calcium levels",4,1,0.25,0.00164741162665493,1
+p8,male,GO:MF,GO:0086056,"voltage-gated calcium channel activity involved in AV node cell action
+potential",3,1,0.25,0.00200004215773905,1
+p8,male,GO:CC,GO:0098684,photoreceptor ribbon synapse,9,1,0.25,0.00308423671570745,1
+p8,male,GO:CC,GO:1990454,L-type voltage-gated calcium channel complex,12,1,0.25,0.00465769282787726,1
+p8,male,GO:CC,GO:0097470,ribbon synapse,15,1,0.25,0.00581320985469155,1
+p8,male,GO:CC,GO:0005891,voltage-gated calcium channel complex,43,1,0.25,0.015863353676367,1
+p8,male,GO:CC,GO:0030315,T-tubule,53,1,0.25,0.0180548411034312,1
+p8,male,KEGG,hsa04010,MAPK signaling pathway,287,2,0.5,0.0032940597423297,1
+p8,male,KEGG,hsa04260,Cardiac muscle contraction,78,1,0.25,0.0189565381860371,1
+p8,male,KEGG,hsa05235,PD-L1 expression and PD-1 checkpoint pathway in cancer,88,1,0.25,0.0247691011799915,1
+p8,male,KEGG,hsa04912,GnRH signaling pathway,91,1,0.25,0.0266681893941876,1
+p8,male,KEGG,hsa05412,Arrhythmogenic right ventricular cardiomyopathy,83,1,0.25,0.0309777419401878,1

@@ -1,0 +1,4 @@
+selectors,n_cpgs,n_genes_annotation
+LASSO,16,13
+Boruta,29,23
+RFE,18,15

@@ -1,9 +1,0 @@
-config loaded. ROOT = /Users/swetarai/Library/CloudStorage/Dropbox/THESIS_SWETA_28_MAY/Thesis_chapters/Research_Q3_METHYLOMICS_sexstratified_COPY
-Warning messages:
-1: package ‘Hmisc’ was built under R version 4.4.3 
-2: package ‘data.table’ was built under R version 4.4.3 
-[11:58:42]  === female === 
-Error in Design(data, formula = formula) : 
-  dataset dd not found for options(datadist=)
-Calls: one -> lrm -> Design
-Execution halted

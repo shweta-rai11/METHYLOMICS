@@ -1,20 +1,5 @@
 #!/usr/bin/env Rscript
-# =============================================================================
 # 05_mr_crossancestry.R -- do the MR-prioritised CpGs' causal estimates hold
-# against RA GWAS from other cohorts and ancestries? The same instruments
-# (02_mr_instrument_prep.R) are re-harmonised against
-#   ieu-a-832  Okada 2014, European (earlier EUR GWAS; replication of the
-#              Ishigaki 2022 EUR primary used throughout this chapter)
-#   bbj-a-151  Biobank Japan, East Asian (cross-ancestry)
-# fetched from OpenGWAS (needs OPENGWAS_JWT in ~/.Renviron). Per CpG the
-# primary estimate (Wald ratio / IVW by instrument count) is compared with
-# the Ishigaki EUR estimate for direction and nominal significance, with
-# instrument-transferability diagnostics (SNPs found in each outcome, EUR vs
-# EAS allele-frequency gap). Mirrors 10_CROSS_ANCESTRAL/SCRIPT/
-# 01_crossancestry_biomarker_mr.R of the transcriptomics chapter.
-# Run after 03_mr_screen.R. If OpenGWAS is unreachable the script writes a
-# status table and exits without error so the rest of the pipeline proceeds.
-# =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({ library(data.table); library(TwoSampleMR); library(ggplot2) })
 log <- function(...) cat(sprintf("[%s] ", format(Sys.time(), "%H:%M:%S")), ..., "\n")
