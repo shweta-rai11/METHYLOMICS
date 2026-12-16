@@ -23,7 +23,7 @@ DIR$fig <- file.path(STAGE_DIR, "FIGURE"); DIR$tab <- file.path(STAGE_DIR, "TABL
 dir.create(DIR$fig, showWarnings = FALSE, recursive = TRUE); dir.create(DIR$tab, showWarnings = FALSE, recursive = TRUE)
 T03 <- file.path(ROOT, "03_DIFFERENTIAL_METHYLATION", "TABLE"); T04 <- file.path(ROOT, "04_DIFFERENTIAL_METHYLATION_SVA", "TABLE")
 T05 <- file.path(ROOT, "05_DIFFERENTIALLY_METHYLATED_REGIONS", "TABLE"); T06 <- file.path(ROOT, "06_WGCNA", "TABLE")
-T07 <- file.path(ROOT, "07_MODULE_DMR_CONVERGENCE", "TABLE"); T08 <- file.path(ROOT, "08_MENDELIAN_RANDOMISATION", "TABLE"); T09 <- file.path(ROOT, "09_FEATURE_SELECTION", "TABLE")
+T07 <- file.path(ROOT, "07_MODULE_DMR_CONVERGENCE", "TABLE"); T08 <- file.path(ROOT, "08_MENDELIAN_RANDOMISATION", "TABLE")
 dmp <- readRDS(F$dmp_sva_rds)$female; universe_all <- if ("cpg" %in% names(dmp)) dmp$cpg else rownames(dmp)
 universe_wgcna <- list(female = fread(file.path(T06, "module_assignment_female_merged10.csv"))$cpg, male = fread(file.path(T06, "module_assignment_male_merged10.csv"))$cpg)
 rd <- function(f, filt = NULL) if (file.exists(f)) { d <- fread(f); if (!is.null(filt)) d <- filt(d); unique(d$cpg) } else NULL
@@ -45,8 +45,8 @@ sets <- list(
   module_x_dmr_male            = list(cpgs = rd(file.path(T07, sprintf("%s_module_x_dmr_common_probes_male.csv", top_mod$male))), bg = universe_all),
   mr_prioritised_female        = list(cpgs = rd(file.path(T08, "FS_input_female.csv")), bg = universe_all),
   mr_prioritised_male          = list(cpgs = rd(file.path(T08, "FS_input_male.csv")), bg = universe_all),
-  panel_female                 = list(cpgs = rd(file.path(T09, "ensemble_votes_female.csv"), function(d) d[n_votes >= 2]), bg = universe_all),
-  panel_male                   = list(cpgs = rd(file.path(T09, "ensemble_votes_male.csv"), function(d) d[n_votes >= 2]), bg = universe_all))
+  panel_female                 = list(cpgs = rd(fs_tab("ensemble_votes_female.csv"), function(d) d[n_votes >= 2]), bg = universe_all),
+  panel_male                   = list(cpgs = rd(fs_tab("ensemble_votes_male.csv"), function(d) d[n_votes >= 2]), bg = universe_all))
 summ <- list(); tops <- list()
 for (nm in names(sets)) {
   s <- sets[[nm]]

@@ -16,6 +16,13 @@
 #   * drop multi-hit and SNP-hit probes
 #   * drop chrX / chrY (avoid sex confounding in pooled analyses)
 # Outputs: beta_raw.rds, pheno.rds, anno450k.rds, FIGURE/qc_*.png
+#
+# NOTE ON THE ANALYSED MATRIX. data/processed/beta_raw.rds (2026-08-01, 412,492 probes) predates the fix of the
+# multi-hit filter below (it matched on row names, not on the TargetID column, and removed nothing). This
+# script now removes 11 further probes and gives 412,481. The pipeline was deliberately NOT re-run: all
+# reported numbers are on the 412,492-probe matrix, so re-running this script changes every downstream count.
+# 04_multihit_sensitivity.R shows that the 11 probes change no FDR call (7 DMP models) and lie in no dmrff
+# region; TABLE/probe_filtering_summary.csv records both cascades.
 # =============================================================================
 source(file.path(Sys.getenv("METH_ROOT", getwd()), "UTILITIES", "SCRIPT", "config.R"))
 suppressMessages({
@@ -110,7 +117,7 @@ pc   <- prcomp(t(bt), scale. = FALSE)
 pcd  <- data.table(gsm = pheno$gsm, group = pheno$group, sex = pheno$sex,
                    PC1 = pc$x[,1], PC2 = pc$x[,2], na = na_per_sample)
 # percentage of variance explained per PC, for the axis labels in
-# 02d_qc_pca_figure.R (that script cannot recover this on its own: it only
+# 03_combine_cohort_figures.R (that script cannot recover this on its own: it only
 # has the saved PC1/PC2 sample scores, not these eigenvalues)
 pve <- data.table(pc = seq_along(pc$sdev), pct_var = 100 * pc$sdev^2 / sum(pc$sdev^2))
 fwrite(pve[1:10], file.path(DIR$proc, "qc_pca_variance_explained.csv"))
@@ -204,15 +211,12 @@ grid <- seq(rng[1] - pad, rng[2] + pad, length.out = 512)
 dens_mat <- apply(beta, 2, function(x) { x <- x[!is.na(x)]
   density(x, bw = bw_common, from = grid[1], to = grid[length(grid)], n = length(grid))$y })
 colnames(dens_mat) <- colnames(beta)
-# The curve matrix (512 x n_samples) is saved so the figure can be re-drawn
+# The curve matrix (512 x n_samples) is saved so the figure can be drawn
 # without re-parsing the series matrix; the figure itself (all samples as
-# thin curves, group means bold, PCA outliers dashed and labelled) is drawn
-# by 02c_plot_qc_beta_density.R, which is sourced here so a full pipeline
-# run still produces FIGURE/qc_beta_density.{png,pdf}. It picks up the
-# in-memory `pheno` (outlier flag merged above) rather than pheno.rds.
+# thin curves, group means bold, PCA outliers dashed and labelled) is panel g
+# of COHORT.png, drawn by 03_combine_cohort_figures.R from this file.
 saveRDS(list(grid = grid, dens = dens_mat, bw = bw_common,
              n_probes = nrow(beta), n_samples = ncol(beta)), F$qc_density_rds)
-source(file.path(STAGE_DIR, "SCRIPT", "02c_plot_qc_beta_density.R"), local = new.env())
 rm(bt, pc, dens_mat); gc()
 
 ## ---- 4. probe filtering ---------------------------------------------------

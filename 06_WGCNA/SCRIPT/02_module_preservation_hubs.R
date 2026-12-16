@@ -106,7 +106,8 @@ multiExpr <- list(female = list(data = S$female$datExpr[, common]), male = list(
 multiColor <- list(female = S$female$colors[match(common, colnames(S$female$datExpr))], male = S$male$colors[match(common, colnames(S$male$datExpr))])
 set.seed(PARAM$seed)
 mp <- modulePreservation(multiExpr, multiColor, referenceNetworks = c(1, 2), nPermutations = N_PERM, networkType = "signed",
-                         maxModuleSize = MAX_MOD, maxGoldModuleSize = MAX_MOD, randomSeed = PARAM$seed, quickCor = 0, verbose = 1)
+                         maxModuleSize = MAX_MOD, maxGoldModuleSize = MAX_MOD, randomSeed = PARAM$seed, quickCor = 0, verbose = 1,
+                         savePermutedStatistics = FALSE)   # default TRUE writes permutedStats-actualModules.RData into the working directory
 pres <- rbindlist(lapply(c("female", "male"), function(ref) {
   test <- setdiff(c("female", "male"), ref)
   Z <- mp$preservation$Z[[paste0("ref.", ref)]][[paste0("inColumnsAlsoPresentIn.", test)]]

@@ -1,6 +1,6 @@
 # =============================================================================
 # fs_functions.R -- shared feature-selection functions (LASSO, Random Forest,
-# SVM-RFE) used by 09_FEATURE_SELECTION/SCRIPT/01_feature_selection.R,
+# SVM-RFE) used by 09a_FEATURE_SELECTION_LASSO_RF_SVMRFE/SCRIPT/01_feature_selection.R,
 # 03_nested_cv.R and 04_feature_selection_noMHC.R. Sourced after config.R.
 #
 # Selector definitions mirror the transcriptomics chapter (LASSO / RF /
@@ -27,15 +27,19 @@ load_pheno_fs <- function() {
 
 # samples x CpGs matrix of M-values residualised on age, smoking and six
 # cell-type fractions (largest fraction is the reference), as in every
-# earlier stage of this chapter
-build_feature_matrix <- function(beta, ph, cpgs) {
+# earlier stage of this chapter. `extra` adds further covariates to the
+# residualisation (default none, so every sex-stratified caller is unchanged);
+# the pooled both-sex selection (09/SCRIPT/12) passes extra = "sex", because
+# residualising each sex separately removes the sex mean and a pooled fit must
+# do the same explicitly.
+build_feature_matrix <- function(beta, ph, cpgs, extra = NULL) {
   cpgs <- cpgs[cpgs %in% rownames(beta)]
   b <- beta[cpgs, ph$gsm, drop = FALSE]
   eps <- 1e-6; b <- pmin(pmax(b, eps), 1 - eps)
   M <- log2(b / (1 - b))
   ref_ct <- names(which.max(sapply(CELLTYPES, function(ct) mean(ph[[ct]]))))
   adj_ct <- setdiff(CELLTYPES, ref_ct)
-  mod0 <- model.matrix(as.formula(paste("~ age + smoking +", paste(adj_ct, collapse = " + "))), data = ph)
+  mod0 <- model.matrix(as.formula(paste("~ age + smoking +", paste(c(extra, adj_ct), collapse = " + "))), data = ph)
   fit0 <- limma::lmFit(M, mod0)
   X <- t(M - fit0$coefficients %*% t(mod0))
   stopifnot(identical(rownames(X), ph$gsm))
@@ -153,7 +157,7 @@ sel_rfe <- function(X, y, sizes = NULL, seed = 42, repeats = 1) {
     ## base::log() here too. A bare log(1) silently calls the logger (return
     ## value NULL) instead of computing 0, breaking seq()'s `from` argument.
     ## This chapter has hit this exact log()-shadowing hazard once before
-    ## (see 09_FEATURE_SELECTION/METHODS_ml_feature_selection.md provenance
+    ## (see 09a_FEATURE_SELECTION_LASSO_RF_SVMRFE/METHODS_ml_feature_selection.md provenance
     ## note); base::log() sidesteps it regardless of what any caller defines.
     sizes <- if (ncol(X) <= 30) seq_len(ncol(X))
              else sort(unique(pmin(ncol(X), round(exp(seq(base::log(1), base::log(ncol(X)), length.out = 15))))))
@@ -166,7 +170,7 @@ sel_rfe <- function(X, y, sizes = NULL, seed = 42, repeats = 1) {
 }
 
 # ---- Boruta: all-relevant wrapper feature selection (shadow-feature RF) ------
-# Re-added for Pipeline 4 (09_FEATURE_SELECTION/SCRIPT/08_feature_selection_
+# Re-added for Pipeline 4 (09c_FEATURE_SELECTION_CELLDMC/SCRIPT/08_feature_selection_
 # celldmc.R): the original pipeline design (before the transcriptomics-
 # matching redesign) used LASSO/Boruta/SVM-RFE; Boruta was dropped in
 # favour of Random Forest for that redesign (see the chapter's pipeline-

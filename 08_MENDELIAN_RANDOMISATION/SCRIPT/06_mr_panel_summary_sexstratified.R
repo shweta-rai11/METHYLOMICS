@@ -1,7 +1,7 @@
 #!/usr/bin/env Rscript
 # =============================================================================
 # 06_mr_panel_summary_sexstratified.R -- one 4-panel MR summary figure per sex
-# (mr_panel_summary_{female,male}.png), in the style of a standard cis-mQTL MR
+# (FIGURE/{FEMALE,MALE}_MR/mr_panel_summary_{female,male}.png), in the style of a standard cis-mQTL MR
 # results panel:
 #   A) Forest    -- OR for RA (log scale) of every FDR<0.05 CpG in that sex,
 #                   labelled gene (CpG), coloured risk (OR>1) / protective (OR<1)
@@ -132,7 +132,8 @@ make_sex_panel <- function(sx) {
 for (sx in c("female", "male")) {
   log(sprintf("building %s MR panel summary", sx))
   g <- make_sex_panel(sx)
-  ggsave(file.path(DIR$fig, sprintf("mr_panel_summary_%s.png", sx)), g, width = 10, height = 9.5, dpi = 300, bg = "white")
+  fig_sx <- file.path(DIR$fig, sprintf("%s_MR", toupper(sx))); dir.create(fig_sx, showWarnings = FALSE, recursive = TRUE)
+  ggsave(file.path(fig_sx, sprintf("mr_panel_summary_%s.png", sx)), g, width = 10, height = 9.5, dpi = 300, bg = "white")
 }
 
 cat("Wrote mr_panel_summary_{female,male}.png\nDONE\n")

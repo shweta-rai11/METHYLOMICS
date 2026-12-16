@@ -82,6 +82,7 @@ for (sx in c("female", "male")) {
   log(sprintf("%s FS_input: %s", sx, paste(sprintf("%s(%s)", fs_out$cpg, ifelse(fs_out$gene == "" | is.na(fs_out$gene), "-", fs_out$gene)), collapse = ", ")))
 
   ## figures: forest of FS_input CpGs; effect-vs-significance plot of all tested CpGs
+  fig_sx <- file.path(DIR$fig, sprintf("%s_MR", toupper(sx))); dir.create(fig_sx, showWarnings = FALSE, recursive = TRUE)
   if (nrow(fs_out) > 0) {
     fd <- copy(fs_out)[, label := sprintf("%s %s", cpg, ifelse(gene == "" | is.na(gene), "", gene))]
     fd[, label := factor(label, levels = rev(label))]
@@ -89,13 +90,13 @@ for (sx in c("female", "male")) {
       geom_errorbarh(aes(xmin = b - 1.96 * se, xmax = b + 1.96 * se), height = 0) + geom_point(aes(shape = tier), size = 2.2) +
       scale_colour_manual(values = c(`FALSE` = "black", `TRUE` = "firebrick"), name = "extended MHC") +
       labs(x = "MR effect on RA risk per SD methylation (log OR, 95% CI)", y = NULL, shape = "tier") + theme_bw(base_size = 10)
-    ggsave(file.path(DIR$fig, sprintf("mr_screen_forest_%s.png", sx)), p, width = FIG$w / FIG$res, height = FIG$h / FIG$res, dpi = FIG$res)
+    ggsave(file.path(fig_sx, sprintf("mr_screen_forest_%s.png", sx)), p, width = FIG$w / FIG$res, height = FIG$h / FIG$res, dpi = FIG$res)
   }
   p2 <- ggplot(pr, aes(x = b, y = -log10(pval), colour = in_MHC)) + geom_point(alpha = 0.7, size = 1.6) +
     geom_hline(yintercept = -log10(max(pr$pval[pr$FDR_stratum < FDR_CUT], 0)), linetype = "dashed") +
     scale_colour_manual(values = c(`FALSE` = "grey30", `TRUE` = "firebrick"), name = "extended MHC") +
     labs(x = "MR effect on RA risk (log OR per SD methylation)", y = "-log10 p (primary MR estimate)") + theme_bw(base_size = 11)
-  ggsave(file.path(DIR$fig, sprintf("mr_screen_volcano_%s.png", sx)), p2, width = FIG$w / FIG$res, height = FIG$h / FIG$res, dpi = FIG$res)
+  ggsave(file.path(fig_sx, sprintf("mr_screen_volcano_%s.png", sx)), p2, width = FIG$w / FIG$res, height = FIG$h / FIG$res, dpi = FIG$res)
 }
 summ <- rbindlist(summ); fwrite(summ, file.path(DIR$tab, "mr_screen_summary.csv")); print(summ)
 log("DONE")

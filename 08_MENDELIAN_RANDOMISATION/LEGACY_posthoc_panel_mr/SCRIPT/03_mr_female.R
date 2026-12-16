@@ -1,7 +1,7 @@
 #!/usr/bin/env Rscript
 # =============================================================================
 # 03_mr_female.R — Mendelian randomisation on the female majority-vote panel
-# (18 CpGs, post-leakage-correction; 09_FEATURE_SELECTION/TABLE/ensemble_votes_female.csv,
+# (18 CpGs, post-leakage-correction; 09a_FEATURE_SELECTION_LASSO_RF_SVMRFE/TABLE/ensemble_votes_female.csv,
 # n_votes >= 2), using the harmonised cis-mQTL/RA-GWAS dataset built by
 # 02_mr_instrument_prep.R.
 #
@@ -36,7 +36,7 @@ SEX_LABEL <- "female"
 
 ## ---- 1. load harmonised data, subset to this sex's majority-vote panel ------
 harmonised <- readRDS(F$mr_harmonised_rds)
-ev <- fread(file.path(ROOT, "09_FEATURE_SELECTION", "TABLE", "ensemble_votes_female.csv"))
+ev <- fread(fs_tab("ensemble_votes_female.csv"))
 panel <- ev[n_votes >= 2, cpg]
 dat <- harmonised[harmonised$exposure %in% panel, ]
 stopifnot(nrow(dat) > 0)

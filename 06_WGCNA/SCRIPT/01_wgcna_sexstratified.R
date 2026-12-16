@@ -193,8 +193,9 @@ resid_M <- build_residuals("M")
 #
 # POWER = 20, fixed, rather than selected via pickSoftThreshold()'s
 # RsquaredCut mechanism. History: neither stratum reached the function's
-# 0.85 default cut at any tested power (best observed: 0.756 female, 0.673
-# male, both at power 20 -- the top of the tested range, 1-10 and even
+# 0.85 default cut at any tested power (best observed on the training fold, n = 345 F /
+# 138 M: 0.721 female, 0.606 male, both at power 20; TABLE/softthreshold_fit_by_sex.csv.
+# The earlier full-sample run, n = 491 / 196, gave 0.756 and 0.673, also at power 20 -- the top of the tested range, 1-10 and even
 # powers 12-20). A lower cut of 0.80 was tried previously (on a differently-
 # constructed 20,000-probe input) and produced a far sparser, less
 # informative network (grey fraction 35.1% -> 77.0%, RA-associated modules

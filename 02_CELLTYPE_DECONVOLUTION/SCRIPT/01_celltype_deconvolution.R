@@ -57,9 +57,9 @@ stopifnot(identical(rownames(frac), pheno$gsm))
 celltypes <- colnames(frac)
 log("estimated cell-type fractions (cohort column means):")
 print(round(colMeans(frac), 3))
-# fractions should be non-negative and each sample should sum close to 1
-# (RPC is not hard-constrained to the simplex the way constrained projection
-# is, so this is a diagnostic check, not an assertion of exact identity).
+# EpiDISH's RPC clips negative coefficients to 0 and rescales each sample to
+# sum to 1, so this only confirms complete, normalised output for every
+# sample; it says nothing about how well the reference fits.
 row_sums <- rowSums(frac)
 log(sprintf("per-sample fraction sums: median=%.3f, range=[%.3f, %.3f]",
             median(row_sums), min(row_sums), max(row_sums)))
@@ -67,26 +67,11 @@ log(sprintf("per-sample fraction sums: median=%.3f, range=[%.3f, %.3f]",
 pheno_ct <- copy(pheno)
 pheno_ct[, (celltypes) := as.data.table(frac)]
 
-## ---- 3. diagnostic figure: cell fractions by group, within sex -------------
-# Fixed canvas (FIG, from config.R); no in-plot title (caption written
-# separately, per project convention). One panel per estimated cell type,
-# boxplots split by RA/Control within each sex, since whole-blood composition
-# differs by both (Teschendorff & Relton 2018, Nat Rev Genet 19:129-47) and
-# this plot is the human-checkable confirmation that composition needs
-# adjusting for in 03_DIFFERENTIAL_METHYLATION.
-grp_sex <- interaction(pheno_ct$group, pheno_ct$sex, sep = "-", lex.order = TRUE)
-lvls <- levels(grp_sex)
-box_cols <- ifelse(startsWith(lvls, "RA"), "firebrick", "steelblue")
-
-png(file.path(DIR$fig, "celltype_fractions.png"), FIG$w, FIG$h, res = FIG$res)
-par(mfrow = c(3, 3), mar = c(4, 4, 1, 1))
-for (ct in celltypes) {
-  boxplot(pheno_ct[[ct]] ~ grp_sex, xlab = "", ylab = sprintf("%s fraction", ct),
-          col = box_cols, las = 2, cex.axis = .7)
-}
-plot.new()
-legend("center", c("Control", "RA"), fill = c("steelblue", "firebrick"), bty = "n", cex = 1.1)
-dev.off()
+## ---- 3. diagnostic figure ----------------------------------------------------
+# FIGURE/celltype_fractions.png is drawn by 06_celltype_sex_group_tests.R, not
+# here: it annotates each within-sex RA-vs-Control pair with the p-value that
+# script computes, and reads only the CSV saved below, so the figure can be
+# redrawn without repeating the deconvolution.
 
 ## ---- 4. save -----------------------------------------------------------------
 log("saving")

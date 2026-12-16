@@ -34,12 +34,23 @@ DIR <- list(
 )
 for (d in DIR) dir.create(d, showWarnings = FALSE, recursive = TRUE)
 
+## Feature selection has one folder per selector design. fs_tab(file) returns the path of a feature-selection
+## table from its file name, so a reader need not know which design wrote it:
+##   name contains "celldmc"  -> 09c  LASSO + forest + SVM-RFE + Boruta on the CellDMC pool (Pipeline 4)
+##   name contains "_lbr"     -> 09b  LASSO + Boruta + RFE (RFE with a random-forest wrapper)
+##   everything else          -> 09a  LASSO + forest + SVM-RFE (MR, no-MHC, DMP, module x DMR and combined pools)
+FS_DIR <- c(lrs     = file.path(ROOT, "09a_FEATURE_SELECTION_LASSO_RF_SVMRFE"),
+            lbr     = file.path(ROOT, "09b_FEATURE_SELECTION_LASSO_BORUTA_RFE"),
+            celldmc = file.path(ROOT, "09c_FEATURE_SELECTION_CELLDMC"))
+fs_folder <- function(file) unname(FS_DIR[ifelse(grepl("celldmc", file), "celldmc", ifelse(grepl("_lbr", file), "lbr", "lrs"))])
+fs_tab    <- function(file) file.path(fs_folder(file), "TABLE", file)
+
 F <- list(
   series_gz          = file.path(DIR$raw,  "GSE42861_series_matrix.txt.gz"),
   anno_full_rds      = file.path(DIR$proc, "anno450k_full.rds"),
   beta_rds           = file.path(DIR$proc, "beta_raw.rds"),
   pheno_rds          = file.path(DIR$proc, "pheno.rds"),
-  qc_density_rds     = file.path(DIR$proc, "qc_beta_density_curves.rds"), # 01_DATA_PREPROCESSING/SCRIPT/02b: per-sample genome-wide beta density curves (grid x sample) -> 02c_plot_qc_beta_density.R
+  qc_density_rds     = file.path(DIR$proc, "qc_beta_density_curves.rds"), # 01_DATA_PREPROCESSING/SCRIPT/02b: per-sample genome-wide beta density curves (grid x sample) -> panel g of COHORT.png (01_DATA_PREPROCESSING/SCRIPT/03_combine_cohort_figures.R)
   anno_rds           = file.path(DIR$proc, "anno450k.rds"),
   pheno_celltype_rds = file.path(DIR$proc, "pheno_celltype.rds"),        # 02_CELLTYPE_DECONVOLUTION output -> 03/04 input
   dmp_rds            = file.path(DIR$proc, "dmp_sexstratified.rds"),     # 03_DIFFERENTIAL_METHYLATION output

@@ -1,11 +1,11 @@
 #!/usr/bin/env Rscript
 # =============================================================================
 # diagnostic_eval_helpers.R -- shared six-algorithm fit + train/internal-test/
-# external-test AUC evaluation, reused by the alternative male-panel
-# constructions in 10_DIAGNOSTIC_CLASSIFICATION (20_wgcna_eigengene_...,
-# 21_dmr_composite_..., 22_interaction_panel_...), which otherwise duplicate
-# ~150 near-identical lines from 05/07/16/17_*.R three times over. Sourced
-# after config.R, not standalone.
+# external-test AUC evaluation, sourced by panel_eval_helpers.R and so by
+# 10_DIAGNOSTIC_CLASSIFICATION/SCRIPT/models/52_panel_eval.R, the one runner
+# that fits every model. (It was first written for the one-off scripts
+# 20_/21_/22_..._external_male.R, since removed.) Sourced after config.R,
+# not standalone.
 #
 # fit_panel_algorithms() auto-selects the SAME per-feature-count convention
 # already established elsewhere in this chapter: a single-column X uses glm
@@ -135,8 +135,8 @@ load_internal_male_cpgset <- function(cpg_set) {
 # (genome-wide beta_raw.rds, sex == "F", same granulocyte-fraction
 # adjustment, F$split_female_rds for the train/internal-test fold). Added
 # for Pipeline 3 (Section 3.4.3c, the 16-CpG sex x RA interaction panel),
-# which -- unlike the male-only 22_interaction_panel_external_male.R this
-# mirrors -- needs a female stratum loader too.
+# which -- unlike the male-only interaction-panel script it mirrored
+# (22_..., since removed) -- needs a female stratum loader too.
 load_internal_female_cpgset <- function(cpg_set) {
   b <- readRDS(F$beta_rds)
   pheno_ct <- as.data.table(readRDS(F$pheno_celltype_rds))

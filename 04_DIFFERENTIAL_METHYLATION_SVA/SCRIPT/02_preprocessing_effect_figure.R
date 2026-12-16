@@ -29,7 +29,7 @@
 #   D) train/test split composition, by sex -- the analogue of the
 #      transcriptomics single 70:30 training/testing bar chart. Here the
 #      stratified split is drawn independently within each sex ahead of
-#      feature selection (09_FEATURE_SELECTION/SCRIPT/01,02), so it is shown
+#      feature selection (09a_FEATURE_SELECTION_LASSO_RF_SVMRFE/SCRIPT/01,02), so it is shown
 #      as two sex-specific bars rather than one pooled bar.
 #
 # Inputs: data/processed/beta_raw.rds, pheno_celltype.rds (01/02), the
@@ -62,6 +62,7 @@ stopifnot(identical(colnames(beta), pheno$gsm))
 
 keep_smoke <- !is.na(pheno$smoking) & !(pheno$smoking %in% c("", "na", "NA", "N/A", "n/a"))
 pheno <- pheno[keep_smoke]
+pheno <- pheno[gsm %in% train_gsms()]   # 01_dmp_sva_sexstratified.R fits SVA on the training fold only (leakage fix), so the residuals are training-fold only
 beta  <- beta[, pheno$gsm]
 pheno[, group := factor(group, levels = c("Control", "RA"))]
 
@@ -167,11 +168,15 @@ mk_panel <- function(pc, title, xlim, ylim) {
   top + plot_spacer() + main + right + plot_layout(ncol = 2, widths = c(4, 1), heights = c(1, 4))
 }
 pad <- function(r) r + c(-1, 1) * diff(r) * 0.04
+pca_scores <- list()   # PC1/PC2 of every sample before and after adjustment, kept for COHORT_3.png (01_DATA_PREPROCESSING/SCRIPT/04)
 
 make_sex_pca <- function(sx) {
   log(sprintf("%s: PCA before/after (prcomp on 20,000 x %d)", sx, ncol(sex_data[[sx]]$before)))
   pc_before <- pcp(sex_data[[sx]]$before, sex_data[[sx]]$group)
   pc_after  <- pcp(sex_data[[sx]]$after,  sex_data[[sx]]$group)
+  pca_scores[[sx]] <<- rbindlist(lapply(list(before = pc_before, after = pc_after), function(pc)
+    data.table(sex = sex_lab[[sx]], gsm = rownames(pc$df), group = pc$df$group, PC1 = pc$df$PC1, PC2 = pc$df$PC2, var1 = pc$v1, var2 = pc$v2)),
+    idcol = "stage")
   xlim <- pad(range(c(pc_before$df$PC1, pc_after$df$PC1)))
   ylim <- pad(range(c(pc_before$df$PC2, pc_after$df$PC2)))
   (mk_panel(pc_before, sprintf("%s -- Before adjustment", sex_lab[[sx]]), xlim, ylim) |
@@ -180,6 +185,7 @@ make_sex_pca <- function(sx) {
 }
 panel_B <- make_sex_pca("F")
 panel_C <- make_sex_pca("M")
+fwrite(rbindlist(pca_scores), file.path(DIR$tab, "preprocessing_effect_pca_scores.csv"))
 ggsave(file.path(DIR$fig, "fig_preprocessing_pca_female.png"), panel_B, width = 7.1, height = 3.9, dpi = 300, bg = "white")
 ggsave(file.path(DIR$fig, "fig_preprocessing_pca_male.png"),   panel_C, width = 7.1, height = 3.9, dpi = 300, bg = "white")
 
